@@ -35,6 +35,7 @@ export default function Navbar() {
 
   const navLinks = [
     { name: 'Home', path: '/' },
+    { name: 'About', path: '/about' },
     { name: 'Rooms', path: '/rooms' },
     { name: 'Travel', path: '/travel', hasDropdown: true },
     { name: 'Gallery', path: '/gallery' },

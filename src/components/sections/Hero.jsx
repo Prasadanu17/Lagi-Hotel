@@ -1,7 +1,6 @@
 import { useEffect, useRef, useState } from 'react'
 import { motion, useScroll, useTransform } from 'framer-motion'
 import { ChevronDown } from 'lucide-react'
-import FloatingBookingWidget from './FloatingBookingWidget'
 
 // Import local video
 import sliderVideo from '../../assets/video/slider.mp4'
@@ -140,8 +139,6 @@ export default function Hero() {
           A cinematic sanctuary on India's western coast — 64 suites and villas,
           curated dining, and service built around presence, not performance.
         </motion.p>
-
-        <FloatingBookingWidget />
       </motion.div>
 
       {/* Scroll Indicator */}

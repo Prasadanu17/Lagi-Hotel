@@ -5,12 +5,10 @@ import { Link } from 'react-router-dom'
 import { ArrowRight, Sparkles, Star, ShieldCheck, HeartHandshake, MapPin, Award, Check } from 'lucide-react'
 import PageTransition from '../components/layout/PageTransition'
 import Hero from '../components/sections/Hero'
-import SmartBookingWidget from '../components/booking/SmartBookingWidget'
 import SectionHeading from '../components/ui/SectionHeading'
 import RoomCard from '../components/rooms/RoomCard'
 import ExperiencesNearbySection from '../components/sections/ExperiencesNearbySection'
 import InteractiveHotelMap from '../components/travel/InteractiveHotelMap'
-import AITravelPlanner from '../components/travel/AITravelPlanner'
 import WeatherDashboard from '../components/common/WeatherDashboard'
 import LazyImage from '../components/ui/LazyImage'
 import Button from '../components/ui/Button'
@@ -163,12 +161,75 @@ export default function Home() {
 
       {/* 1. Hero Section */}
       <Hero />
+      
+     
+        {/* 8. Experiences Nearby */}
+      <section className="container-lux py-24 sm:py-32 border-t border-ivory/10">
+        <div className="grid grid-cols-1 gap-12 lg:grid-cols-12">
+          <div className="col-span-1 lg:col-span-6 pr-0 lg:pr-24 pl-0 lg:pl-20">
+            <div className="sticky top-36">
+              <AnimatePresence mode="wait">
+                <motion.div
+                  key={activeIndex}
+                  initial={{ opacity: 0, y: 24 }}
+                  animate={{ opacity: 1, y: 0 }}
+                  exit={{ opacity: 0, y: -24 }}
+                  transition={{ duration: 0.6, ease: [0.16, 1, 0.3, 1] }}
+                  className="max-w-lg"
+                >
+                  <p className="text-[10px] md:text-[12px] font-bold tracking-[0.25em] uppercase text-champagne mb-2">
+                    EXPERIENCES NEARBY
+                  </p>
+                  <h2 className="mt-2 md:mt-4 text-[28px] md:text-[40px] lg:text-[48px] leading-[1.1] tracking-[-0.02em] font-display text-ivory whitespace-pre-line">
+                    {activeItem.heading}
+                  </h2>
+                  <p className="mt-3 md:mt-5 text-[14px] md:text-[20px] uppercase tracking-wide font-medium text-champagne-light">
+                    {activeItem.caption}
+                  </p>
+                  <p className="mt-4 md:mt-6 text-[14px] sm:text-[16px] leading-[1.6] text-ivory/80">
+                    {activeItem.text}
+                  </p>
+                  <Button
+                    to="/travel"
+                    variant="outline"
+                    className="mt-8 md:mt-14 inline-flex items-center gap-3 md:gap-5"
+                  >
+                    <span>{activeItem.button}</span>
+                  </Button>
+                </motion.div>
+              </AnimatePresence>
+            </div>
+          </div>
 
-      {/* 2. Smart Booking Widget Overlay */}
-      <section className="container-lux relative -mt-16 z-20 pb-16">
-        <SmartBookingWidget />
+          <div className="col-span-1 lg:col-span-6">
+            <div className="space-y-28">
+              {NEARBY_EXPERIENCES.map((item, index) => (
+                <motion.section
+                  key={item.heading}
+                  ref={(el) => (sectionRefs.current[index] = el)}
+                  data-index={index}
+                  className="relative"
+                  initial={{ opacity: 0, y: 30 }}
+                  whileInView={{ opacity: 1, y: 0 }}
+                  viewport={{ once: false, amount: 0.55 }}
+                  transition={{ duration: 0.75, ease: [0.16, 1, 0.3, 1] }}
+                >
+                  <div className="h-[70vh] w-full">
+                    <div className="h-full w-full overflow-hidden bg-neutral-900 shadow-[0_10px_30px_rgba(0,0,0,0.4)] relative rounded-3xl">
+                      <LazyImage
+                        src={item.image}
+                        alt={item.heading}
+                        className="absolute inset-0 h-full w-full object-cover opacity-80"
+                      />
+                    </div>
+                  </div>
+                </motion.section>
+              ))}
+            </div>
+          </div>
+        </div>
       </section>
-
+     
       {/* 3. Welcome / About Sanctuary */}
       <section className="container-lux py-20 sm:py-28">
         <div className="grid gap-12 lg:grid-cols-2 lg:items-center">
@@ -362,82 +423,12 @@ export default function Home() {
         </div>
       </section>
 
-      {/* 8. Experiences Nearby */}
-      <section className="container-lux py-24 sm:py-32 border-t border-ivory/10">
-        <div className="grid grid-cols-1 gap-12 lg:grid-cols-12">
-          <div className="col-span-1 lg:col-span-6 pr-0 lg:pr-24 pl-0 lg:pl-20">
-            <div className="sticky top-36">
-              <AnimatePresence mode="wait">
-                <motion.div
-                  key={activeIndex}
-                  initial={{ opacity: 0, y: 24 }}
-                  animate={{ opacity: 1, y: 0 }}
-                  exit={{ opacity: 0, y: -24 }}
-                  transition={{ duration: 0.6, ease: [0.16, 1, 0.3, 1] }}
-                  className="max-w-lg"
-                >
-                  <p className="text-[10px] md:text-[12px] font-bold tracking-[0.25em] uppercase text-champagne mb-2">
-                    EXPERIENCES NEARBY
-                  </p>
-                  <h2 className="mt-2 md:mt-4 text-[28px] md:text-[40px] lg:text-[48px] leading-[1.1] tracking-[-0.02em] font-display text-ivory whitespace-pre-line">
-                    {activeItem.heading}
-                  </h2>
-                  <p className="mt-3 md:mt-5 text-[14px] md:text-[20px] uppercase tracking-wide font-medium text-champagne-light">
-                    {activeItem.caption}
-                  </p>
-                  <p className="mt-4 md:mt-6 text-[14px] sm:text-[16px] leading-[1.6] text-ivory/80">
-                    {activeItem.text}
-                  </p>
-                  <Button
-                    to="/travel"
-                    variant="outline"
-                    className="mt-8 md:mt-14 inline-flex items-center gap-3 md:gap-5"
-                  >
-                    <span>{activeItem.button}</span>
-                  </Button>
-                </motion.div>
-              </AnimatePresence>
-            </div>
-          </div>
-
-          <div className="col-span-1 lg:col-span-6">
-            <div className="space-y-28">
-              {NEARBY_EXPERIENCES.map((item, index) => (
-                <motion.section
-                  key={item.heading}
-                  ref={(el) => (sectionRefs.current[index] = el)}
-                  data-index={index}
-                  className="relative"
-                  initial={{ opacity: 0, y: 30 }}
-                  whileInView={{ opacity: 1, y: 0 }}
-                  viewport={{ once: false, amount: 0.55 }}
-                  transition={{ duration: 0.75, ease: [0.16, 1, 0.3, 1] }}
-                >
-                  <div className="h-[70vh] w-full">
-                    <div className="h-full w-full overflow-hidden bg-neutral-900 shadow-[0_10px_30px_rgba(0,0,0,0.4)] relative rounded-3xl">
-                      <LazyImage
-                        src={item.image}
-                        alt={item.heading}
-                        className="absolute inset-0 h-full w-full object-cover opacity-80"
-                      />
-                    </div>
-                  </div>
-                </motion.section>
-              ))}
-            </div>
-          </div>
-        </div>
-      </section>
+    
 
       {/* 9. Interactive Map & Climate */}
       <section className="container-lux py-20 sm:py-28 border-t border-ivory/10 flex flex-col gap-12">
         <WeatherDashboard />
         <InteractiveHotelMap />
-      </section>
-
-      {/* 10. AI Travel Planner Preview */}
-      <section className="container-lux pb-20 sm:pb-28">
-        <AITravelPlanner />
       </section>
 
       {/* 11. Guest Reviews with Filter Tabs */}

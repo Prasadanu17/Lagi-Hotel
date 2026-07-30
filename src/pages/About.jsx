@@ -22,7 +22,43 @@ const VALUES = [
     text: 'Solar power, greywater recycling, and locally sourced everything — luxury without excess.',
   },
 ]
-
+const NEARBY_EXPERIENCES = [
+  {
+    heading: 'Taste what the locals eat',
+    caption: 'Hidden Food Gems',
+    text: 'Beyond Mall Road and tourist menus lies the real flavour of Darjeeling. From steaming momos in tucked-away corners to family-run kitchens and early-morning tea stalls, discover the spots locals swear by.',
+    button: 'Explore food',
+    image: 'https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=1400&auto=format&fit=crop',
+  },
+  {
+    heading: 'Skip the tourist traps',
+    caption: 'Real local spots',
+    text: 'Trade crowded menus for neighbourhood tables and streetside vendors that are loved by people who live here, not by passing tour groups.',
+    button: 'Find local eats',
+    image: 'https://images.unsplash.com/photo-1498654896293-37aacf113fd9?q=80&w=1400&auto=format&fit=crop',
+  },
+  {
+    heading: 'Find places locals trust',
+    caption: 'Off the beaten path',
+    text: 'Discover intimate cafés, hidden food stalls, and small restaurants that prioritise flavour, community, and the stories behind every meal.',
+    button: 'See the guide',
+    image: 'https://images.unsplash.com/photo-1472214103451-9374bd1c798e?q=80&w=1400&auto=format&fit=crop',
+  },
+  {
+    heading: 'Transparent fares. Reliable rides.',
+    caption: 'Travel with confidence',
+    text: 'Move between destinations with ease — expert recommendations, reliable transfers, and local guidance so nothing gets in the way of the day.',
+    button: 'Book transport',
+    image: 'https://images.unsplash.com/photo-1556740738-b6a63e27c4df?q=80&w=1400&auto=format&fit=crop',
+  },
+  {
+    heading: 'Go beyond sightseeing',
+    caption: 'More than the checklist',
+    text: 'This section is not about ticking boxes — it is about discovering the meals, walks, and hidden moments that make the destination feel alive.',
+    button: 'Explore more',
+    image: 'https://images.unsplash.com/photo-1494526585095-c41746248156?q=80&w=1400&auto=format&fit=crop',
+  },
+]
 export default function About() {
   return (
     <PageTransition>
