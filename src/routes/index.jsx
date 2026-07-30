@@ -1,5 +1,5 @@
 import { lazy, Suspense } from 'react'
-import { createBrowserRouter, RouterProvider } from 'react-router-dom'
+import { createBrowserRouter, RouterProvider, Navigate } from 'react-router-dom'
 import { AnimatePresence } from 'framer-motion'
 import RootLayout from '../layouts/RootLayout'
 import Loader from '../components/ui/Loader'
@@ -7,12 +7,9 @@ import Loader from '../components/ui/Loader'
 const Home = lazy(() => import('../pages/Home'))
 const About = lazy(() => import('../pages/About'))
 const Rooms = lazy(() => import('../pages/Rooms'))
-const RoomDetail = lazy(() => import('../pages/RoomDetail'))
 const Travel = lazy(() => import('../pages/Travel'))
-const TravelDetail = lazy(() => import('../pages/TravelDetail'))
 const Gallery = lazy(() => import('../pages/Gallery'))
 const Contact = lazy(() => import('../pages/Contact'))
-const BookNow = lazy(() => import('../pages/BookNow'))
 const NotFound = lazy(() => import('../pages/NotFound'))
 
 function withSuspense(Component) {
@@ -30,12 +27,17 @@ const router = createBrowserRouter([
       { path: '/', element: withSuspense(Home) },
       { path: '/about', element: withSuspense(About) },
       { path: '/rooms', element: withSuspense(Rooms) },
-      { path: '/rooms/:slug', element: withSuspense(RoomDetail) },
+      { path: '/rooms/:slug', element: withSuspense(Rooms) },
       { path: '/travel', element: withSuspense(Travel) },
-      { path: '/travel/:slug', element: withSuspense(TravelDetail) },
+      { path: '/travel/:slug', element: withSuspense(Travel) },
       { path: '/gallery', element: withSuspense(Gallery) },
       { path: '/contact', element: withSuspense(Contact) },
-      { path: '/book-now', element: withSuspense(BookNow) },
+      { path: '/booking', element: withSuspense(Contact) },
+      { path: '/book-now', element: withSuspense(Contact) },
+      { path: '/facilities', element: <Navigate to="/#facilities" replace /> },
+      { path: '/dining', element: <Navigate to="/#dining" replace /> },
+      { path: '/offers', element: <Navigate to="/#offers" replace /> },
+      { path: '/faq', element: <Navigate to="/#faq" replace /> },
       { path: '*', element: withSuspense(NotFound) },
     ],
   },

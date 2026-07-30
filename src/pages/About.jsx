@@ -5,6 +5,7 @@ import SectionHeading from '../components/ui/SectionHeading'
 import LazyImage from '../components/ui/LazyImage'
 import StatsSection from '../components/sections/StatsSection'
 import AmbientScene from '../components/three/AmbientScene'
+import ExperiencesNearbySection from '../components/sections/ExperiencesNearbySection'
 import { fadeUp, staggerContainer } from '../animations/variants'
 
 const VALUES = [
@@ -107,6 +108,9 @@ export default function About() {
           ))}
         </motion.div>
       </section>
+
+      {/* Experiences Nearby */}
+      <ExperiencesNearbySection />
 
       {/* Gallery strip */}
       <section className="container-lux pb-24 sm:pb-32">

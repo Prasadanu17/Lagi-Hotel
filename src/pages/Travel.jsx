@@ -1,71 +1,236 @@
-import { Link } from 'react-router-dom'
+import { useState } from 'react'
 import { Helmet } from 'react-helmet-async'
-import { motion } from 'framer-motion'
+import { motion, AnimatePresence } from 'framer-motion'
+import { MapPin, Compass, Clock, Navigation, X } from 'lucide-react'
 import PageTransition from '../components/layout/PageTransition'
 import SectionHeading from '../components/ui/SectionHeading'
 import LazyImage from '../components/ui/LazyImage'
-import Button from '../components/ui/Button'
+import InteractiveHotelMap from '../components/travel/InteractiveHotelMap'
+import AITravelPlanner from '../components/travel/AITravelPlanner'
 import { TRAVEL_DESTINATIONS } from '../data/travel'
+import { NEARBY_ATTRACTIONS, ATTRACTION_CATEGORIES } from '../data/attractions'
 import { fadeUp, staggerContainer } from '../animations/variants'
 
+const DESTINATION_FILTERS = ['All', 'Nature', 'Culture', 'Adventure', 'Food', 'Shopping']
+
 export default function Travel() {
+  const [selectedDestFilter, setSelectedDestFilter] = useState('All')
+  const [selectedNearbyCategory, setSelectedNearbyCategory] = useState('All')
+  const [selectedModalPlace, setSelectedModalPlace] = useState(null)
+
+  const filteredDestinations = TRAVEL_DESTINATIONS.filter((d) => {
+    if (selectedDestFilter === 'All') return true
+    return (
+      d.description.toLowerCase().includes(selectedDestFilter.toLowerCase()) ||
+      d.region.toLowerCase().includes(selectedDestFilter.toLowerCase()) ||
+      d.name.toLowerCase().includes(selectedDestFilter.toLowerCase())
+    )
+  })
+
+  const filteredNearby =
+    selectedNearbyCategory === 'All'
+      ? NEARBY_ATTRACTIONS
+      : NEARBY_ATTRACTIONS.filter((a) => a.category === selectedNearbyCategory)
+
   return (
     <PageTransition>
       <Helmet>
-        <title>Travel — Lagi Hotel</title>
+        <title>Travel & Regional Discovery — Lagi Hotel</title>
         <meta
           name="description"
-          content="Explore our travel destinations around Gangtok, Geyzing, Mnagan, Namchi, Pakyong, and Soreng."
+          content="Explore nearby hill towns, tea terraces, heritage spots, interactive hotel maps, and custom travel itineraries."
         />
       </Helmet>
 
-      <section className="container-lux pb-16 pt-40 sm:pt-48">
+      {/* Header */}
+      <section className="container-lux pt-36 pb-12 sm:pt-44 sm:pb-16 text-center">
         <SectionHeading
-          eyebrow="Travel"
-          title="Discover the Region"
-          subtitle="From hilltop towns to tea terraces, explore the destinations that frame your stay with us."
+          eyebrow="Regional Discovery"
+          title="Explore the Surroundings"
+          subtitle="From coastal cliffs and heritage tea gardens to secret waterfalls and local artisanal markets."
           align="center"
         />
+
+        {/* Destination Category Filters */}
+        <div className="mt-8 flex flex-wrap justify-center gap-2">
+          {DESTINATION_FILTERS.map((cat) => (
+            <button
+              key={cat}
+              onClick={() => setSelectedDestFilter(cat)}
+              className={`rounded-full px-5 py-2 text-xs uppercase tracking-widest transition-all ${
+                selectedDestFilter === cat
+                  ? 'bg-champagne text-obsidian font-semibold shadow-md shadow-champagne/10'
+                  : 'bg-mist text-ivory/70 border border-ivory/10 hover:text-ivory'
+              }`}
+            >
+              {cat}
+            </button>
+          ))}
+        </div>
       </section>
 
-      <section className="container-lux pb-24">
+      {/* Regional Destination Cards */}
+      <section className="container-lux pb-20">
         <motion.div
           initial="hidden"
-          whileInView="show"
-          viewport={{ once: true, amount: 0.15 }}
-          variants={staggerContainer(0.12)}
-          className="grid grid-cols-1 gap-8 lg:grid-cols-2"
+          animate="show"
+          variants={staggerContainer(0.1)}
+          className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8"
         >
-          {TRAVEL_DESTINATIONS.map((destination) => (
+          {filteredDestinations.map((dest) => (
             <motion.article
-              key={destination.slug}
-              id={destination.slug}
+              key={dest.slug}
               variants={fadeUp}
-              className="group overflow-hidden rounded-3xl border border-ivory/10 bg-charcoal"
+              onClick={() => setSelectedModalPlace(dest)}
+              className="group cursor-pointer flex flex-col justify-between overflow-hidden rounded-3xl border border-ivory/10 bg-charcoal p-6 hover:border-champagne/40 transition-colors"
             >
-              <Link to={`/travel/${destination.slug}`} className="relative block h-72 overflow-hidden sm:h-80">
-                <LazyImage
-                  src={destination.image}
-                  alt={destination.name}
-                  className="h-full w-full object-cover"
-                  imgClassName="transition-transform duration-700 group-hover:scale-105"
-                />
-                <div className="absolute inset-0 bg-linear-to-t from-obsidian/85 via-transparent to-transparent" />
-                <div className="absolute left-6 bottom-6 text-white">
-                  <p className="text-xs uppercase tracking-[0.24em] text-champagne">{destination.region}</p>
-                  <h2 className="mt-2 text-3xl font-display text-ivory">{destination.name}</h2>
+              <div>
+                <div className="relative h-60 w-full overflow-hidden rounded-2xl mb-5">
+                  <LazyImage
+                    src={dest.image}
+                    alt={dest.name}
+                    className="h-full w-full object-cover"
+                    imgClassName="transition-transform duration-700 group-hover:scale-105"
+                  />
+                  <span className="absolute top-3 left-3 rounded-full bg-obsidian/80 px-3 py-1 text-[10px] uppercase tracking-wider text-champagne border border-champagne/20">
+                    {dest.region}
+                  </span>
                 </div>
-              </Link>
-              <div className="flex flex-col gap-6 p-8">
-                <p className="text-sm leading-relaxed text-ivory/70">{destination.description}</p>
-                <Button to={`/travel/${destination.slug}`} variant="outline" className="self-start">
-                  View Details
-                </Button>
+                <h3 className="font-display text-2xl text-ivory group-hover:text-champagne transition-colors">
+                  {dest.name}
+                </h3>
+                <p className="mt-2 text-xs sm:text-sm text-ivory/70 leading-relaxed line-clamp-3">
+                  {dest.description}
+                </p>
+              </div>
+
+              <div className="mt-6 pt-4 border-t border-ivory/10 flex items-center justify-between text-xs text-champagne font-medium">
+                <span>View Details</span>
+                <Compass size={16} />
               </div>
             </motion.article>
           ))}
         </motion.div>
       </section>
+
+      {/* Explore Nearby Filter Section */}
+      <section className="container-lux py-20 border-t border-ivory/10">
+        <div className="flex flex-col items-center text-center mb-12">
+          <SectionHeading
+            align="center"
+            eyebrow="Nearby Attractions"
+            title="Explore Nearby Places"
+            subtitle="Discover top points of interest surrounding Lagi Hotel sanctuary."
+          />
+
+          {/* Nearby Categories */}
+          <div className="mt-8 flex flex-wrap justify-center gap-2">
+            {ATTRACTION_CATEGORIES.map((cat) => (
+              <button
+                key={cat}
+                onClick={() => setSelectedNearbyCategory(cat)}
+                className={`rounded-full px-4 py-1.5 text-xs uppercase tracking-wider transition-all ${
+                  selectedNearbyCategory === cat
+                    ? 'bg-champagne text-obsidian font-semibold'
+                    : 'bg-mist text-ivory/70 border border-ivory/10 hover:text-ivory'
+                }`}
+              >
+                {cat}
+              </button>
+            ))}
+          </div>
+        </div>
+
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          {filteredNearby.map((place) => (
+            <div
+              key={place.id}
+              className="flex flex-col justify-between rounded-2xl border border-ivory/10 bg-charcoal/60 p-5"
+            >
+              <div>
+                <img
+                  src={place.image}
+                  alt={place.name}
+                  className="h-44 w-full rounded-xl object-cover mb-4"
+                />
+                <span className="text-[10px] uppercase text-champagne font-medium">{place.category}</span>
+                <h4 className="font-display text-xl text-ivory mt-0.5">{place.name}</h4>
+                <div className="mt-2 flex items-center gap-3 text-xs text-ivory/60">
+                  <span>📍 {place.distance}</span>
+                  <span>•</span>
+                  <span>🚗 {place.travelTime}</span>
+                </div>
+                <p className="mt-2 text-xs text-ivory/65 leading-relaxed">{place.description}</p>
+              </div>
+
+              <div className="mt-4 pt-3 border-t border-ivory/10">
+                <a
+                  href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(place.name)}`}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="inline-flex items-center gap-1.5 text-xs uppercase tracking-wider text-champagne hover:underline"
+                >
+                  <Navigation size={13} /> Directions on Map
+                </a>
+              </div>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      {/* Interactive Hotel Map Section */}
+      <section className="container-lux py-20 border-t border-ivory/10">
+        <InteractiveHotelMap />
+      </section>
+
+      {/* Smart Travel Planner Section */}
+      <section className="container-lux pb-28 border-t border-ivory/10 pt-20">
+        <AITravelPlanner />
+      </section>
+
+      {/* Detail Modal */}
+      <AnimatePresence>
+        {selectedModalPlace && (
+          <div className="fixed inset-0 z-50 flex items-center justify-center p-4">
+            <motion.div
+              initial={{ opacity: 0 }}
+              animate={{ opacity: 1 }}
+              exit={{ opacity: 0 }}
+              onClick={() => setSelectedModalPlace(null)}
+              className="fixed inset-0 bg-obsidian/85 backdrop-blur-md"
+            />
+            <motion.div
+              initial={{ opacity: 0, scale: 0.95, y: 20 }}
+              animate={{ opacity: 1, scale: 1, y: 0 }}
+              exit={{ opacity: 0, scale: 0.95, y: 20 }}
+              className="relative z-10 w-full max-w-xl overflow-hidden rounded-3xl border border-champagne/30 bg-charcoal p-6 sm:p-8 shadow-2xl"
+            >
+              <div className="flex items-center justify-between border-b border-ivory/10 pb-3 mb-4">
+                <span className="text-xs uppercase tracking-widest text-champagne font-medium">
+                  {selectedModalPlace.region || selectedModalPlace.category}
+                </span>
+                <button
+                  onClick={() => setSelectedModalPlace(null)}
+                  className="rounded-full bg-mist p-1.5 text-ivory/70 hover:text-ivory"
+                >
+                  <X size={18} />
+                </button>
+              </div>
+
+              <img
+                src={selectedModalPlace.image}
+                alt={selectedModalPlace.name}
+                className="h-56 w-full rounded-2xl object-cover mb-4"
+              />
+
+              <h3 className="font-display text-3xl text-ivory">{selectedModalPlace.name}</h3>
+              <p className="mt-3 text-xs sm:text-sm text-ivory/75 leading-relaxed">
+                {selectedModalPlace.overview || selectedModalPlace.description}
+              </p>
+            </motion.div>
+          </div>
+        )}
+      </AnimatePresence>
     </PageTransition>
   )
 }

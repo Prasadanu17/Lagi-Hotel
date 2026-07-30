@@ -2,10 +2,17 @@ import { Outlet } from 'react-router-dom'
 import { Toaster } from 'react-hot-toast'
 import Navbar from '../components/layout/Navbar'
 import Footer from '../components/layout/Footer'
+import GlobalSearchModal from '../components/common/GlobalSearchModal'
+import MobileStickyBar from '../components/common/MobileStickyBar'
+import RoomComparisonModal from '../components/rooms/RoomComparisonModal'
+import { WishlistProvider } from '../context/WishlistContext'
+import { RecentlyViewedProvider } from '../context/RecentlyViewedContext'
+import { CompareProvider } from '../context/CompareContext'
+import { SearchProvider } from '../context/SearchContext'
 import { useLenis } from '../hooks/useLenis'
 import { useScrollToTop } from '../hooks/useScrollToTop'
 
-export default function RootLayout() {
+function LayoutInner() {
   useLenis()
   useScrollToTop()
 
@@ -27,6 +34,25 @@ export default function RootLayout() {
         <Outlet />
       </main>
       <Footer />
+
+      {/* Global Interactive Utilities */}
+      <GlobalSearchModal />
+      <MobileStickyBar />
+      <RoomComparisonModal />
     </div>
+  )
+}
+
+export default function RootLayout() {
+  return (
+    <WishlistProvider>
+      <RecentlyViewedProvider>
+        <CompareProvider>
+          <SearchProvider>
+            <LayoutInner />
+          </SearchProvider>
+        </CompareProvider>
+      </RecentlyViewedProvider>
+    </WishlistProvider>
   )
 }

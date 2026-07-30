@@ -1,222 +1,248 @@
-import { useEffect, useState } from 'react'
-import { Link, NavLink } from 'react-router-dom'
-import { AnimatePresence, motion } from 'framer-motion'
-import { Menu, X, ChevronDown } from 'lucide-react'
-import { NAV_LINKS, ROOM_LINKS, TRAVEL_LINKS, SITE } from '../../constants/site'
-import Button from '../ui/Button'
+import { useState, useEffect } from 'react'
+import { Link, useLocation } from 'react-router-dom'
+import { motion, AnimatePresence } from 'framer-motion'
+import { Menu, X, Search, Heart, Scale, ChevronDown } from 'lucide-react'
+import { useWishlist } from '../../context/WishlistContext'
+import { useCompare } from '../../context/CompareContext'
+import { useSearch } from '../../context/SearchContext'
+import { TRAVEL_DESTINATIONS } from '../../data/travel'
+import { siteConfig } from '../../config/siteConfig'
+import WishlistModal from '../common/WishlistModal'
 
 export default function Navbar() {
   const [scrolled, setScrolled] = useState(false)
-  const [open, setOpen] = useState(false)
-  const [activeDropdown, setActiveDropdown] = useState('')
-  const [previewItem, setPreviewItem] = useState(null)
-  const [mobileSubmenu, setMobileSubmenu] = useState('')
+  const [mobileMenuOpen, setMobileMenuOpen] = useState(false)
+  const [travelDropdownOpen, setTravelDropdownOpen] = useState(false)
+  const [wishlistOpen, setWishlistOpen] = useState(false)
+  const location = useLocation()
+
+  const { wishlist } = useWishlist()
+  const { compareList } = useCompare()
+  const { openSearch } = useSearch()
 
   useEffect(() => {
-    function onScroll() {
+    const handleScroll = () => {
       setScrolled(window.scrollY > 40)
     }
-    window.addEventListener('scroll', onScroll)
-    return () => window.removeEventListener('scroll', onScroll)
+    window.addEventListener('scroll', handleScroll)
+    return () => window.removeEventListener('scroll', handleScroll)
   }, [])
 
   useEffect(() => {
-    document.body.style.overflow = open ? 'hidden' : ''
-    return () => {
-      document.body.style.overflow = ''
-    }
-  }, [open])
+    setMobileMenuOpen(false)
+    setTravelDropdownOpen(false)
+  }, [location.pathname])
 
-  const getDropdownLinks = (dropdown) => {
-    if (dropdown === 'rooms') return ROOM_LINKS
-    if (dropdown === 'travel') return TRAVEL_LINKS
-    return []
-  }
-
-  useEffect(() => {
-    if (!activeDropdown) {
-      setPreviewItem(null)
-      return
-    }
-
-    const links = getDropdownLinks(activeDropdown)
-    setPreviewItem(links[0] ?? null)
-  }, [activeDropdown])
-
-  const handleItemHover = (item) => {
-    setPreviewItem(item)
-  }
+  const navLinks = [
+    { name: 'Home', path: '/' },
+    { name: 'Rooms', path: '/rooms' },
+    { name: 'Travel', path: '/travel', hasDropdown: true },
+    { name: 'Gallery', path: '/gallery' },
+    { name: 'Contact', path: '/contact' },
+  ]
 
   return (
     <header
-      className={`fixed inset-x-0 top-0 z-50 transition-all duration-500 ${
-        scrolled || open ? 'bg-obsidian/90 backdrop-blur-md py-4 shadow-lg shadow-black/20' : 'bg-transparent py-7'
+      className={`fixed top-0 inset-x-0 z-40 transition-all duration-500 ${
+        scrolled
+          ? 'bg-obsidian-soft/95 backdrop-blur-xl border-b border-ivory/10 shadow-2xl py-4'
+          : 'bg-gradient-to-b from-obsidian/90 via-obsidian/40 to-transparent py-6'
       }`}
     >
       <nav className="container-lux flex items-center justify-between">
-        <Link to="/" className="font-display text-xl sm:text-2xl tracking-[0.25em] text-ivory">
-          LAGI<span className="text-champagne">.</span>
+        {/* Brand Logo */}
+        <Link to="/" className="flex items-center gap-2 group">
+          <span className="font-display text-2xl sm:text-3xl tracking-wider text-ivory group-hover:text-champagne transition-colors">
+            {siteConfig.name}
+          </span>
+          <span className="h-1.5 w-1.5 rounded-full bg-champagne" />
         </Link>
 
-        <div className="hidden items-center gap-8 lg:flex">
-          <ul className="flex items-center gap-8">
-            {NAV_LINKS.map((link) => (
-              <li
-                key={link.to}
-                className="relative"
-                onMouseEnter={() => link.dropdown && setActiveDropdown(link.dropdown)}
-                onMouseLeave={() => link.dropdown && setActiveDropdown('')}
-              >
-                <NavLink
-                  to={link.to}
-                  className={({ isActive }) =>
-                    `flex items-center gap-1 text-xs uppercase tracking-[0.2em] transition-colors duration-300 hover:text-champagne ${
-                      isActive ? 'text-champagne' : 'text-ivory/80'
-                    }`
-                  }
+        {/* Desktop Navigation */}
+        <ul className="hidden lg:flex items-center gap-7 text-xs uppercase tracking-[0.2em]">
+          {navLinks.map((link) => {
+            const isActive = location.pathname === link.path
+
+            if (link.hasDropdown) {
+              return (
+                <li
+                  key={link.name}
+                  className="relative group"
+                  onMouseEnter={() => setTravelDropdownOpen(true)}
+                  onMouseLeave={() => setTravelDropdownOpen(false)}
                 >
-                  {link.label}
-                  {link.dropdown && <ChevronDown size={14} className="text-ivory/60" />}
-                </NavLink>
-
-                {link.dropdown && activeDropdown === link.dropdown && (
-                  <div
-                    className="absolute left-0 top-full z-20 grid w-[24rem] grid-cols-[minmax(180px,1fr)_180px] gap-3 rounded-3xl border border-ivory/10 bg-charcoal/95 p-3 shadow-[0_20px_80px_rgba(0,0,0,0.45)]"
-                    onMouseEnter={() => setActiveDropdown(link.dropdown)}
-                    onMouseLeave={() => setActiveDropdown('')}
+                  <Link
+                    to={link.path}
+                    className={`flex items-center gap-1 py-1 transition-colors ${
+                      isActive ? 'text-champagne font-medium' : 'text-ivory/80 hover:text-champagne'
+                    }`}
                   >
-                    <ul className="flex flex-col gap-2">
-                      {getDropdownLinks(link.dropdown).map((item) => (
-                        <li key={item.to}>
-                          <Link
-                            to={item.to}
-                            onMouseEnter={() => handleItemHover(item)}
-                            className="block rounded-2xl px-4 py-2 text-sm text-ivory transition-colors duration-200 hover:bg-ivory/5 hover:text-champagne"
-                          >
-                            {item.label}
-                          </Link>
-                        </li>
-                      ))}
-                    </ul>
+                    <span>{link.name}</span>
+                    <ChevronDown size={12} className="transition-transform group-hover:rotate-180" />
+                  </Link>
 
-                    {previewItem && (
-                      <Link
-                        to={previewItem.to}
-                        className="relative overflow-hidden rounded-3xl bg-black/5 transition duration-300 hover:scale-[1.02]"
+                  {/* Mega Dropdown */}
+                  <AnimatePresence>
+                    {travelDropdownOpen && (
+                      <motion.div
+                        initial={{ opacity: 0, y: 10 }}
+                        animate={{ opacity: 1, y: 0 }}
+                        exit={{ opacity: 0, y: 10 }}
+                        className="absolute left-0 top-full pt-2 w-64 z-50"
                       >
-                        <img
-                          src={previewItem.image}
-                          alt={previewItem.label}
-                          className="h-48 w-full object-cover transition-transform duration-500"
-                        />
-                        <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent" />
-                        <div className="absolute bottom-4 left-4 right-4 text-sm text-ivory">
-                          <p className="font-display text-base leading-tight">{previewItem.label}</p>
+                        <div className="rounded-2xl border border-champagne/30 bg-charcoal p-3 shadow-2xl backdrop-blur-xl flex flex-col gap-1">
+                          <span className="px-3 py-1 text-[10px] uppercase tracking-widest text-champagne font-medium border-b border-ivory/10 mb-1">
+                            Regional Destinations
+                          </span>
+                          {TRAVEL_DESTINATIONS.map((dest) => (
+                            <Link
+                              key={dest.slug}
+                              to={`/travel/${dest.slug}`}
+                              className="flex items-center justify-between rounded-xl px-3 py-2 text-xs normal-case text-ivory/80 hover:bg-mist hover:text-champagne transition-colors"
+                            >
+                              <span>{dest.name}</span>
+                              <span className="text-[10px] text-ivory/40 uppercase">{dest.region}</span>
+                            </Link>
+                          ))}
                         </div>
-                      </Link>
+                      </motion.div>
                     )}
-                  </div>
-                )}
+                  </AnimatePresence>
+                </li>
+              )
+            }
+
+            return (
+              <li key={link.name}>
+                <Link
+                  to={link.path}
+                  className={`relative py-1 transition-colors ${
+                    isActive ? 'text-champagne font-medium' : 'text-ivory/80 hover:text-champagne'
+                  }`}
+                >
+                  {link.name}
+                  {isActive && (
+                    <motion.span
+                      layoutId="nav-underline"
+                      className="absolute left-0 bottom-0 h-0.5 w-full bg-champagne"
+                    />
+                  )}
+                </Link>
               </li>
-            ))}
-          </ul>
+            )
+          })}
+        </ul>
 
-          <Button to="/book-now" variant="primary" className="!px-6 !py-2.5 text-xs">
+        {/* Right Actions */}
+        <div className="flex items-center gap-3">
+          {/* Global Search Button */}
+          <button
+            onClick={openSearch}
+            title="Search site (Ctrl + K)"
+            className="flex items-center gap-1.5 rounded-full border border-ivory/15 bg-mist px-3 py-1.5 text-xs text-ivory/80 hover:border-champagne hover:text-champagne transition-all"
+          >
+            <Search size={14} />
+            <span className="hidden sm:inline text-[11px] uppercase tracking-wider">Search</span>
+          </button>
+
+          {/* Wishlist Indicator Button */}
+          <button
+            onClick={() => setWishlistOpen(true)}
+            title="Saved Wishlist Rooms"
+            className="relative flex h-9 w-9 items-center justify-center rounded-full border border-ivory/15 bg-mist text-ivory hover:border-champagne hover:text-champagne transition-all"
+          >
+            <Heart size={16} />
+            {wishlist.length > 0 && (
+              <span className="absolute -top-1 -right-1 flex h-4 w-4 items-center justify-center rounded-full bg-champagne text-[10px] font-bold text-obsidian">
+                {wishlist.length}
+              </span>
+            )}
+          </button>
+
+          {/* Compare Indicator */}
+          {compareList.length > 0 && (
+            <div
+              title="Comparing Rooms"
+              className="relative hidden sm:flex h-9 w-9 items-center justify-center rounded-full border border-champagne/40 bg-champagne/10 text-champagne"
+            >
+              <Scale size={16} />
+              <span className="absolute -top-1 -right-1 flex h-4 w-4 items-center justify-center rounded-full bg-champagne text-[10px] font-bold text-obsidian">
+                {compareList.length}
+              </span>
+            </div>
+          )}
+
+          {/* Book Now primary CTA */}
+          <Link
+            to="/contact"
+            className="hidden sm:inline-flex items-center justify-center rounded-full bg-gradient-to-r from-champagne via-champagne-light to-champagne px-5 py-2.5 text-xs uppercase tracking-widest font-semibold text-obsidian shadow-md hover:shadow-champagne/20 transition-all"
+          >
             Book Now
-          </Button>
-        </div>
+          </Link>
 
-        <button
-          aria-label="Toggle navigation menu"
-          aria-expanded={open}
-          onClick={() => setOpen((v) => !v)}
-          className="text-ivory lg:hidden"
-        >
-          {open ? <X size={26} /> : <Menu size={26} />}
-        </button>
+          {/* Mobile Hamburger Toggle */}
+          <button
+            onClick={() => setMobileMenuOpen((prev) => !prev)}
+            className="lg:hidden flex h-10 w-10 items-center justify-center rounded-full border border-ivory/15 bg-mist text-ivory"
+            aria-label="Toggle Navigation Menu"
+          >
+            {mobileMenuOpen ? <X size={20} /> : <Menu size={20} />}
+          </button>
+        </div>
       </nav>
 
+      {/* Mobile Navigation Drawer */}
       <AnimatePresence>
-        {open && (
+        {mobileMenuOpen && (
           <motion.div
             initial={{ opacity: 0, height: 0 }}
             animate={{ opacity: 1, height: 'auto' }}
             exit={{ opacity: 0, height: 0 }}
-            transition={{ duration: 0.4, ease: [0.16, 1, 0.3, 1] }}
-            className="overflow-hidden lg:hidden"
+            className="lg:hidden border-b border-ivory/10 bg-charcoal/95 backdrop-blur-xl px-6 py-6"
           >
-            <ul className="container-lux flex flex-col gap-6 py-8">
-              {NAV_LINKS.map((link) => (
-                <li key={link.to}>
-                  {link.dropdown ? (
-                    <>
-                      <div className="flex items-center justify-between gap-4">
-                        <NavLink
-                          to={link.to}
-                          onClick={() => setOpen(false)}
-                          className={({ isActive }) =>
-                            `font-display text-2xl transition-colors duration-300 ${
-                              isActive ? 'text-champagne' : 'text-ivory'
-                            }`
-                          }
-                        >
-                          {link.label}
-                        </NavLink>
-                        <button
-                          type="button"
-                          onClick={() =>
-                            setMobileSubmenu((current) => (current === link.dropdown ? '' : link.dropdown))
-                          }
-                          className="text-ivory"
-                          aria-label={`Toggle ${link.label} submenu`}
-                        >
-                          <ChevronDown
-                            size={18}
-                            className={`${mobileSubmenu === link.dropdown ? 'rotate-180' : ''} transition-transform duration-300`}
-                          />
-                        </button>
-                      </div>
-                      {mobileSubmenu === link.dropdown && (
-                        <ul className="mt-4 flex flex-col gap-3 border-l border-ivory/10 pl-4 text-sm text-ivory/70">
-                          {getDropdownLinks(link.dropdown).map((item) => (
-                            <li key={item.to}>
-                              <NavLink
-                                to={item.to}
-                                onClick={() => setOpen(false)}
-                                className="block transition-colors duration-200 hover:text-champagne"
-                              >
-                                {item.label}
-                              </NavLink>
-                            </li>
-                          ))}
-                        </ul>
-                      )}
-                    </>
-                  ) : (
-                    <NavLink
-                      to={link.to}
-                      onClick={() => setOpen(false)}
-                      className={({ isActive }) =>
-                        `font-display text-2xl transition-colors duration-300 ${
-                          isActive ? 'text-champagne' : 'text-ivory'
-                        }`
-                      }
-                    >
-                      {link.label}
-                    </NavLink>
-                  )}
+            <ul className="flex flex-col gap-4 text-sm uppercase tracking-widest">
+              {navLinks.map((link) => (
+                <li key={link.name}>
+                  <Link
+                    to={link.path}
+                    onClick={() => setMobileMenuOpen(false)}
+                    className="block py-1 text-ivory/90 hover:text-champagne"
+                  >
+                    {link.name}
+                  </Link>
                 </li>
               ))}
-              <li>
-                <Button to="/book-now" onClick={() => setOpen(false)} className="w-full">
-                  Book Now
-                </Button>
+              <li className="pt-2 border-t border-ivory/10">
+                <button
+                  onClick={() => {
+                    setMobileMenuOpen(false)
+                    setWishlistOpen(true)
+                  }}
+                  className="flex w-full items-center justify-between text-ivory/90 hover:text-champagne py-2"
+                >
+                  <span>Saved Rooms</span>
+                  {wishlist.length > 0 && (
+                    <span className="flex h-5 w-5 items-center justify-center rounded-full bg-champagne text-[10px] font-bold text-obsidian">
+                      {wishlist.length}
+                    </span>
+                  )}
+                </button>
               </li>
-              <li className="text-sm text-ivory/50">{SITE.phone}</li>
+              <li className="pt-4 border-t border-ivory/10">
+                <Link
+                  to="/contact"
+                  onClick={() => setMobileMenuOpen(false)}
+                  className="flex w-full items-center justify-center rounded-xl bg-champagne py-3 text-xs uppercase tracking-widest font-semibold text-obsidian"
+                >
+                  Book Now
+                </Link>
+              </li>
             </ul>
           </motion.div>
         )}
       </AnimatePresence>
+
+      <WishlistModal isOpen={wishlistOpen} onClose={() => setWishlistOpen(false)} />
     </header>
   )
 }
