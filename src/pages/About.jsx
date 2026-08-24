@@ -70,34 +70,6 @@ export default function About() {
         />
       </Helmet>
 
-      {/* Header */}
-      <section className="relative flex h-[60vh] items-end overflow-hidden">
-        <LazyImage
-          src="https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?q=80&w=2000&auto=format&fit=crop"
-          alt="Lagi Hotel grounds"
-          className="absolute inset-0 h-full w-full"
-        />
-        <div className="absolute inset-0 bg-gradient-to-t from-obsidian via-obsidian/30 to-obsidian/10" />
-        <div className="container-lux relative pb-16">
-          <motion.span
-            initial={{ opacity: 0, y: 16 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.8 }}
-            className="mb-4 block text-xs uppercase tracking-[0.35em] text-champagne-light"
-          >
-            Our Story
-          </motion.span>
-          <motion.h1
-            initial={{ opacity: 0, y: 24 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.9, delay: 0.15 }}
-            className="max-w-2xl text-5xl sm:text-6xl lg:text-7xl"
-          >
-            Built Slowly, On Purpose
-          </motion.h1>
-        </div>
-      </section>
-
       {/* Story */}
       <section className="container-lux py-24 sm:py-32">
         <div className="grid gap-16 lg:grid-cols-2 lg:items-center">

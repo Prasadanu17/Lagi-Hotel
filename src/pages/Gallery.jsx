@@ -3,7 +3,6 @@ import { Helmet } from 'react-helmet-async'
 import { motion, AnimatePresence } from 'framer-motion'
 import { Maximize2 } from 'lucide-react'
 import PageTransition from '../components/layout/PageTransition'
-import SectionHeading from '../components/ui/SectionHeading'
 import LazyImage from '../components/ui/LazyImage'
 import LightboxModal from '../components/common/LightboxModal'
 import { GALLERY_IMAGES } from '../data/content'
@@ -35,15 +34,7 @@ export default function Gallery() {
         />
       </Helmet>
 
-      {/* Header */}
-      <section className="container-lux pt-36 pb-16 sm:pt-44 sm:pb-20 text-center">
-        <SectionHeading
-          eyebrow="Visual Odyssey"
-          title="Sanctuary Photo Gallery"
-          subtitle="Explore the architecture, coastal vistas, and serene interiors of Lagi Hotel."
-          align="center"
-        />
-
+      <section className="container-lux pb-8 pt-4 text-center">
         {/* Category Tabs */}
         <div className="mt-10 flex flex-wrap justify-center gap-2">
           {CATEGORIES.map((cat) => (

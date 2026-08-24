@@ -29,16 +29,8 @@ export default function Dining() {
         />
       </Helmet>
 
-      {/* Header */}
-      <section className="container-lux pt-36 pb-16 sm:pt-44 sm:pb-20 text-center">
-        <SectionHeading
-          eyebrow="Culinary Heritage"
-          title="Fine Dining & Cellars"
-          subtitle="A feast for the senses, from morning organic harvests to twilight oceanfront grills."
-          align="center"
-        />
-
-        <div className="mt-8">
+      <section className="container-lux pb-16 pt-4 text-center">
+        <div className="mt-2">
           <Button onClick={() => setIsReserveOpen(true)} variant="primary">
             Reserve a Dining Table
           </Button>

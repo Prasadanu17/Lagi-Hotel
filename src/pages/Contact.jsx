@@ -4,7 +4,6 @@ import { motion } from 'framer-motion'
 import { MapPin, Phone, Mail, MessageCircle, Send, CheckCircle2, Loader2 } from 'lucide-react'
 import toast from 'react-hot-toast'
 import PageTransition from '../components/layout/PageTransition'
-import SectionHeading from '../components/ui/SectionHeading'
 import InteractiveHotelMap from '../components/travel/InteractiveHotelMap'
 import { siteConfig } from '../config/siteConfig'
 
@@ -66,17 +65,7 @@ export default function Contact() {
         />
       </Helmet>
 
-      {/* Header */}
-      <section className="container-lux pt-36 pb-16 sm:pt-44 sm:pb-20 text-center">
-        <SectionHeading
-          eyebrow="24/7 Concierge Support"
-          title="Contact Lagi Hotel"
-          subtitle="We are at your service for room reservations, dining bookings, and private transfers."
-          align="center"
-        />
-      </section>
-
-      <section className="container-lux pb-28">
+      <section className="container-lux pb-28 pt-4">
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-12 items-start">
           {/* Contact Details Column */}
           <div className="flex flex-col gap-6 rounded-3xl border border-ivory/10 bg-charcoal p-8">

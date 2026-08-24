@@ -3,7 +3,6 @@ import { Helmet } from 'react-helmet-async'
 import { motion } from 'framer-motion'
 import { Check, Calendar, Tag, ArrowRight } from 'lucide-react'
 import PageTransition from '../components/layout/PageTransition'
-import SectionHeading from '../components/ui/SectionHeading'
 import LazyImage from '../components/ui/LazyImage'
 import BookingFormModal from '../components/booking/BookingFormModal'
 import { OFFERS } from '../data/offers'
@@ -28,18 +27,8 @@ export default function Offers() {
         />
       </Helmet>
 
-      {/* Header */}
-      <section className="container-lux pt-36 pb-16 sm:pt-44 sm:pb-20 text-center">
-        <SectionHeading
-          eyebrow="Special Curations"
-          title="Offers & Escape Packages"
-          subtitle="Designed for romantic retreats, wellness journeys, and extended coastal stays."
-          align="center"
-        />
-      </section>
-
       {/* Packages Grid */}
-      <section className="container-lux pb-28">
+      <section className="container-lux pb-28 pt-4">
         <motion.div
           initial="hidden"
           animate="show"

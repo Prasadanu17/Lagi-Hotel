@@ -27,15 +27,7 @@ export default function Facilities() {
         />
       </Helmet>
 
-      {/* Header */}
-      <section className="container-lux pt-36 pb-16 sm:pt-44 sm:pb-20 text-center">
-        <SectionHeading
-          eyebrow="World-Class Experience"
-          title="Resort Facilities & Amenities"
-          subtitle="Designed to nurture wellness, deep relaxation, culinary indulgence, and seamless security."
-          align="center"
-        />
-
+      <section className="container-lux pb-16 pt-4 text-center">
         {/* Category Tabs */}
         <div className="mt-10 flex flex-wrap justify-center gap-2">
           {FACILITY_CATEGORIES.map((cat) => (

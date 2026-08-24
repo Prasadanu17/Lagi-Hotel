@@ -11,10 +11,13 @@ import { CompareProvider } from '../context/CompareContext'
 import { SearchProvider } from '../context/SearchContext'
 import { useLenis } from '../hooks/useLenis'
 import { useScrollToTop } from '../hooks/useScrollToTop'
+import PageBreadcrumb from '../components/layout/PageBreadcrumb'
+import { usePageBreadcrumbMeta } from '../hooks/usePageBreadcrumb'
 
 function LayoutInner() {
   useLenis()
   useScrollToTop()
+  const breadcrumb = usePageBreadcrumbMeta()
 
   return (
     <div className="relative flex min-h-screen flex-col bg-obsidian text-ivory">
@@ -31,6 +34,7 @@ function LayoutInner() {
       />
       <Navbar />
       <main className="flex-1">
+        {breadcrumb && <PageBreadcrumb {...breadcrumb} />}
         <Outlet />
       </main>
       <Footer />

@@ -4,7 +4,6 @@ import { motion } from 'framer-motion'
 import { Calendar, CheckCircle2, ShieldCheck, CreditCard, Send, Loader2 } from 'lucide-react'
 import toast from 'react-hot-toast'
 import PageTransition from '../components/layout/PageTransition'
-import SectionHeading from '../components/ui/SectionHeading'
 import { ROOMS } from '../data/rooms'
 import { siteConfig } from '../config/siteConfig'
 
@@ -82,17 +81,7 @@ export default function BookNow() {
         />
       </Helmet>
 
-      {/* Header */}
-      <section className="container-lux pt-36 pb-12 sm:pt-44 text-center">
-        <SectionHeading
-          eyebrow="Direct Reservation"
-          title="Reserve Your Sanctuary"
-          subtitle="Instant booking inquiry with zero reservation fees and flexible cancellation."
-          align="center"
-        />
-      </section>
-
-      <section className="container-lux pb-28">
+      <section className="container-lux pb-28 pt-4">
         {confirmed ? (
           <div className="max-w-2xl mx-auto rounded-3xl border border-champagne/30 bg-charcoal p-10 text-center flex flex-col items-center gap-4">
             <CheckCircle2 size={54} className="text-champagne" />

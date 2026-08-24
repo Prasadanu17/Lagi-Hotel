@@ -42,15 +42,7 @@ export default function Travel() {
         />
       </Helmet>
 
-      {/* Header */}
-      <section className="container-lux pt-36 pb-12 sm:pt-44 sm:pb-16 text-center">
-        <SectionHeading
-          eyebrow="Regional Discovery"
-          title="Explore the Surroundings"
-          subtitle="From coastal cliffs and heritage tea gardens to secret waterfalls and local artisanal markets."
-          align="center"
-        />
-
+      <section className="container-lux pb-8 pt-4 text-center">
         {/* Destination Category Filters */}
         <div className="mt-8 flex flex-wrap justify-center gap-2">
           {DESTINATION_FILTERS.map((cat) => (

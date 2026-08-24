@@ -55,7 +55,7 @@ export default function RoomDetail() {
       </Helmet>
 
       {/* Top Banner & Gallery */}
-      <section className="container-lux pt-32 pb-12 sm:pt-40">
+      <section className="container-lux pb-12 pt-4">
         <div className="flex items-center justify-between mb-6">
           <Link
             to="/rooms"

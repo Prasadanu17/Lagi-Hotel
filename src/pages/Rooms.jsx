@@ -94,15 +94,7 @@ export default function Rooms() {
         />
       </Helmet>
 
-      {/* Page Header */}
-      <section className="container-lux pt-36 pb-12 sm:pt-44 sm:pb-16 text-center">
-        <SectionHeading
-          eyebrow="Accommodations"
-          title="Sanctuaries & Suites"
-          subtitle="Designed for restorative quietness, panoramic horizons, and refined coastal living."
-          align="center"
-        />
-
+      <section className="container-lux pb-12 pt-4 text-center">
         {/* Top Action Bar */}
         <div className="mt-8 flex flex-wrap items-center justify-center gap-3">
           <button

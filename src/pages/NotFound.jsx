@@ -9,7 +9,7 @@ export default function NotFound() {
       <Helmet>
         <title>Page Not Found — Lagi Hotel</title>
       </Helmet>
-      <section className="flex min-h-[70vh] flex-col items-center justify-center gap-6 px-6 text-center">
+      <section className="flex min-h-[50vh] flex-col items-center justify-center gap-6 px-6 py-12 text-center">
         <motion.span
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}

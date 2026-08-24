@@ -11,6 +11,7 @@ const Travel = lazy(() => import('../pages/Travel'))
 const Gallery = lazy(() => import('../pages/Gallery'))
 const Contact = lazy(() => import('../pages/Contact'))
 const NotFound = lazy(() => import('../pages/NotFound'))
+const ExploreRinchenpong = lazy(() => import('../pages/ExploreRinchenpong'))
 
 function withSuspense(Component) {
   return (
@@ -34,6 +35,7 @@ const router = createBrowserRouter([
       { path: '/contact', element: withSuspense(Contact) },
       { path: '/booking', element: withSuspense(Contact) },
       { path: '/book-now', element: withSuspense(Contact) },
+      { path: '/explore-rinchenpong', element: withSuspense(ExploreRinchenpong) },
       { path: '/facilities', element: <Navigate to="/#facilities" replace /> },
       { path: '/dining', element: <Navigate to="/#dining" replace /> },
       { path: '/offers', element: <Navigate to="/#offers" replace /> },

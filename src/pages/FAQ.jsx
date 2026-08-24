@@ -3,7 +3,6 @@ import { Helmet } from 'react-helmet-async'
 import { motion } from 'framer-motion'
 import { Search, HelpCircle, MessageSquare } from 'lucide-react'
 import PageTransition from '../components/layout/PageTransition'
-import SectionHeading from '../components/ui/SectionHeading'
 import Button from '../components/ui/Button'
 import { FAQ_ITEMS, FAQ_CATEGORIES } from '../data/faq'
 
@@ -33,15 +32,7 @@ export default function FAQ() {
         />
       </Helmet>
 
-      {/* Header */}
-      <section className="container-lux pt-36 pb-12 sm:pt-44 sm:pb-16 text-center">
-        <SectionHeading
-          eyebrow="Help & Knowledge Base"
-          title="Frequently Asked Questions"
-          subtitle="Everything you need to know about your stay, policies, and resort amenities."
-          align="center"
-        />
-
+      <section className="container-lux pb-12 pt-4 text-center">
         {/* Search Bar */}
         <div className="mt-8 max-w-xl mx-auto relative">
           <Search size={18} className="absolute left-4 top-1/2 -translate-y-1/2 text-champagne" />

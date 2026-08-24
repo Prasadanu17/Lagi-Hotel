@@ -92,6 +92,13 @@ export default function Navbar() {
                         className="absolute left-0 top-full pt-2 w-64 z-50"
                       >
                         <div className="rounded-2xl border border-champagne/30 bg-charcoal p-3 shadow-2xl backdrop-blur-xl flex flex-col gap-1">
+                          <Link
+                            to="/explore-rinchenpong"
+                            className="flex items-center justify-between rounded-xl px-3 py-2 text-xs normal-case font-medium text-champagne bg-champagne/10 hover:bg-champagne/20 transition-colors mb-2"
+                          >
+                            <span>Explore Rinchenpong</span>
+                            <span className="text-[10px] uppercase">Experience</span>
+                          </Link>
                           <span className="px-3 py-1 text-[10px] uppercase tracking-widest text-champagne font-medium border-b border-ivory/10 mb-1">
                             Regional Destinations
                           </span>
