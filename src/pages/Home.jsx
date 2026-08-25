@@ -28,68 +28,68 @@ const WHY_STAY_FEATURES = [
   {
     id: 'location',
     icon: MapPin,
-    title: 'Prime Coastal Location',
-    text: 'Elevated 400m above sea level with private beach access and quiet horizon vistas.',
-    extendedText: 'Lagi Hotel sits directly on an elevated coastal cliffline with private gated beach access, away from crowded tourist roads while staying 15 minutes from key historical towns.',
+    title: 'A Quiet Himalayan Base',
+    text: 'Set above the western valleys of Sikkim, with forest paths and mountain light at the door.',
+    extendedText: 'Lagi Hotel is a calm base for discovering Sikkim, positioned close to forest trails, monastery towns, and the winding roads that lead deeper into the Himalayas.',
   },
   {
     id: 'butler',
     icon: HeartHandshake,
-    title: '24/7 Butler Hospitality',
-    text: 'Attentive, discreet service anticipating every request before it is spoken.',
-    extendedText: 'Our dedicated private butler team provides packing/unpacking valet services, personalized daily itinerary setup, in-suite dining presentation, and round-the-clock assistance.',
+    title: 'Thoughtful Mountain Hospitality',
+    text: 'Attentive, discreet service shaped around unhurried days and meaningful discovery.',
+    extendedText: 'Our hospitality team helps shape thoughtful days across Sikkim, from local food and monastery visits to scenic drives and quiet walks through the hills.',
   },
   {
     id: 'dining',
     icon: Award,
-    title: 'Michelin-Caliber Gastronomy',
-    text: 'Fresh local catches and organic farm harvests paired with over 350 rare cellar vintages.',
-    extendedText: 'Our culinary team works with local small-batch organic farms and artisanal sea fisherman daily. Enjoy somatic sommelier wine tastings in our subterranean temperature-controlled cellar.',
+    title: 'Himalayan Table',
+    text: 'Seasonal ingredients, Sikkimese flavours, and warm meals made for cool mountain evenings.',
+    extendedText: 'Our kitchen brings together seasonal produce, local grains, mountain herbs, and familiar Sikkimese flavours in a relaxed dining experience.',
   },
   {
     id: 'security',
     icon: ShieldCheck,
-    title: 'Guaranteed Peace & Security',
-    text: 'Private gated reserve with EV charging, 100% generator backup, and high-speed Wi-Fi.',
-    extendedText: 'Complete perimeter security, encrypted 1Gbps fiber internet for remote executives, high-standard hygiene protocols, and zero-downtime generator systems.',
+    title: 'Room To Breathe',
+    text: 'A considered retreat where quiet, comfort, and clean mountain air set the pace.',
+    extendedText: 'Settle into a restorative retreat with considered comforts, reliable connectivity, and space to slow down between Sikkim adventures.',
   },
 ]
 
 const NEARBY_EXPERIENCES = [
   {
-    heading: 'Taste what the locals eat',
-    caption: 'Hidden Food Gems',
-    text: 'Beyond Mall Road and tourist menus lies the real flavour of Darjeeling. From steaming momos in tucked-away corners to family-run kitchens and early-morning tea stalls, discover the spots locals swear by.',
-    button: 'Explore food',
-    image: 'https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=1400&auto=format&fit=crop',
+    heading: 'Follow the road into the hills',
+    caption: 'SCENIC MOUNTAIN ROUTES',
+    text: 'Wind through forested ridges, village paths, and high valleys where every turn reveals another shape of Sikkim.',
+    button: 'Plan your route',
+    image: 'https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?q=80&w=1400&auto=format&fit=crop',
   },
   {
-    heading: 'Skip the tourist traps',
-    caption: 'Real local spots',
-    text: 'Trade crowded menus for neighbourhood tables and streetside vendors that are loved by people who live here, not by passing tour groups.',
-    button: 'Find local eats',
-    image: 'https://images.unsplash.com/photo-1498654896293-37aacf113fd9?q=80&w=1400&auto=format&fit=crop',
+    heading: 'Meet Sikkim at its quietest',
+    caption: 'FOREST AND VILLAGE WALKS',
+    text: 'Take the slower path through rhododendron forest, terraced villages, and viewpoints known best by the people who live here.',
+    button: 'Discover local walks',
+    image: 'https://images.unsplash.com/photo-1470770841072-f978cf4d019e?q=80&w=1400&auto=format&fit=crop',
   },
   {
-    heading: 'Find places locals trust',
-    caption: 'Off the beaten path',
-    text: 'Discover intimate cafés, hidden food stalls, and small restaurants that prioritise flavour, community, and the stories behind every meal.',
-    button: 'See the guide',
-    image: 'https://images.unsplash.com/photo-1472214103451-9374bd1c798e?q=80&w=1400&auto=format&fit=crop',
+    heading: 'Pause at a monastery bell',
+    caption: 'SPIRITUAL LANDMARKS',
+    text: 'Let the day widen around hilltop monasteries, prayer flags, and the stillness of a valley held in cloud.',
+    button: 'Explore monasteries',
+    image: 'https://images.unsplash.com/photo-1509395176047-4a66953fd231?q=80&w=1400&auto=format&fit=crop',
   },
   {
-    heading: 'Transparent fares. Reliable rides.',
-    caption: 'Travel with confidence',
-    text: 'Move between destinations with ease — expert recommendations, reliable transfers, and local guidance so nothing gets in the way of the day.',
-    button: 'Book transport',
-    image: 'https://images.unsplash.com/photo-1556740738-b6a63e27c4df?q=80&w=1400&auto=format&fit=crop',
+    heading: 'Let the clouds choose the pace',
+    caption: 'HIGH-ALTITUDE DAYS',
+    text: 'Build in room for weather, wonder, and the unexpected views that make a Himalayan journey feel personal.',
+    button: 'Build an itinerary',
+    image: 'https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?q=80&w=1400&auto=format&fit=crop',
   },
   {
-    heading: 'Go beyond sightseeing',
-    caption: 'More than the checklist',
-    text: 'This section is not about ticking boxes — it is about discovering the meals, walks, and hidden moments that make the destination feel alive.',
-    button: 'Explore more',
-    image: 'https://images.unsplash.com/photo-1494526585095-c41746248156?q=80&w=1400&auto=format&fit=crop',
+    heading: 'Go beyond the viewpoint',
+    caption: 'THE SIKKIM EDIT',
+    text: 'Trade the checklist for a day that stays with you: a warm kitchen, a forest trail, a village story, a mountain suddenly lit.',
+    button: 'Explore Sikkim',
+    image: 'https://images.unsplash.com/photo-1508873699372-7ae6d8a4e071?q=80&w=1400&auto=format&fit=crop',
   },
 ]
 
@@ -164,10 +164,10 @@ export default function Home() {
       
      
         {/* 8. Experiences Nearby */}
-      <section className="container-lux py-24 sm:py-32 border-t border-ivory/10">
-        <div className="grid grid-cols-1 gap-12 lg:grid-cols-12">
-          <div className="col-span-1 lg:col-span-6 pr-0 lg:pr-24 pl-0 lg:pl-20">
-            <div className="sticky top-36">
+      <section className="container-lux border-t border-ivory/10 py-8 sm:py-24 lg:py-32">
+        <div className="grid min-w-0 grid-cols-12 gap-3 sm:gap-12">
+          <div className="col-span-5 min-w-0 pr-0 lg:col-span-6 lg:pr-24 lg:pl-20">
+            <div className="relative sticky top-20 md:top-36">
               <AnimatePresence mode="wait">
                 <motion.div
                   key={activeIndex}
@@ -177,22 +177,22 @@ export default function Home() {
                   transition={{ duration: 0.6, ease: [0.16, 1, 0.3, 1] }}
                   className="max-w-lg"
                 >
-                  <p className="text-[10px] md:text-[12px] font-bold tracking-[0.25em] uppercase text-champagne mb-2">
+                  <p className="text-[7px] sm:text-[10px] md:text-[12px] font-bold tracking-[0.18em] sm:tracking-[0.25em] uppercase text-champagne mb-1 sm:mb-2">
                     EXPERIENCES NEARBY
                   </p>
-                  <h2 className="mt-2 md:mt-4 text-[28px] md:text-[40px] lg:text-[48px] leading-[1.1] tracking-[-0.02em] font-display text-ivory whitespace-pre-line">
+                  <h2 className="mt-1 sm:mt-2 md:mt-4 text-[19px] sm:text-[28px] md:text-[40px] lg:text-[48px] leading-[1.05] sm:leading-[1.1] tracking-[-0.02em] font-display text-ivory whitespace-pre-line">
                     {activeItem.heading}
                   </h2>
-                  <p className="mt-3 md:mt-5 text-[14px] md:text-[20px] uppercase tracking-wide font-medium text-champagne-light">
+                  <p className="mt-2 sm:mt-3 md:mt-5 text-[9px] sm:text-[14px] md:text-[20px] uppercase tracking-[0.02em] sm:tracking-wide font-medium text-champagne-light">
                     {activeItem.caption}
                   </p>
-                  <p className="mt-4 md:mt-6 text-[14px] sm:text-[16px] leading-[1.6] text-ivory/80">
+                  <p className="mt-2 sm:mt-4 md:mt-6 text-[9px] sm:text-[14px] md:text-[16px] leading-[1.45] sm:leading-[1.6] text-ivory/80">
                     {activeItem.text}
                   </p>
                   <Button
                     to="/travel"
                     variant="outline"
-                    className="mt-8 md:mt-14 inline-flex items-center gap-3 md:gap-5"
+                    className="mt-5 px-3 py-2 text-[9px] md:mt-14 md:px-8 md:py-3.5 md:text-sm inline-flex items-center gap-2 md:gap-5"
                   >
                     <span>{activeItem.button}</span>
                   </Button>
@@ -201,8 +201,8 @@ export default function Home() {
             </div>
           </div>
 
-          <div className="col-span-1 lg:col-span-6">
-            <div className="space-y-28">
+          <div className="col-span-7 min-w-0 lg:col-span-6">
+            <div className="space-y-8 sm:space-y-20 lg:space-y-28">
               {NEARBY_EXPERIENCES.map((item, index) => (
                 <motion.section
                   key={item.heading}
@@ -214,7 +214,7 @@ export default function Home() {
                   viewport={{ once: false, amount: 0.55 }}
                   transition={{ duration: 0.75, ease: [0.16, 1, 0.3, 1] }}
                 >
-                  <div className="h-[70vh] w-full">
+                  <div className={`${index === activeIndex ? 'block' : 'hidden'} h-[clamp(260px,70vh,520px)] w-full sm:h-[64vh] sm:min-h-0 sm:max-h-none sm:block lg:h-[70vh]`}>
                     <div className="h-full w-full overflow-hidden bg-neutral-900 shadow-[0_10px_30px_rgba(0,0,0,0.4)] relative rounded-3xl">
                       <LazyImage
                         src={item.image}
@@ -235,8 +235,8 @@ export default function Home() {
         <div className="grid gap-12 lg:grid-cols-2 lg:items-center">
           <SectionHeading
             eyebrow="Sanctuary of Stillness"
-            title="A Coastal Heritage Built Slowly, On Purpose"
-            subtitle="Nestled along a secluded ocean cliffline, Lagi Hotel offers 12 acres of tropical gardens, private plunge pool villas, and Michelin-inspired farm-to-table gastronomy."
+            title="Sikkim — A Land Beyond the Ordinary"
+            subtitle="A considered Himalayan retreat shaped by forest light, generous stillness, and the mountain roads that lead deeper into Sikkim."
           />
           <motion.div
             initial="hidden"
