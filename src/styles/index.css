@@ -107,6 +107,73 @@ h1, h2, h3, h4, h5, h6 {
   padding-inline: 1.5rem;
 }
 
+.cinematic-hero {
+  --hero-scroll-depth: 0;
+  isolation: isolate;
+}
+
+.cinematic-hero__media {
+  transform-origin: center center;
+  will-change: transform;
+}
+
+.cinematic-hero__scene {
+  overflow: hidden;
+  will-change: opacity, transform;
+}
+
+.cinematic-hero__scene > video,
+.cinematic-hero__scene > div {
+  filter: saturate(0.82) contrast(1.04);
+}
+
+.hero-scroll-line {
+  display: block;
+  width: 1px;
+  height: 42px;
+  background: linear-gradient(to bottom, transparent, var(--color-champagne));
+  animation: scroll-line 2s var(--ease-lux) infinite;
+}
+
+@keyframes scroll-line {
+  0%, 100% { transform: scaleY(0.55); transform-origin: top; opacity: 0.45; }
+  50% { transform: scaleY(1); transform-origin: top; opacity: 1; }
+}
+
+@media (max-width: 767px) {
+  .cinematic-hero {
+    min-height: 100svh;
+  }
+
+  .cinematic-hero__media {
+    inset: -3%;
+  }
+
+  .cinematic-hero__scene > video,
+  .cinematic-hero__scene > div {
+    filter: saturate(0.78) contrast(1.02);
+  }
+
+  .cinematic-hero h1 {
+    font-size: clamp(2.75rem, 13vw, 4.5rem);
+    line-height: 0.92;
+  }
+
+  .cinematic-hero .container-lux {
+    padding-inline: 1.25rem;
+  }
+
+  .cinematic-hero .hero-scroll-line {
+    height: 32px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-scroll-line { animation: none; }
+  .cinematic-hero__media,
+  .cinematic-hero__scene { will-change: auto; }
+}
+
 @media (min-width: 768px) {
   .container-lux {
     padding-inline: 3rem;
