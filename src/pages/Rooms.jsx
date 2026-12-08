@@ -9,6 +9,7 @@ import RoomCard from '../components/rooms/RoomCard'
 import RoomFilterSidebar from '../components/rooms/RoomFilterSidebar'
 import MobileFilterDrawer from '../components/rooms/MobileFilterDrawer'
 import RoomRecommenderModal from '../components/rooms/RoomRecommenderModal'
+import AccommodationsTariffSection from '../components/sections/AccommodationsTariffSection'
 import { ROOMS } from '../data/rooms'
 import { useWishlist } from '../context/WishlistContext'
 import { useCompare } from '../context/CompareContext'
@@ -233,6 +234,9 @@ export default function Rooms() {
         resetFilters={resetFilters}
         totalResults={filteredRooms.length}
       />
+
+      {/* Meal Plans, Accommodations, Full Tariff & Dining/Parking */}
+      <AccommodationsTariffSection />
 
       {/* Recently Viewed Rooms */}
       {recentlyViewedRooms.length > 0 && (

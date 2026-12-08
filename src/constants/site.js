@@ -23,7 +23,7 @@ export const SITE = {
     { label: 'Facebook', href: 'https://facebook.com' },
     { label: 'Pinterest', href: 'https://pinterest.com' },
   ],
-  web3formsAccessKey: 'YOUR_WEB3FORMS_ACCESS_KEY',
+  web3formsAccessKey: import.meta.env.VITE_WEB3FORMS_ACCESS_KEY || 'YOUR_WEB3FORMS_ACCESS_KEY',
 }
 
 export const ROOM_LINKS = ROOMS.map((room) => ({

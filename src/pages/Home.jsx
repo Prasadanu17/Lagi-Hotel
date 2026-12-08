@@ -8,7 +8,7 @@ import Hero from '../components/sections/Hero'
 import SectionHeading from '../components/ui/SectionHeading'
 import RoomCard from '../components/rooms/RoomCard'
 import ExperiencesNearbySection from '../components/sections/ExperiencesNearbySection'
-import InteractiveHotelMap from '../components/travel/InteractiveHotelMap'
+import PremiumAmenitiesSection from '../components/sections/PremiumAmenitiesSection'
 import WeatherDashboard from '../components/common/WeatherDashboard'
 import LazyImage from '../components/ui/LazyImage'
 import Button from '../components/ui/Button'
@@ -425,10 +425,12 @@ export default function Home() {
 
     
 
-      {/* 9. Interactive Map & Climate */}
+      {/* 8. What We Offer — Premium Amenities */}
+      <PremiumAmenitiesSection />
+
+      {/* 9. Climate */}
       <section className="container-lux py-20 sm:py-28 border-t border-ivory/10 flex flex-col gap-12">
         <WeatherDashboard />
-        <InteractiveHotelMap />
       </section>
 
       {/* 11. Guest Reviews with Filter Tabs */}

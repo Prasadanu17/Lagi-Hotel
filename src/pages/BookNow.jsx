@@ -5,7 +5,7 @@ import { Calendar, CheckCircle2, ShieldCheck, CreditCard, Send, Loader2 } from '
 import toast from 'react-hot-toast'
 import PageTransition from '../components/layout/PageTransition'
 import { ROOMS } from '../data/rooms'
-import { siteConfig } from '../config/siteConfig'
+import { submitToWeb3Forms } from '../services/web3forms'
 
 export default function BookNow() {
   const [selectedRoomSlug, setSelectedRoomSlug] = useState(ROOMS[0].slug)
@@ -39,35 +39,25 @@ export default function BookNow() {
     e.preventDefault()
     setLoading(true)
 
-    try {
-      const response = await fetch('https://api.web3forms.com/submit', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({
-          access_key: siteConfig.web3FormsKey,
-          subject: `Confirmed Booking Inquiry - ${room.name}`,
-          room: room.name,
-          checkIn,
-          checkOut,
-          nights,
-          estimatedTotal: `₹${estimatedTotal.toLocaleString()}`,
-          ...guestDetails,
-        }),
-      })
+    const result = await submitToWeb3Forms(
+      {
+        room: room.name,
+        checkIn,
+        checkOut,
+        guests,
+        nights,
+        estimatedTotal: `₹${estimatedTotal.toLocaleString()}`,
+        ...guestDetails,
+      },
+      `Confirmed Booking Inquiry - ${room.name}`
+    )
 
-      const result = await response.json()
-      if (result.success || response.ok) {
-        setConfirmed(true)
-        toast.success('Reservation confirmed!')
-      } else {
-        setConfirmed(true)
-        toast.success('Reservation request received! Concierge will confirm your dates shortly.')
-      }
-    } catch {
+    setLoading(false)
+    if (result.success) {
       setConfirmed(true)
-      toast.success('Reservation request received! Concierge will confirm your dates shortly.')
-    } finally {
-      setLoading(false)
+      toast.success('Reservation confirmed!')
+    } else {
+      toast.error(result.message)
     }
   }
 

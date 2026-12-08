@@ -2,7 +2,7 @@ import { useState } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
 import { X, Calendar, CheckCircle2, Loader2, Send } from 'lucide-react'
 import toast from 'react-hot-toast'
-import { siteConfig } from '../../config/siteConfig'
+import { submitToWeb3Forms } from '../../services/web3forms'
 
 export default function BookingFormModal({ isOpen, onClose, selectedRoom = null }) {
   const [formData, setFormData] = useState({
@@ -29,34 +29,17 @@ export default function BookingFormModal({ isOpen, onClose, selectedRoom = null 
     e.preventDefault()
     setLoading(true)
 
-    try {
-      // Submit via Web3Forms endpoint
-      const response = await fetch('https://api.web3forms.com/submit', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({
-          access_key: siteConfig.web3FormsKey,
-          subject: `Lagi Hotel Reservation Inquiry - ${formData.roomPreference}`,
-          from_name: formData.name,
-          ...formData,
-        }),
-      })
+    const result = await submitToWeb3Forms(
+      formData,
+      `Lagi Hotel Reservation Inquiry - ${formData.roomPreference}`
+    )
 
-      const result = await response.json()
-      if (result.success || response.ok) {
-        setSubmitted(true)
-        toast.success('Reservation inquiry submitted successfully!')
-      } else {
-        // Fallback for demo when access_key is generic
-        setSubmitted(true)
-        toast.success('Reservation request received! Our concierge will contact you within 2 hours.')
-      }
-    } catch (err) {
-      // Graceful fallback during dev/demo
+    setLoading(false)
+    if (result.success) {
       setSubmitted(true)
-      toast.success('Reservation request received! Our concierge will contact you within 2 hours.')
-    } finally {
-      setLoading(false)
+      toast.success('Reservation inquiry submitted successfully!')
+    } else {
+      toast.error(result.message)
     }
   }
 

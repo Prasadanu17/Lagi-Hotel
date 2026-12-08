@@ -6,6 +6,7 @@ import toast from 'react-hot-toast'
 import PageTransition from '../components/layout/PageTransition'
 import InteractiveHotelMap from '../components/travel/InteractiveHotelMap'
 import { siteConfig } from '../config/siteConfig'
+import { submitToWeb3Forms } from '../services/web3forms'
 
 export default function Contact() {
   const [formData, setFormData] = useState({
@@ -26,30 +27,17 @@ export default function Contact() {
     e.preventDefault()
     setLoading(true)
 
-    try {
-      const response = await fetch('https://api.web3forms.com/submit', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({
-          access_key: siteConfig.web3FormsKey,
-          from_name: formData.name,
-          ...formData,
-        }),
-      })
+    const result = await submitToWeb3Forms(
+      formData,
+      `New Contact Message — ${formData.subject || 'General Inquiry'}`
+    )
 
-      const result = await response.json()
-      if (result.success || response.ok) {
-        setSubmitted(true)
-        toast.success('Message sent to Concierge!')
-      } else {
-        setSubmitted(true)
-        toast.success('Message received! Our team will respond shortly.')
-      }
-    } catch {
+    setLoading(false)
+    if (result.success) {
       setSubmitted(true)
-      toast.success('Message received! Our team will respond shortly.')
-    } finally {
-      setLoading(false)
+      toast.success('Message sent to Concierge!')
+    } else {
+      toast.error(result.message)
     }
   }
 

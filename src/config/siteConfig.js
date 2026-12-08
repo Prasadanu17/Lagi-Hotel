@@ -16,7 +16,7 @@ export const siteConfig = {
   reservationsEmail: 'reservations@lagihotel.com',
   checkInTime: '2:00 PM',
   checkOutTime: '11:00 AM',
-  web3FormsKey: 'YOUR_WEB3FORMS_ACCESS_KEY', // Fallback access key for demo
+  web3FormsKey: import.meta.env.VITE_WEB3FORMS_ACCESS_KEY || 'YOUR_WEB3FORMS_ACCESS_KEY',
   currency: '₹',
   currencyCode: 'INR',
   social: {
