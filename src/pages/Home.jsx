@@ -9,6 +9,8 @@ import SectionHeading from '../components/ui/SectionHeading'
 import RoomCard from '../components/rooms/RoomCard'
 import ExperiencesNearbySection from '../components/sections/ExperiencesNearbySection'
 import PremiumAmenitiesSection from '../components/sections/PremiumAmenitiesSection'
+import FarmAndWorkSection from '../components/sections/FarmAndWorkSection'
+import StoriesMomentsSection from '../components/sections/StoriesMomentsSection'
 import WeatherDashboard from '../components/common/WeatherDashboard'
 import LazyImage from '../components/ui/LazyImage'
 import Button from '../components/ui/Button'
@@ -164,7 +166,7 @@ export default function Home() {
       
      
         {/* 8. Experiences Nearby */}
-      <section className="container-lux border-t border-ivory/10 py-8 sm:py-24 lg:py-32">
+      <section className="container-lux border-t border-ivory/10 py-10 sm:py-14">
         <div className="grid min-w-0 grid-cols-12 gap-3 sm:gap-12">
           <div className="col-span-5 min-w-0 pr-0 lg:col-span-6 lg:pr-24 lg:pl-20">
             <div className="relative sticky top-20 md:top-36">
@@ -231,7 +233,7 @@ export default function Home() {
       </section>
      
       {/* 3. Welcome / About Sanctuary */}
-      <section className="container-lux py-20 sm:py-28">
+      <section className="container-lux py-10 sm:py-14">
         <div className="grid gap-12 lg:grid-cols-2 lg:items-center">
           <SectionHeading
             eyebrow="Sanctuary of Stillness"
@@ -264,7 +266,7 @@ export default function Home() {
       </section>
 
       {/* 4. Featured Rooms */}
-      <section className="container-lux py-20 sm:py-28 border-t border-ivory/10">
+      <section className="container-lux py-10 sm:py-14 border-t border-ivory/10">
         <div className="flex flex-col md:flex-row items-start md:items-end justify-between gap-6 mb-12">
           <SectionHeading
             eyebrow="Accommodations"
@@ -290,7 +292,7 @@ export default function Home() {
       </section>
 
       {/* 5. Why Stay With Us */}
-      <section className="container-lux py-20 sm:py-28">
+      <section className="container-lux py-10 sm:py-14">
         <SectionHeading
           align="center"
           eyebrow="Excellence in Hospitality"
@@ -331,7 +333,7 @@ export default function Home() {
       </section>
 
       {/* 6. Special Offers */}
-      <section className="container-lux py-20 sm:py-28 border-t border-ivory/10">
+      <section className="container-lux py-10 sm:py-14 border-t border-ivory/10">
         <SectionHeading
           align="center"
           eyebrow="Curated Escapes"
@@ -377,7 +379,7 @@ export default function Home() {
       </section>
 
       {/* 7. Dining Section */}
-      <section className="container-lux py-20 sm:py-28 border-t border-ivory/10">
+      <section className="container-lux py-10 sm:py-14 border-t border-ivory/10">
         <div className="flex flex-col items-center text-center mb-10">
           <SectionHeading
             align="center"
@@ -428,13 +430,16 @@ export default function Home() {
       {/* 8. What We Offer — Premium Amenities */}
       <PremiumAmenitiesSection />
 
+      {/* 8b. Farm to Table & Work & Unwind */}
+      <FarmAndWorkSection />
+
       {/* 9. Climate */}
-      <section className="container-lux py-20 sm:py-28 border-t border-ivory/10 flex flex-col gap-12">
+      <section className="container-lux py-10 sm:py-14 border-t border-ivory/10 flex flex-col gap-10">
         <WeatherDashboard />
       </section>
 
       {/* 11. Guest Reviews with Filter Tabs */}
-      <section className="container-lux py-20 sm:py-28 border-t border-ivory/10">
+      <section className="container-lux py-10 sm:py-14 border-t border-ivory/10">
         <div className="flex flex-col items-center text-center mb-10">
           <div className="inline-flex items-center gap-2 rounded-full bg-champagne/10 border border-champagne/30 px-4 py-1.5 text-xs text-champagne font-semibold mb-3">
             ★ 4.8 / 5 Overall Guest Rating
@@ -494,7 +499,7 @@ export default function Home() {
       </section>
 
       {/* 12. FAQ Accordion */}
-      <section className="container-lux py-20 sm:py-28 border-t border-ivory/10">
+      <section className="container-lux py-10 sm:py-14 border-t border-ivory/10">
         <div className="max-w-3xl mx-auto">
           <SectionHeading
             align="center"
@@ -528,6 +533,9 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      {/* 12b. Stories & Moments (Compact) */}
+      <StoriesMomentsSection />
 
       {/* 13. Contact CTA Banner */}
       <section className="container-lux pb-24 sm:pb-32">

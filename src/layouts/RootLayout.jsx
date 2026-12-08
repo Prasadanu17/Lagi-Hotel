@@ -4,6 +4,7 @@ import Navbar from '../components/layout/Navbar'
 import Footer from '../components/layout/Footer'
 import GlobalSearchModal from '../components/common/GlobalSearchModal'
 import MobileStickyBar from '../components/common/MobileStickyBar'
+import FloatingActions from '../components/common/FloatingActions'
 import RoomComparisonModal from '../components/rooms/RoomComparisonModal'
 import { WishlistProvider } from '../context/WishlistContext'
 import { RecentlyViewedProvider } from '../context/RecentlyViewedContext'
@@ -42,6 +43,7 @@ function LayoutInner() {
       {/* Global Interactive Utilities */}
       <GlobalSearchModal />
       <MobileStickyBar />
+      <FloatingActions />
       <RoomComparisonModal />
     </div>
   )

@@ -9,10 +9,196 @@ import { TRAVEL_DESTINATIONS } from '../../data/travel'
 import { siteConfig } from '../../config/siteConfig'
 import WishlistModal from '../common/WishlistModal'
 
+const DISTRICT_SPOTLIGHTS = {
+  rinchenpong: [
+    {
+      name: 'Gangtok',
+      badge: 'POPULAR',
+      to: '/travel/gangtok',
+      image: 'https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?q=80&w=900&auto=format&fit=crop',
+    },
+    {
+      name: 'Geyzing',
+      badge: 'POPULAR',
+      to: '/travel/geyzng',
+      image: 'https://images.unsplash.com/photo-1509395176047-4a66953fd231?q=80&w=900&auto=format&fit=crop',
+    },
+    {
+      name: 'Mangan',
+      badge: 'EXPLORE',
+      to: '/travel/mnagan',
+      image: 'https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?q=80&w=900&auto=format&fit=crop',
+    },
+    {
+      name: 'Namchi',
+      badge: 'EXPLORE',
+      to: '/travel/namchi',
+      image: 'https://images.unsplash.com/photo-1524492412937-b28074a5d7da?q=80&w=900&auto=format&fit=crop',
+    },
+  ],
+  gangtok: [
+    {
+      name: 'Tsomgo Lake',
+      badge: 'POPULAR',
+      to: '/travel/gangtok',
+      image: 'https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?q=80&w=900&auto=format&fit=crop',
+    },
+    {
+      name: 'Rumtek Monastery',
+      badge: 'POPULAR',
+      to: '/travel/gangtok',
+      image: 'https://images.unsplash.com/photo-1544735716-392fe2489ffa?q=80&w=900&auto=format&fit=crop',
+    },
+    {
+      name: 'MG Marg',
+      badge: 'EXPLORE',
+      to: '/travel/gangtok',
+      image: 'https://images.unsplash.com/photo-1494526585095-c41746248156?q=80&w=900&auto=format&fit=crop',
+    },
+    {
+      name: 'Tashi Viewpoint',
+      badge: 'EXPLORE',
+      to: '/travel/gangtok',
+      image: 'https://images.unsplash.com/photo-1508873699372-7ae6d8a4e071?q=80&w=900&auto=format&fit=crop',
+    },
+  ],
+  geyzng: [
+    {
+      name: 'Khecheopalri Lake',
+      badge: 'POPULAR',
+      to: '/travel/geyzng',
+      image: 'https://images.unsplash.com/photo-1509395176047-4a66953fd231?q=80&w=900&auto=format&fit=crop',
+    },
+    {
+      name: 'Pemayangtse Monastery',
+      badge: 'POPULAR',
+      to: '/travel/geyzng',
+      image: 'https://images.unsplash.com/photo-1470770841072-f978cf4d019e?q=80&w=900&auto=format&fit=crop',
+    },
+    {
+      name: 'Rabdentse Ruins',
+      badge: 'EXPLORE',
+      to: '/travel/geyzng',
+      image: 'https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?q=80&w=900&auto=format&fit=crop',
+    },
+    {
+      name: 'Kanchenjunga Falls',
+      badge: 'EXPLORE',
+      to: '/travel/geyzng',
+      image: 'https://images.unsplash.com/photo-1432405972618-c60b0225b8f9?q=80&w=900&auto=format&fit=crop',
+    },
+  ],
+  mnagan: [
+    {
+      name: 'Gurudongmar Lake',
+      badge: 'POPULAR',
+      to: '/travel/mnagan',
+      image: 'https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?q=80&w=900&auto=format&fit=crop',
+    },
+    {
+      name: 'Yumthang Valley',
+      badge: 'POPULAR',
+      to: '/travel/mnagan',
+      image: 'https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?q=80&w=900&auto=format&fit=crop',
+    },
+    {
+      name: 'Lachung Monastery',
+      badge: 'EXPLORE',
+      to: '/travel/mnagan',
+      image: 'https://images.unsplash.com/photo-1506744038136-46273834b3fb?q=80&w=900&auto=format&fit=crop',
+    },
+    {
+      name: 'Zero Point',
+      badge: 'EXPLORE',
+      to: '/travel/mnagan',
+      image: 'https://images.unsplash.com/photo-1519681393784-d120267933ba?q=80&w=900&auto=format&fit=crop',
+    },
+  ],
+  namchi: [
+    {
+      name: 'Char Dham',
+      badge: 'POPULAR',
+      to: '/travel/namchi',
+      image: 'https://images.unsplash.com/photo-1524492412937-b28074a5d7da?q=80&w=900&auto=format&fit=crop',
+    },
+    {
+      name: 'Samdruptse Hill',
+      badge: 'POPULAR',
+      to: '/travel/namchi',
+      image: 'https://images.unsplash.com/photo-1544735716-392fe2489ffa?q=80&w=900&auto=format&fit=crop',
+    },
+    {
+      name: 'Temi Tea Garden',
+      badge: 'EXPLORE',
+      to: '/travel/namchi',
+      image: 'https://images.unsplash.com/photo-1501785888041-af3ef285b470?q=80&w=900&auto=format&fit=crop',
+    },
+    {
+      name: 'Tendong Hill',
+      badge: 'EXPLORE',
+      to: '/travel/namchi',
+      image: 'https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?q=80&w=900&auto=format&fit=crop',
+    },
+  ],
+  pakyong: [
+    {
+      name: 'Aritar Lake',
+      badge: 'POPULAR',
+      to: '/travel/pakyong',
+      image: 'https://images.unsplash.com/photo-1506744038136-46273834b3fb?q=80&w=900&auto=format&fit=crop',
+    },
+    {
+      name: 'Zuluk Silk Route',
+      badge: 'POPULAR',
+      to: '/travel/pakyong',
+      image: 'https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?q=80&w=900&auto=format&fit=crop',
+    },
+    {
+      name: 'Saramsa Garden',
+      badge: 'EXPLORE',
+      to: '/travel/pakyong',
+      image: 'https://images.unsplash.com/photo-1501785888041-af3ef285b470?q=80&w=900&auto=format&fit=crop',
+    },
+    {
+      name: 'Pakyong Ridge',
+      badge: 'EXPLORE',
+      to: '/travel/pakyong',
+      image: 'https://images.unsplash.com/photo-1470770841072-f978cf4d019e?q=80&w=900&auto=format&fit=crop',
+    },
+  ],
+  soreng: [
+    {
+      name: 'Barsey Sanctuary',
+      badge: 'POPULAR',
+      to: '/travel/soreng',
+      image: 'https://images.unsplash.com/photo-1441974231531-c6227db76b6e?q=80&w=900&auto=format&fit=crop',
+    },
+    {
+      name: 'Rinchenpong Monastery',
+      badge: 'POPULAR',
+      to: '/travel/soreng',
+      image: 'https://images.unsplash.com/photo-1544735716-392fe2489ffa?q=80&w=900&auto=format&fit=crop',
+    },
+    {
+      name: 'Varsey Trek Trail',
+      badge: 'EXPLORE',
+      to: '/travel/soreng',
+      image: 'https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?q=80&w=900&auto=format&fit=crop',
+    },
+    {
+      name: 'Hee Bermiok Valley',
+      badge: 'EXPLORE',
+      to: '/travel/soreng',
+      image: 'https://images.unsplash.com/photo-1509395176047-4a66953fd231?q=80&w=900&auto=format&fit=crop',
+    },
+  ],
+}
+
 export default function Navbar() {
   const [scrolled, setScrolled] = useState(false)
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false)
   const [travelDropdownOpen, setTravelDropdownOpen] = useState(false)
+  const [hoveredDistrict, setHoveredDistrict] = useState('rinchenpong')
   const [wishlistOpen, setWishlistOpen] = useState(false)
   const location = useLocation()
 
@@ -89,29 +275,76 @@ export default function Navbar() {
                         initial={{ opacity: 0, y: 10 }}
                         animate={{ opacity: 1, y: 0 }}
                         exit={{ opacity: 0, y: 10 }}
-                        className="absolute left-0 top-full pt-2 w-64 z-50"
+                        className="absolute left-1/2 -translate-x-1/2 top-full pt-3 w-[640px] z-50"
                       >
-                        <div className="rounded-2xl border border-champagne/30 bg-charcoal p-3 shadow-2xl backdrop-blur-xl flex flex-col gap-1">
-                          <Link
-                            to="/explore-rinchenpong"
-                            className="flex items-center justify-between rounded-xl px-3 py-2 text-xs normal-case font-medium text-champagne bg-champagne/10 hover:bg-champagne/20 transition-colors mb-2"
-                          >
-                            <span>Explore Rinchenpong</span>
-                            <span className="text-[10px] uppercase">Experience</span>
-                          </Link>
-                          <span className="px-3 py-1 text-[10px] uppercase tracking-widest text-champagne font-medium border-b border-ivory/10 mb-1">
-                            Regional Destinations
-                          </span>
-                          {TRAVEL_DESTINATIONS.map((dest) => (
-                            <Link
-                              key={dest.slug}
-                              to={`/travel/${dest.slug}`}
-                              className="flex items-center justify-between rounded-xl px-3 py-2 text-xs normal-case text-ivory/80 hover:bg-mist hover:text-champagne transition-colors"
-                            >
-                              <span>{dest.name}</span>
-                              <span className="text-[10px] text-ivory/40 uppercase">{dest.region}</span>
-                            </Link>
-                          ))}
+                        <div className="rounded-3xl border border-champagne/30 bg-charcoal/95 p-6 shadow-2xl shadow-black/80 backdrop-blur-xl">
+                          <div className="grid grid-cols-12 gap-6 items-start">
+                            {/* Left: Districts List */}
+                            <div className="col-span-5 border-r border-ivory/10 pr-5 flex flex-col gap-1">
+                              <span className="px-3 pb-2 font-display text-xl normal-case tracking-normal text-ivory">
+                                Districts
+                              </span>
+                              <Link
+                                to="/explore-rinchenpong"
+                                onMouseEnter={() => setHoveredDistrict('rinchenpong')}
+                                onClick={() => setTravelDropdownOpen(false)}
+                                className={`rounded-xl px-3 py-2 text-xs normal-case tracking-normal font-medium transition-colors mb-1 ${
+                                  hoveredDistrict === 'rinchenpong'
+                                    ? 'text-champagne bg-champagne/15 border border-champagne/30'
+                                    : 'text-ivory/80 hover:bg-mist hover:text-champagne border border-transparent'
+                                }`}
+                              >
+                                Explore Rinchenpong
+                              </Link>
+                              {TRAVEL_DESTINATIONS.map((dest) => {
+                                const displayName = dest.slug === 'mnagan' ? 'Mangan' : dest.name
+                                const isActiveDist = hoveredDistrict === dest.slug
+                                return (
+                                  <Link
+                                    key={dest.slug}
+                                    to={`/travel/${dest.slug}`}
+                                    onMouseEnter={() => setHoveredDistrict(dest.slug)}
+                                    onClick={() => setTravelDropdownOpen(false)}
+                                    className={`rounded-xl px-3 py-1.5 text-xs normal-case tracking-normal transition-colors ${
+                                      isActiveDist
+                                        ? 'text-champagne bg-champagne/15 font-medium'
+                                        : 'text-ivory/80 hover:bg-mist hover:text-champagne'
+                                    }`}
+                                  >
+                                    {displayName}
+                                  </Link>
+                                )
+                              })}
+                            </div>
+
+                            {/* Right: 2x2 Image Cards for Hovered District */}
+                            <div className="col-span-7 grid grid-cols-2 gap-3.5">
+                              {(DISTRICT_SPOTLIGHTS[hoveredDistrict] || DISTRICT_SPOTLIGHTS.rinchenpong).map((spot) => (
+                                <Link
+                                  key={`${hoveredDistrict}-${spot.name}`}
+                                  to={spot.to}
+                                  onClick={() => setTravelDropdownOpen(false)}
+                                  className="group overflow-hidden rounded-xl border border-ivory/10 bg-obsidian/70 hover:border-champagne/40 transition-all"
+                                >
+                                  <div className="relative h-24 w-full overflow-hidden">
+                                    <img
+                                      src={spot.image}
+                                      alt={spot.name}
+                                      className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-110"
+                                    />
+                                    <span className="absolute top-2 left-2 rounded bg-champagne px-2 py-0.5 text-[9px] font-semibold uppercase tracking-wider text-obsidian shadow">
+                                      {spot.badge}
+                                    </span>
+                                  </div>
+                                  <div className="py-2 px-2 text-center">
+                                    <span className="font-display text-sm normal-case tracking-normal text-ivory group-hover:text-champagne transition-colors">
+                                      {spot.name}
+                                    </span>
+                                  </div>
+                                </Link>
+                              ))}
+                            </div>
+                          </div>
                         </div>
                       </motion.div>
                     )}

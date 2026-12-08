@@ -28,33 +28,33 @@ const ICON_MAP = {
 }
 
 const FILTER_GROUPS = [
-  { label: 'All Amenities', match: () => true },
+  { label: 'All', match: () => true },
   {
-    label: 'Wellness & Leisure',
+    label: 'Wellness',
     match: (item) =>
       item.category === 'Relaxation & Wellness' ||
       item.category === 'Outdoor & Nature' ||
       item.category === 'Fitness & Health',
   },
   {
-    label: 'Dining & Lounge',
+    label: 'Dining',
     match: (item) => item.category === 'Dining & Lounge',
   },
   {
-    label: 'Concierge & Business',
+    label: 'Concierge',
     match: (item) =>
       item.category === 'Services & Security' || item.category === 'Business & Events',
   },
 ]
 
 export default function PremiumAmenitiesSection() {
-  const [activeFilter, setActiveFilter] = useState('All Amenities')
+  const [activeFilter, setActiveFilter] = useState('All')
 
   const currentGroup = FILTER_GROUPS.find((g) => g.label === activeFilter) || FILTER_GROUPS[0]
   const visibleAmenities = HOTEL_FACILITIES.filter(currentGroup.match).slice(0, 6)
 
   return (
-    <section className="container-lux py-20 sm:py-28 border-t border-ivory/10">
+    <section className="container-lux py-10 sm:py-14 border-t border-ivory/10">
       <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-8 mb-12">
         <SectionHeading
           eyebrow="What We Offer"
@@ -62,7 +62,7 @@ export default function PremiumAmenitiesSection() {
           subtitle="Thoughtfully curated spaces and discreet round-the-clock services designed for effortless stillness and indulgence."
         />
 
-        <div className="flex flex-wrap items-center gap-2">
+        <div className="inline-flex flex-wrap sm:flex-nowrap items-center gap-1 self-start lg:self-end shrink-0 rounded-2xl sm:rounded-full border border-ivory/10 bg-charcoal/80 p-1.5 backdrop-blur-md">
           {FILTER_GROUPS.map((group) => {
             const isActive = activeFilter === group.label
             return (
@@ -70,17 +70,17 @@ export default function PremiumAmenitiesSection() {
                 key={group.label}
                 type="button"
                 onClick={() => setActiveFilter(group.label)}
-                className={`relative rounded-full px-4 py-2 text-xs uppercase tracking-wider transition-colors duration-300 ${
+                className={`relative whitespace-nowrap rounded-full px-5 py-2 text-[11px] uppercase tracking-[0.18em] transition-colors duration-300 ${
                   isActive
                     ? 'text-obsidian font-semibold'
-                    : 'bg-charcoal/70 text-ivory/70 border border-ivory/10 hover:border-champagne/40 hover:text-ivory'
+                    : 'text-ivory/70 hover:text-ivory'
                 }`}
               >
                 {isActive && (
                   <motion.span
                     layoutId="amenitiesFilterPill"
                     transition={{ type: 'spring', stiffness: 380, damping: 30 }}
-                    className="absolute inset-0 rounded-full bg-champagne"
+                    className="absolute inset-0 rounded-full bg-champagne shadow-md shadow-champagne/20"
                   />
                 )}
                 <span className="relative z-10">{group.label}</span>
