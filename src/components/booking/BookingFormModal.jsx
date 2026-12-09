@@ -31,7 +31,7 @@ export default function BookingFormModal({ isOpen, onClose, selectedRoom = null 
 
     const result = await submitToWeb3Forms(
       formData,
-      `Lagi Hotel Reservation Inquiry - ${formData.roomPreference}`
+      `Hotel Golden Pagoda Reservation Inquiry - ${formData.roomPreference}`
     )
 
     setLoading(false)

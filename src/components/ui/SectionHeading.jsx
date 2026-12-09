@@ -30,9 +30,9 @@ export default function SectionHeading({
           {eyebrow}
         </span>
       )}
-      <h2 className="text-4xl sm:text-5xl lg:text-6xl font-normal leading-[1.05]">{title}</h2>
+      <h2 className="text-3xl sm:text-5xl lg:text-6xl font-normal leading-[1.08]">{title}</h2>
       {subtitle && (
-        <p className="font-serif-lux text-lg sm:text-xl text-ivory/70 leading-relaxed">
+        <p className="font-serif-lux text-base sm:text-xl text-ivory/70 leading-relaxed">
           {subtitle}
         </p>
       )}

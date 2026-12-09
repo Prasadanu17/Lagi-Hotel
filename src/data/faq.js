@@ -44,8 +44,8 @@ export const FAQ_ITEMS = [
   {
     id: 8,
     category: 'Transport & Location',
-    question: 'How far is Lagi Hotel from the beach and major sights?',
-    answer: 'Lagi Hotel sits directly on a private elevated cliffline with direct stair access to our secluded beach. Major local heritage towns, markets, and waterfalls are within a 10–25 minute drive.',
+    question: 'How far is Hotel Golden Pagoda from M.G. Marg and major sights?',
+    answer: 'Hotel Golden Pagoda is located right on M.G. Marg in Gangtok, Sikkim — steps away from cafes, boutiques, and local markets, with monasteries and scenic viewpoints within a 15–35 minute drive.',
   },
 ]
 

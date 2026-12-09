@@ -27,9 +27,9 @@ function LayoutInner() {
         position="top-center"
         toastOptions={{
           style: {
-            background: '#16140f',
-            color: '#f7f3ec',
-            border: '1px solid rgba(201,162,77,0.3)',
+            background: '#FAF7F2',
+            color: '#332B28',
+            border: '1px solid #DDD0C2',
           },
         }}
       />

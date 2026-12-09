@@ -94,7 +94,7 @@ function BreadcrumbImage({ image, title }) {
   return (
     <div className="relative mx-auto flex w-full max-w-sm items-center justify-center lg:max-w-none lg:justify-end">
       <div
-        className="pointer-events-none absolute inset-0 scale-110 rounded-full bg-[radial-gradient(circle_at_center,rgba(201,162,77,0.35)_0%,rgba(201,162,77,0.08)_45%,transparent_70%)]"
+        className="pointer-events-none absolute inset-0 scale-110 rounded-full bg-[radial-gradient(circle_at_center,rgba(128,0,32,0.18)_0%,rgba(229,213,195,0.22)_45%,transparent_70%)]"
         aria-hidden
       />
       <div

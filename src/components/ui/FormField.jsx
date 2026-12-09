@@ -9,4 +9,4 @@ export default function FormField({ label, error, children, className = '' }) {
 }
 
 export const inputClasses =
-  'w-full rounded-lg border border-ivory/15 bg-ivory/5 px-4 py-3 text-sm text-ivory placeholder:text-ivory/30 outline-none transition-colors duration-300 focus:border-champagne [color-scheme:dark]'
+  'w-full rounded-lg border border-[#DDD0C2] bg-white px-4 py-3 text-sm text-[#332B28] placeholder:text-[#756B64] outline-none transition-colors duration-300 focus:border-[#800020]'

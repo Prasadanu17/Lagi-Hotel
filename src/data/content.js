@@ -83,15 +83,15 @@ export const OFFERS = [
 ]
 
 export const GALLERY_IMAGES = [
-  { src: 'https://images.unsplash.com/photo-1566073771259-6a8506099945?q=80&w=1200&auto=format&fit=crop', category: 'Rooms' },
-  { src: 'https://images.unsplash.com/photo-1611892440504-42a792e24d32?q=80&w=1200&auto=format&fit=crop', category: 'Suites' },
-  { src: 'https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?q=80&w=1200&auto=format&fit=crop', category: 'Pool' },
-  { src: 'https://images.unsplash.com/photo-1414235077428-338989a2e8c0?q=80&w=1200&auto=format&fit=crop', category: 'Dining' },
-  { src: 'https://images.unsplash.com/photo-1544161515-4ab6ce6db874?q=80&w=1200&auto=format&fit=crop', category: 'Spa' },
-  { src: 'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1200&auto=format&fit=crop', category: 'Beach' },
-  { src: 'https://images.unsplash.com/photo-1598928506311-c55ded91a20c?q=80&w=1200&auto=format&fit=crop', category: 'Villas' },
-  { src: 'https://images.unsplash.com/photo-1519167758481-83f550bb49b3?q=80&w=1200&auto=format&fit=crop', category: 'Events' },
-  { src: 'https://images.unsplash.com/photo-1560185127-6ed189bf02f4?q=80&w=1200&auto=format&fit=crop', category: 'Penthouse' },
+  { src: '/assets/hotel/facade/IMG_6854.jpg', category: 'Facade' },
+  { src: '/assets/hotel/king-large/IMG_4827.jpg', category: 'Rooms' },
+  { src: '/assets/hotel/king/IMG_6992.jpg', category: 'Suites' },
+  { src: '/assets/hotel/facade/IMG_6873.jpg', category: 'Lounge' },
+  { src: '/assets/hotel/queen/IMG_7029.jpg', category: 'Rooms' },
+  { src: '/assets/hotel/standard/IMG_7154.jpg', category: 'Rooms' },
+  { src: '/assets/hotel/facade/IMG_6882.jpg', category: 'Facade' },
+  { src: '/assets/hotel/king-large/IMG_4841.jpg', category: 'Suites' },
+  { src: '/assets/hotel/facade/IMG_6894.jpg', category: 'Dining' },
 ]
 
 export const TESTIMONIALS = [

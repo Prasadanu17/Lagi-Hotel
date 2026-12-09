@@ -28,7 +28,7 @@ export default function ContactForm() {
     }
 
     setStatus('loading')
-    const result = await submitToWeb3Forms(values, 'New Contact Message — Lagi Hotel')
+    const result = await submitToWeb3Forms(values, 'New Contact Message — Hotel Golden Pagoda')
     if (result.success) {
       setStatus('success')
       toast.success('Message sent. We\u2019ll be in touch shortly.')

@@ -61,7 +61,7 @@ export default function BookingForm() {
       <div className="flex flex-col items-center gap-4 rounded-2xl border border-champagne/30 bg-champagne/5 p-10 text-center">
         <h3 className="font-display text-2xl text-champagne">Request Received</h3>
         <p className="max-w-sm text-sm text-ivory/70">
-          Thank you for choosing Lagi Hotel. A reservations specialist will confirm your stay by email within 24 hours.
+          Thank you for choosing Hotel Golden Pagoda. A reservations specialist will confirm your stay by email within 24 hours.
         </p>
         <button
           onClick={() => setStatus('idle')}

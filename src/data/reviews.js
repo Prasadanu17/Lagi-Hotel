@@ -26,7 +26,7 @@ export const GUEST_REVIEWS = [
     name: 'Sofia & Lucas M.',
     origin: 'Lisbon, Portugal',
     stayType: 'Family Escape',
-    roomStayed: 'Lagi Private Pool Villa',
+    roomStayed: 'Golden Pagoda Royal Suite',
     rating: 5,
     date: 'January 2026',
     avatar: 'https://images.unsplash.com/photo-1544005313-94ddf0286df2?q=80&w=200&auto=format&fit=crop',

@@ -4,15 +4,15 @@ import { TRAVEL_DESTINATIONS } from '../data/travel'
 // Central place for brand-level constants.
 // Replace WEB3FORMS_ACCESS_KEY with a real key from https://web3forms.com before going live.
 export const SITE = {
-  name: 'Lagi Hotel',
-  tagline: 'Where Stillness Meets Splendor',
+  name: 'Hotel Golden Pagoda',
+  tagline: 'In the Heart of M.G. Marg, Gangtok',
   description:
-    'Lagi Hotel is a sanctuary of quiet luxury — cinematic architecture, curated cuisine, and personal service set against the coastline.',
-  phone: '+91 98765 43210',
-  email: 'reservations@lagihotel.com',
-  address: 'Lagi Coastal Reserve, Mandrem, Goa 403527, India',
+    'Hotel Golden Pagoda on M.G. Marg, Gangtok, Sikkim — warm Himalayan hospitality, all-day dining, rooftop restaurant & bar, and personal service.',
+  phone: '+91 9547250772',
+  email: 'ceo@sh1eldtech.com',
+  address: 'M.G. Marg, Gangtok, Sikkim (East) - 737101',
   mapEmbed:
-    'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d29868.0!2d73.7!3d15.6!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTXCsDM2JzAwLjAiTiA3M8KwNDInMDAuMCJF!5e0!3m2!1sen!2sin!4v1610000000000',
+    'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3544.5!2d88.6138!3d27.3314!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39e6a56a5805eafb%3A0x73d6132c501c8f20!2sMG%20Marg%2C%20Gangtok%2C%20Sikkim%20737101!5e0!3m2!1sen!2sin!4v1700000000000',
   hours: {
     frontDesk: '24/7',
     restaurant: '7:00 AM – 11:00 PM',

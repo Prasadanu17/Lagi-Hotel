@@ -1,0 +1,124 @@
+import { useState, useEffect, useRef } from 'react'
+import { motion, AnimatePresence } from 'framer-motion'
+import Button from '../ui/Button'
+
+const ABOUT_HIGHLIGHTS = [
+  {
+    heading: 'Let the clouds choose the pace',
+    caption: 'HIGH-ALTITUDE DAYS',
+    text: 'Build in room for weather, wonder, and the unexpected views that make a Himalayan journey feel personal.',
+    button: 'Build an itinerary',
+    to: '/travel',
+    image: '/assets/hotel/facade/IMG_6854.jpg',
+  },
+  {
+    heading: 'In the Heart of M.G. Marg',
+    caption: 'PRIME GANGTOK ADDRESS',
+    text: 'Step out onto Gangtok’s iconic pedestrian boulevard — surrounded by cafes, boutiques, and crisp Himalayan air.',
+    button: 'Our Story & Location',
+    to: '/about',
+    image: '/assets/hotel/facade/IMG_6873.jpg',
+  },
+  {
+    heading: 'Serene Himalayan Suites',
+    caption: 'THOUGHTFUL COMFORT',
+    text: 'Spacious King Large, King, Queen, and Standard rooms crafted with warm textures, plush bedding, and modern amenities.',
+    button: 'Explore Our Rooms',
+    to: '/rooms',
+    image: '/assets/hotel/king-large/IMG_4827.jpg',
+  },
+  {
+    heading: 'Warm Sikkimese Hospitality',
+    caption: '24/7 CONCIERGE CARE',
+    text: 'Attentive room service, high-speed Wi-Fi, and personal travel assistance tailored to every guest.',
+    button: 'Contact Concierge',
+    to: '/contact',
+    image: '/assets/hotel/king/IMG_6992.jpg',
+  },
+]
+
+export default function AboutHighlightsSection() {
+  const [activeIndex, setActiveIndex] = useState(0)
+  const activeItem = ABOUT_HIGHLIGHTS[activeIndex]
+  const aboutTrackRef = useRef(null)
+
+  useEffect(() => {
+    const handleScroll = () => {
+      const el = aboutTrackRef.current
+      if (!el) return
+      const rect = el.getBoundingClientRect()
+      const scrollable = el.offsetHeight - window.innerHeight
+      if (scrollable <= 0) return
+      const progress = Math.min(1, Math.max(0, -rect.top / scrollable))
+      const nextIndex = Math.min(
+        ABOUT_HIGHLIGHTS.length - 1,
+        Math.floor(progress * ABOUT_HIGHLIGHTS.length)
+      )
+      setActiveIndex((prev) => (prev === nextIndex ? prev : nextIndex))
+    }
+
+    window.addEventListener('scroll', handleScroll, { passive: true })
+    handleScroll()
+    return () => window.removeEventListener('scroll', handleScroll)
+  }, [])
+
+  return (
+    <section className="container-lux border-t border-ivory/10 py-10 sm:py-14">
+      <div ref={aboutTrackRef} className="relative h-[260vh] sm:h-[300vh]">
+        <div className="sticky top-20 md:top-28 lg:top-32 grid min-w-0 grid-cols-12 gap-5 md:gap-12 items-center">
+          <div className="col-span-12 md:col-span-6 min-w-0 lg:pr-16 lg:pl-12">
+            <AnimatePresence mode="wait">
+              <motion.div
+                key={activeIndex}
+                initial={{ opacity: 0, y: 18 }}
+                animate={{ opacity: 1, y: 0 }}
+                exit={{ opacity: 0, y: -18 }}
+                transition={{ duration: 0.45, ease: [0.16, 1, 0.3, 1] }}
+                className="max-w-lg"
+              >
+                <p className="text-[10px] sm:text-xs font-bold tracking-[0.22em] uppercase text-champagne mb-2">
+                  ABOUT HOTEL GOLDEN PAGODA
+                </p>
+                <h2 className="mt-2 text-2xl sm:text-4xl lg:text-5xl leading-[1.08] tracking-[-0.02em] font-display text-ivory">
+                  {activeItem.heading}
+                </h2>
+                <p className="mt-3 sm:mt-4 text-xs sm:text-lg uppercase tracking-wide font-medium text-champagne-light">
+                  {activeItem.caption}
+                </p>
+                <p className="mt-3 sm:mt-4 text-xs sm:text-base leading-relaxed text-ivory/80">
+                  {activeItem.text}
+                </p>
+                <Button
+                  to={activeItem.to}
+                  variant="outline"
+                  className="mt-5 sm:mt-8 px-6 py-2.5 sm:px-7 sm:py-3 text-xs sm:text-sm inline-flex items-center gap-3"
+                >
+                  <span>{activeItem.button}</span>
+                </Button>
+              </motion.div>
+            </AnimatePresence>
+          </div>
+
+          <div className="col-span-12 md:col-span-6 min-w-0">
+            <div className="h-[240px] sm:h-[380px] lg:h-[520px] w-full overflow-hidden bg-charcoal shadow-[0_10px_30px_rgba(51,43,40,0.18)] relative rounded-3xl border border-ivory/10">
+              <AnimatePresence mode="wait">
+                <motion.img
+                  key={activeItem.image}
+                  src={activeItem.image}
+                  alt={activeItem.heading}
+                  loading="lazy"
+                  decoding="async"
+                  initial={{ opacity: 0, scale: 1.04 }}
+                  animate={{ opacity: 1, scale: 1 }}
+                  exit={{ opacity: 0 }}
+                  transition={{ duration: 0.5, ease: [0.16, 1, 0.3, 1] }}
+                  className="h-full w-full object-cover"
+                />
+              </AnimatePresence>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  )
+}

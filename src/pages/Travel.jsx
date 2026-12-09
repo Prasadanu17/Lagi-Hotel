@@ -1,30 +1,59 @@
 import { useState } from 'react'
+import { Link } from 'react-router-dom'
 import { Helmet } from 'react-helmet-async'
 import { motion, AnimatePresence } from 'framer-motion'
-import { MapPin, Compass, Clock, Navigation, X } from 'lucide-react'
+import { MapPin, Compass, Clock, Navigation, X, Search } from 'lucide-react'
 import PageTransition from '../components/layout/PageTransition'
 import SectionHeading from '../components/ui/SectionHeading'
 import LazyImage from '../components/ui/LazyImage'
-import InteractiveHotelMap from '../components/travel/InteractiveHotelMap'
 import AITravelPlanner from '../components/travel/AITravelPlanner'
+import SikkimGuidelinesSection from '../components/travel/SikkimGuidelinesSection'
 import { TRAVEL_DESTINATIONS } from '../data/travel'
 import { NEARBY_ATTRACTIONS, ATTRACTION_CATEGORIES } from '../data/attractions'
 import { fadeUp, staggerContainer } from '../animations/variants'
 
-const DESTINATION_FILTERS = ['All', 'Nature', 'Culture', 'Adventure', 'Food', 'Shopping']
+const DESTINATION_FILTERS = [
+  'All',
+  'Spiritual',
+  'Heritage',
+  'Wildlife',
+  'Nature',
+  'Alpine',
+  'Adventure',
+  'Village',
+  'Town',
+]
+
+const DISTRICT_CATEGORIES = {
+  gangtok: ['Spiritual', 'Heritage', 'Town', 'Nature'],
+  geyzng: ['Nature', 'Spiritual', 'Heritage', 'Village'],
+  mnagan: ['Alpine', 'Adventure', 'Nature', 'Spiritual'],
+  namchi: ['Spiritual', 'Heritage', 'Nature', 'Town'],
+  pakyong: ['Nature', 'Adventure', 'Village', 'Heritage'],
+  soreng: ['Wildlife', 'Nature', 'Village', 'Spiritual'],
+}
 
 export default function Travel() {
   const [selectedDestFilter, setSelectedDestFilter] = useState('All')
+  const [searchQuery, setSearchQuery] = useState('')
   const [selectedNearbyCategory, setSelectedNearbyCategory] = useState('All')
   const [selectedModalPlace, setSelectedModalPlace] = useState(null)
 
   const filteredDestinations = TRAVEL_DESTINATIONS.filter((d) => {
-    if (selectedDestFilter === 'All') return true
-    return (
-      d.description.toLowerCase().includes(selectedDestFilter.toLowerCase()) ||
-      d.region.toLowerCase().includes(selectedDestFilter.toLowerCase()) ||
-      d.name.toLowerCase().includes(selectedDestFilter.toLowerCase())
-    )
+    const cats = DISTRICT_CATEGORIES[d.slug] || []
+    const matchesCategory =
+      selectedDestFilter === 'All' ||
+      cats.includes(selectedDestFilter) ||
+      d.description.toLowerCase().includes(selectedDestFilter.toLowerCase())
+
+    const q = searchQuery.trim().toLowerCase()
+    const matchesSearch =
+      !q ||
+      d.name.toLowerCase().includes(q) ||
+      d.region.toLowerCase().includes(q) ||
+      d.description.toLowerCase().includes(q)
+
+    return matchesCategory && matchesSearch
   })
 
   const filteredNearby =
@@ -35,7 +64,7 @@ export default function Travel() {
   return (
     <PageTransition>
       <Helmet>
-        <title>Travel & Regional Discovery — Lagi Hotel</title>
+        <title>Travel & Regional Discovery — Hotel Golden Pagoda</title>
         <meta
           name="description"
           content="Explore nearby hill towns, tea terraces, heritage spots, interactive hotel maps, and custom travel itineraries."
@@ -43,8 +72,20 @@ export default function Travel() {
       </Helmet>
 
       <section className="container-lux pb-8 pt-4 text-center">
+        {/* Search Input */}
+        <div className="mx-auto max-w-md relative mt-4">
+          <Search size={16} className="absolute left-4 top-1/2 -translate-y-1/2 text-champagne" />
+          <input
+            type="text"
+            value={searchQuery}
+            onChange={(e) => setSearchQuery(e.target.value)}
+            placeholder="Search Sikkim districts or places..."
+            className="w-full rounded-full border border-ivory/15 bg-charcoal/80 pl-11 pr-4 py-3 text-xs text-ivory placeholder:text-ivory/40 focus:border-champagne focus:outline-none"
+          />
+        </div>
+
         {/* Destination Category Filters */}
-        <div className="mt-8 flex flex-wrap justify-center gap-2">
+        <div className="mt-6 flex flex-wrap justify-center gap-2">
           {DESTINATION_FILTERS.map((cat) => (
             <button
               key={cat}
@@ -97,7 +138,13 @@ export default function Travel() {
               </div>
 
               <div className="mt-6 pt-4 border-t border-ivory/10 flex items-center justify-between text-xs text-champagne font-medium">
-                <span>View Details</span>
+                <Link
+                  to={`/travel/${dest.slug}`}
+                  onClick={(e) => e.stopPropagation()}
+                  className="hover:underline"
+                >
+                  Open District Subpage →
+                </Link>
                 <Compass size={16} />
               </div>
             </motion.article>
@@ -112,7 +159,7 @@ export default function Travel() {
             align="center"
             eyebrow="Nearby Attractions"
             title="Explore Nearby Places"
-            subtitle="Discover top points of interest surrounding Lagi Hotel sanctuary."
+            subtitle="Discover top points of interest surrounding Hotel Golden Pagoda sanctuary."
           />
 
           {/* Nearby Categories */}
@@ -170,10 +217,8 @@ export default function Travel() {
         </div>
       </section>
 
-      {/* Interactive Hotel Map Section */}
-      <section className="container-lux py-20 border-t border-ivory/10">
-        <InteractiveHotelMap />
-      </section>
+      {/* Sikkim Guidelines: Festivals, Transport, Documents, Smart Tips & FAQs */}
+      <SikkimGuidelinesSection />
 
       {/* Smart Travel Planner Section */}
       <section className="container-lux pb-28 border-t border-ivory/10 pt-20">

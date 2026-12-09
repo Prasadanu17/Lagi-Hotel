@@ -7,7 +7,10 @@ import Loader from '../components/ui/Loader'
 const Home = lazy(() => import('../pages/Home'))
 const About = lazy(() => import('../pages/About'))
 const Rooms = lazy(() => import('../pages/Rooms'))
+const RoomDetail = lazy(() => import('../pages/RoomDetail'))
 const Travel = lazy(() => import('../pages/Travel'))
+const TravelDetail = lazy(() => import('../pages/TravelDetail'))
+const LiveConditions = lazy(() => import('../pages/LiveConditions'))
 const Gallery = lazy(() => import('../pages/Gallery'))
 const Contact = lazy(() => import('../pages/Contact'))
 const NotFound = lazy(() => import('../pages/NotFound'))
@@ -28,9 +31,10 @@ const router = createBrowserRouter([
       { path: '/', element: withSuspense(Home) },
       { path: '/about', element: withSuspense(About) },
       { path: '/rooms', element: withSuspense(Rooms) },
-      { path: '/rooms/:slug', element: withSuspense(Rooms) },
+      { path: '/rooms/:slug', element: withSuspense(RoomDetail) },
       { path: '/travel', element: withSuspense(Travel) },
-      { path: '/travel/:slug', element: withSuspense(Travel) },
+      { path: '/travel/:slug', element: withSuspense(TravelDetail) },
+      { path: '/live-conditions', element: withSuspense(LiveConditions) },
       { path: '/gallery', element: withSuspense(Gallery) },
       { path: '/contact', element: withSuspense(Contact) },
       { path: '/booking', element: withSuspense(Contact) },

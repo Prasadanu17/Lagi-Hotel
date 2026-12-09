@@ -7,7 +7,7 @@ export default function NotFound() {
   return (
     <PageTransition>
       <Helmet>
-        <title>Page Not Found — Lagi Hotel</title>
+        <title>Page Not Found — Hotel Golden Pagoda</title>
       </Helmet>
       <section className="flex min-h-[50vh] flex-col items-center justify-center gap-6 px-6 py-12 text-center">
         <motion.span

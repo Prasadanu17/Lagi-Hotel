@@ -18,7 +18,7 @@ export default function TravelDetail() {
   return (
     <PageTransition>
       <Helmet>
-        <title>{destination.name} — Lagi Hotel</title>
+        <title>{destination.name} — Hotel Golden Pagoda</title>
         <meta name="description" content={destination.description} />
       </Helmet>
 

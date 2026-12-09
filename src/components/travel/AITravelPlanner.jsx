@@ -103,7 +103,7 @@ export default function AITravelPlanner() {
           </h3>
           <p className="mt-2 max-w-xl text-sm text-ivory/65 leading-relaxed">
             Tell us how long you are staying and what you love — we will suggest a day-by-day route
-            mixing hill towns, heritage sites, and nearby experiences from Lagi Hotel.
+            mixing hill towns, heritage sites, and nearby experiences from Hotel Golden Pagoda.
           </p>
         </div>
         {summaryLine && (

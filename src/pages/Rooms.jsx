@@ -88,7 +88,7 @@ export default function Rooms() {
   return (
     <PageTransition>
       <Helmet>
-        <title>Accommodations & Suites — Lagi Hotel</title>
+        <title>Accommodations & Suites — Hotel Golden Pagoda</title>
         <meta
           name="description"
           content="Explore our luxury rooms, ocean view suites, private pool villas, and penthouses."

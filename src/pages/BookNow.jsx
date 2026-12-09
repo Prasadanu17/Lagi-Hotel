@@ -64,10 +64,10 @@ export default function BookNow() {
   return (
     <PageTransition>
       <Helmet>
-        <title>Book Your Stay — Lagi Hotel Sanctuary</title>
+        <title>Book Your Stay — Hotel Golden Pagoda Sanctuary</title>
         <meta
           name="description"
-          content="Reserve your suite or villa at Lagi Hotel with instant confirmation and flexible cancellation."
+          content="Reserve your suite or villa at Hotel Golden Pagoda with instant confirmation and flexible cancellation."
         />
       </Helmet>
 
@@ -81,7 +81,7 @@ export default function BookNow() {
             </p>
             <div className="mt-4 p-4 rounded-2xl bg-obsidian border border-ivory/10 w-full max-w-md text-left text-xs space-y-2">
               <div className="flex justify-between text-ivory/60">
-                <span>Confirmation ID:</span> <span className="text-champagne font-mono">LAGI-{Math.floor(100000 + Math.random() * 900000)}</span>
+                <span>Confirmation ID:</span> <span className="text-champagne font-mono">HGP-{Math.floor(100000 + Math.random() * 900000)}</span>
               </div>
               <div className="flex justify-between text-ivory/60">
                 <span>Total Estimated Amount:</span> <span className="text-ivory font-bold">₹{estimatedTotal.toLocaleString()}</span>

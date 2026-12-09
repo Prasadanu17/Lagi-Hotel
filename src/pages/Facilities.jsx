@@ -20,10 +20,10 @@ export default function Facilities() {
   return (
     <PageTransition>
       <Helmet>
-        <title>Facilities & Amenities — Lagi Hotel</title>
+        <title>Facilities & Amenities — Hotel Golden Pagoda</title>
         <meta
           name="description"
-          content="Discover the amenities at Lagi Hotel: Infinity Pool, Serenity Spa, Private Beach, Wine Cellar, and Executive Business Pavilion."
+          content="Discover the amenities at Hotel Golden Pagoda: Infinity Pool, Serenity Spa, Private Beach, Wine Cellar, and Executive Business Pavilion."
         />
       </Helmet>
 

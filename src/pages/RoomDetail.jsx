@@ -1,5 +1,5 @@
 import { useState, useEffect } from 'react'
-import { useParams, Link, useNavigate } from 'react'
+import { useParams, Link, useNavigate } from 'react-router-dom'
 import { Helmet } from 'react-helmet-async'
 import { motion } from 'framer-motion'
 import { Heart, Scale, Check, Maximize, Users, ShieldCheck, Eye, ArrowLeft, Star, Calendar } from 'lucide-react'
@@ -50,7 +50,7 @@ export default function RoomDetail() {
   return (
     <PageTransition>
       <Helmet>
-        <title>{room.name} — Lagi Hotel Luxury Sanctuary</title>
+        <title>{room.name} — Hotel Golden Pagoda Luxury Sanctuary</title>
         <meta name="description" content={room.description} />
       </Helmet>
 

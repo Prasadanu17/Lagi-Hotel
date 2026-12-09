@@ -1,6 +1,7 @@
 import { useState } from 'react'
+import { Link } from 'react-router-dom'
 import { motion } from 'framer-motion'
-import { Heart, Scale, Users, Maximize, Check, ArrowRight, Eye } from 'lucide-react'
+import { Heart, Scale, Users, Maximize, Check, ArrowRight, Eye, ChevronLeft, ChevronRight } from 'lucide-react'
 import LazyImage from '../ui/LazyImage'
 import { useWishlist } from '../../context/WishlistContext'
 import { useCompare } from '../../context/CompareContext'
@@ -12,7 +13,22 @@ export default function RoomCard({ room }) {
   const { toggleCompare, isCompared } = useCompare()
   const [isBookingOpen, setIsBookingOpen] = useState(false)
   const [isDetailOpen, setIsDetailOpen] = useState(false)
-  const [isHovered, setIsHovered] = useState(false)
+  const [slideIndex, setSlideIndex] = useState(0)
+
+  const slides =
+    room.gallery && room.gallery.length > 0
+      ? room.gallery
+      : [room.image, room.secondaryImage].filter(Boolean)
+
+  const prevSlide = (e) => {
+    e.stopPropagation()
+    setSlideIndex((prev) => (prev - 1 + slides.length) % slides.length)
+  }
+
+  const nextSlide = (e) => {
+    e.stopPropagation()
+    setSlideIndex((prev) => (prev + 1) % slides.length)
+  }
 
   const saved = isWishlisted(room.slug)
   const compared = isCompared(room.slug)
@@ -20,27 +36,63 @@ export default function RoomCard({ room }) {
   return (
     <>
       <motion.article
-        onMouseEnter={() => setIsHovered(true)}
-        onMouseLeave={() => setIsHovered(false)}
         className="group relative flex flex-col overflow-hidden rounded-3xl border border-ivory/10 bg-charcoal/70 transition-all duration-500 hover:border-champagne/40 shadow-xl"
       >
-        {/* Room Image Container */}
+        {/* Room Photo Carousel Container */}
         <div className="relative h-72 sm:h-80 w-full overflow-hidden">
           <LazyImage
-            src={isHovered && room.secondaryImage ? room.secondaryImage : room.image}
-            alt={room.name}
+            src={slides[slideIndex] || room.image}
+            alt={`${room.name} — photo ${slideIndex + 1}`}
             className="h-full w-full object-cover"
             imgClassName="transition-transform duration-700 ease-out group-hover:scale-105"
           />
-          <div className="absolute inset-0 bg-gradient-to-t from-obsidian via-obsidian/20 to-transparent" />
+          <div className="absolute inset-0 bg-gradient-to-t from-[#1E1412]/80 via-[#1E1412]/15 to-transparent" />
+
+          {slides.length > 1 && (
+            <>
+              <button
+                type="button"
+                onClick={prevSlide}
+                aria-label="Previous room photo"
+                className="absolute left-3 top-1/2 -translate-y-1/2 z-10 flex h-8 w-8 items-center justify-center rounded-full border border-ivory/20 bg-obsidian/70 text-ivory opacity-0 transition-opacity duration-300 group-hover:opacity-100 hover:border-champagne hover:text-champagne"
+              >
+                <ChevronLeft size={16} />
+              </button>
+              <button
+                type="button"
+                onClick={nextSlide}
+                aria-label="Next room photo"
+                className="absolute right-3 top-1/2 -translate-y-1/2 z-10 flex h-8 w-8 items-center justify-center rounded-full border border-ivory/20 bg-obsidian/70 text-ivory opacity-0 transition-opacity duration-300 group-hover:opacity-100 hover:border-champagne hover:text-champagne"
+              >
+                <ChevronRight size={16} />
+              </button>
+
+              <div className="absolute bottom-14 left-1/2 -translate-x-1/2 z-10 flex items-center gap-1.5">
+                {slides.map((_, idx) => (
+                  <button
+                    key={idx}
+                    type="button"
+                    onClick={(e) => {
+                      e.stopPropagation()
+                      setSlideIndex(idx)
+                    }}
+                    aria-label={`View photo ${idx + 1}`}
+                    className={`h-1.5 rounded-full transition-all ${
+                      slideIndex === idx ? 'w-5 bg-champagne' : 'w-1.5 bg-ivory/40 hover:bg-ivory/70'
+                    }`}
+                  />
+                ))}
+              </div>
+            </>
+          )}
 
           {/* Top Badges */}
           <div className="absolute left-4 top-4 flex items-center gap-2">
-            <span className="rounded-full bg-obsidian/80 backdrop-blur-md px-3 py-1 text-[11px] font-medium tracking-wider text-champagne uppercase border border-champagne/20">
+            <span className="rounded-full bg-[#FAF7F2]/90 backdrop-blur-md px-3 py-1 text-[11px] font-semibold tracking-wider text-[#800020] uppercase border border-[#DDD0C2]">
               {room.type}
             </span>
             {room.breakfast && (
-              <span className="rounded-full bg-emerald-950/80 backdrop-blur-md px-2.5 py-1 text-[10px] text-emerald-400 border border-emerald-500/20">
+              <span className="rounded-full bg-emerald-950/85 backdrop-blur-md px-2.5 py-1 text-[10px] text-emerald-200 border border-emerald-500/30">
                 Breakfast Included
               </span>
             )}
@@ -74,12 +126,12 @@ export default function RoomCard({ room }) {
           </div>
 
           {/* Bottom Overlay Specs */}
-          <div className="absolute bottom-4 left-4 right-4 flex items-center justify-between text-xs text-ivory/90">
-            <span className="inline-flex items-center gap-1.5 rounded-full bg-obsidian/70 backdrop-blur-sm px-3 py-1 border border-ivory/10">
-              <Maximize size={13} className="text-champagne" /> {room.size}
+          <div className="absolute bottom-4 left-4 right-4 flex items-center justify-between text-xs text-white">
+            <span className="inline-flex items-center gap-1.5 rounded-full bg-[#1E1412]/75 backdrop-blur-sm px-3 py-1 border border-white/15">
+              <Maximize size={13} className="text-[#E5D5C3]" /> {room.size}
             </span>
-            <span className="inline-flex items-center gap-1.5 rounded-full bg-obsidian/70 backdrop-blur-sm px-3 py-1 border border-ivory/10">
-              <Users size={13} className="text-champagne" /> {room.occupancy}
+            <span className="inline-flex items-center gap-1.5 rounded-full bg-[#1E1412]/75 backdrop-blur-sm px-3 py-1 border border-white/15">
+              <Users size={13} className="text-[#E5D5C3]" /> {room.occupancy}
             </span>
           </div>
         </div>
@@ -98,12 +150,11 @@ export default function RoomCard({ room }) {
               )}
             </div>
 
-            <h3
-              onClick={() => setIsDetailOpen(true)}
-              className="mt-1 font-display text-2xl text-ivory group-hover:text-champagne transition-colors duration-300 cursor-pointer"
-            >
-              {room.name}
-            </h3>
+            <Link to={`/rooms/${room.slug}`} className="block">
+              <h3 className="mt-1 font-display text-2xl text-ivory group-hover:text-champagne transition-colors duration-300">
+                {room.name}
+              </h3>
+            </Link>
 
             <p className="mt-3 text-xs sm:text-sm leading-relaxed text-ivory/65 line-clamp-2">
               {room.description}
@@ -132,17 +183,17 @@ export default function RoomCard({ room }) {
             </div>
 
             <div className="flex items-center gap-2">
-              <button
-                onClick={() => setIsDetailOpen(true)}
+              <Link
+                to={`/rooms/${room.slug}`}
                 className="rounded-xl border border-ivory/15 bg-obsidian px-3.5 py-2.5 text-xs text-ivory hover:border-champagne hover:text-champagne transition-colors flex items-center gap-1"
               >
-                <Eye size={14} /> View
-              </button>
+                <Eye size={14} /> Details
+              </Link>
               <button
                 onClick={() => setIsBookingOpen(true)}
                 className="inline-flex items-center gap-1 rounded-xl bg-champagne px-4 py-2.5 text-xs font-medium uppercase tracking-wider text-obsidian shadow-md hover:bg-champagne-light transition-colors"
               >
-                <span>Book</span>
+                <span>Book Now</span>
                 <ArrowRight size={14} />
               </button>
             </div>

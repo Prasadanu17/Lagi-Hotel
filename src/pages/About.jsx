@@ -5,7 +5,7 @@ import SectionHeading from '../components/ui/SectionHeading'
 import LazyImage from '../components/ui/LazyImage'
 import StatsSection from '../components/sections/StatsSection'
 import AmbientScene from '../components/three/AmbientScene'
-import ExperiencesNearbySection from '../components/sections/ExperiencesNearbySection'
+import AboutHighlightsSection from '../components/sections/AboutHighlightsSection'
 import { fadeUp, staggerContainer } from '../animations/variants'
 
 const VALUES = [
@@ -63,20 +63,20 @@ export default function About() {
   return (
     <PageTransition>
       <Helmet>
-        <title>About — Lagi Hotel</title>
+        <title>About — Hotel Golden Pagoda</title>
         <meta
           name="description"
-          content="Learn the story behind Lagi Hotel — an independent luxury property built around slow living and coastal craftsmanship."
+          content="Learn the story behind Hotel Golden Pagoda — located on iconic M.G. Marg, Gangtok, Sikkim."
         />
       </Helmet>
 
       {/* Story */}
-      <section className="container-lux py-24 sm:py-32">
-        <div className="grid gap-16 lg:grid-cols-2 lg:items-center">
+      <section className="container-lux py-14 sm:py-20">
+        <div className="grid gap-12 lg:grid-cols-2 lg:items-center">
           <SectionHeading
-            eyebrow="Since 2008"
-            title="A Family Vision, Grown Into a Sanctuary"
-            subtitle="Lagi Hotel began as a single heritage bungalow, restored by hand over two years. Today it has grown into a 12-acre coastal reserve — but the intention remains the same: a place where guests can exhale."
+            eyebrow="M.G. Marg, Gangtok"
+            title="Himalayan Warmth in the Heart of Gangtok"
+            subtitle="Positioned directly on Gangtok's iconic pedestrian boulevard, M.G. Marg, Hotel Golden Pagoda places you steps from vibrant cafes, handicraft boutiques, and cultural landmarks — with serene rooms, all-day dining, and a rooftop restaurant & bar overlooking the hills."
           />
           <motion.div
             initial="hidden"
@@ -94,8 +94,11 @@ export default function About() {
         <StatsSection />
       </div>
 
+      {/* About Hotel Golden Pagoda — Sticky Scroll Carousel */}
+      <AboutHighlightsSection />
+
       {/* Values */}
-      <section className="container-lux py-24 sm:py-32">
+      <section className="container-lux py-14 sm:py-20">
         <SectionHeading align="center" eyebrow="What Guides Us" title="Our Values" />
         <motion.div
           initial="hidden"
@@ -117,19 +120,16 @@ export default function About() {
         </motion.div>
       </section>
 
-      {/* Experiences Nearby */}
-      <ExperiencesNearbySection />
-
       {/* Gallery strip */}
       <section className="container-lux pb-24 sm:pb-32">
         <div className="grid grid-cols-2 gap-4 sm:grid-cols-4">
           {[
-            'https://images.unsplash.com/photo-1566073771259-6a8506099945?q=80&w=800&auto=format&fit=crop',
-            'https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?q=80&w=800&auto=format&fit=crop',
-            'https://images.unsplash.com/photo-1414235077428-338989a2e8c0?q=80&w=800&auto=format&fit=crop',
-            'https://images.unsplash.com/photo-1544161515-4ab6ce6db874?q=80&w=800&auto=format&fit=crop',
+            '/assets/hotel/facade/IMG_6809.jpg',
+            '/assets/hotel/king-large/IMG_4827.jpg',
+            '/assets/hotel/king/IMG_6992.jpg',
+            '/assets/hotel/facade/IMG_6882.jpg',
           ].map((src, i) => (
-            <LazyImage key={src} src={src} alt="Lagi Hotel" className={`aspect-square rounded-2xl ${i % 2 ? 'sm:mt-8' : ''}`} />
+            <LazyImage key={src} src={src} alt="Hotel Golden Pagoda" className={`aspect-square rounded-2xl ${i % 2 ? 'sm:mt-8' : ''}`} />
           ))}
         </div>
       </section>

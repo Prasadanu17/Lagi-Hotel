@@ -22,10 +22,10 @@ export default function Dining() {
   return (
     <PageTransition>
       <Helmet>
-        <title>Dining & Gastronomy — Lagi Hotel</title>
+        <title>Dining & Gastronomy — Hotel Golden Pagoda</title>
         <meta
           name="description"
-          content="Experience farm-to-table seafood, open-fire grills, and rare vintage wines at Lagi Hotel."
+          content="Experience farm-to-table seafood, open-fire grills, and rare vintage wines at Hotel Golden Pagoda."
         />
       </Helmet>
 

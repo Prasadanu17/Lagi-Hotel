@@ -20,10 +20,10 @@ export default function Offers() {
   return (
     <PageTransition>
       <Helmet>
-        <title>Offers & Packages — Lagi Hotel</title>
+        <title>Offers & Packages — Hotel Golden Pagoda</title>
         <meta
           name="description"
-          content="Explore exclusive luxury packages at Lagi Hotel: Early Bird Escapes, Romance Sanctuaries, and Extended Stay deals."
+          content="Explore exclusive luxury packages at Hotel Golden Pagoda: Early Bird Escapes, Romance Sanctuaries, and Extended Stay deals."
         />
       </Helmet>
 

@@ -4,8 +4,8 @@ import { motion } from 'framer-motion'
 import { MapPin, Phone, Mail, MessageCircle, Send, CheckCircle2, Loader2 } from 'lucide-react'
 import toast from 'react-hot-toast'
 import PageTransition from '../components/layout/PageTransition'
-import InteractiveHotelMap from '../components/travel/InteractiveHotelMap'
 import { siteConfig } from '../config/siteConfig'
+import { SITE } from '../constants/site'
 import { submitToWeb3Forms } from '../services/web3forms'
 
 export default function Contact() {
@@ -46,10 +46,10 @@ export default function Contact() {
   return (
     <PageTransition>
       <Helmet>
-        <title>Contact Concierge — Lagi Hotel</title>
+        <title>Contact Concierge — Hotel Golden Pagoda</title>
         <meta
           name="description"
-          content="Get in touch with Lagi Hotel Concierge for reservations, private transfers, and special requests."
+          content="Get in touch with Hotel Golden Pagoda Concierge for reservations, private transfers, and special requests."
         />
       </Helmet>
 
@@ -194,7 +194,7 @@ export default function Contact() {
                 <button
                   type="submit"
                   disabled={loading}
-                  className="flex items-center justify-center gap-2 rounded-xl bg-champagne py-3.5 text-xs font-semibold uppercase tracking-widest text-obsidian shadow-lg hover:bg-champagne-light transition-all disabled:opacity-50"
+                  className="flex items-center justify-center gap-2 rounded-xl bg-[#800020] py-3.5 text-xs font-semibold uppercase tracking-widest text-white shadow-lg hover:bg-[#5C1025] transition-all disabled:opacity-50"
                 >
                   {loading ? (
                     <>
@@ -211,9 +211,59 @@ export default function Contact() {
           </div>
         </div>
 
-        {/* Map Section */}
+        {/* Embedded Google Map */}
         <div className="mt-16 pt-16 border-t border-ivory/10">
-          <InteractiveHotelMap />
+          <div className="overflow-hidden rounded-3xl border border-champagne/30 bg-charcoal p-4 sm:p-6">
+            <div className="mb-4 flex flex-wrap items-center justify-between gap-2">
+              <div>
+                <span className="text-[11px] uppercase tracking-[0.22em] text-champagne">Google Maps</span>
+                <h3 className="font-display text-2xl text-ivory">M.G. Marg, Gangtok Location</h3>
+              </div>
+              <span className="text-xs text-ivory/60">{siteConfig.address}</span>
+            </div>
+            <div className="overflow-hidden rounded-2xl border border-ivory/10 h-72 sm:h-96">
+              <iframe
+                title="Hotel Golden Pagoda M.G. Marg Gangtok Map"
+                src={SITE.mapEmbed}
+                className="h-full w-full border-0"
+                loading="lazy"
+                referrerPolicy="no-referrer-when-downgrade"
+              />
+            </div>
+          </div>
+        </div>
+
+        {/* Privacy Policy */}
+        <div
+          id="privacy-policy"
+          className="mt-16 pt-16 border-t border-ivory/10 rounded-3xl border border-ivory/10 bg-charcoal/60 p-8 sm:p-10"
+        >
+          <span className="text-[11px] uppercase tracking-[0.25em] text-champagne">Legal &amp; Trust</span>
+          <h3 className="mt-1 font-display text-2xl sm:text-3xl text-ivory">Privacy Policy</h3>
+          <div className="mt-4 grid grid-cols-1 md:grid-cols-3 gap-6 text-xs leading-relaxed text-ivory/70">
+            <div>
+              <h4 className="font-semibold text-ivory mb-1.5">Guest &amp; Inquiry Data</h4>
+              <p>
+                Information submitted through our booking or concierge inquiry forms (name, email, phone number, and stay dates) is used solely to respond to reservations and guest requests at {siteConfig.name}.
+              </p>
+            </div>
+            <div>
+              <h4 className="font-semibold text-ivory mb-1.5">Third-Party Processing</h4>
+              <p>
+                Form inquiries are transmitted securely via Web3Forms over HTTPS/TLS. Room reservations and payment processing are handled exclusively by our authorized PMS booking engine.
+              </p>
+            </div>
+            <div>
+              <h4 className="font-semibold text-ivory mb-1.5">Data Protection &amp; Contact</h4>
+              <p>
+                We never sell or rent guest data. For data access, correction, or deletion requests, email{' '}
+                <a href={`mailto:${siteConfig.email}`} className="text-champagne hover:underline">
+                  {siteConfig.email}
+                </a>{' '}
+                or call {siteConfig.phoneFormatted}.
+              </p>
+            </div>
+          </div>
         </div>
       </section>
     </PageTransition>

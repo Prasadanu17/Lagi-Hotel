@@ -198,7 +198,7 @@ export default function Navbar() {
   const [scrolled, setScrolled] = useState(false)
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false)
   const [travelDropdownOpen, setTravelDropdownOpen] = useState(false)
-  const [hoveredDistrict, setHoveredDistrict] = useState('rinchenpong')
+  const [hoveredDistrict, setHoveredDistrict] = useState('gangtok')
   const [wishlistOpen, setWishlistOpen] = useState(false)
   const location = useLocation()
 
@@ -232,17 +232,17 @@ export default function Navbar() {
     <header
       className={`fixed top-0 inset-x-0 z-40 transition-all duration-500 ${
         scrolled
-          ? 'bg-obsidian-soft/95 backdrop-blur-xl border-b border-ivory/10 shadow-2xl py-4'
-          : 'bg-gradient-to-b from-obsidian/90 via-obsidian/40 to-transparent py-6'
+          ? 'bg-[#FAF7F2]/95 backdrop-blur-xl border-b border-[#DDD0C2] shadow-md py-3 sm:py-4'
+          : 'bg-[#FAF7F2]/90 backdrop-blur-md border-b border-[#DDD0C2]/70 py-3.5 sm:py-5'
       }`}
     >
-      <nav className="container-lux flex items-center justify-between">
+      <nav className="container-lux flex items-center justify-between gap-2">
         {/* Brand Logo */}
-        <Link to="/" className="flex items-center gap-2 group">
-          <span className="font-display text-2xl sm:text-3xl tracking-wider text-ivory group-hover:text-champagne transition-colors">
+        <Link to="/" className="flex items-center gap-2 min-w-0 group">
+          <span className="font-display text-lg sm:text-2xl lg:text-3xl tracking-wide sm:tracking-wider text-ivory group-hover:text-champagne transition-colors whitespace-nowrap truncate">
             {siteConfig.name}
           </span>
-          <span className="h-1.5 w-1.5 rounded-full bg-champagne" />
+          <span className="hidden sm:inline-block h-1.5 w-1.5 shrink-0 rounded-full bg-champagne" />
         </Link>
 
         {/* Desktop Navigation */}
@@ -277,25 +277,13 @@ export default function Navbar() {
                         exit={{ opacity: 0, y: 10 }}
                         className="absolute left-1/2 -translate-x-1/2 top-full pt-3 w-[640px] z-50"
                       >
-                        <div className="rounded-3xl border border-champagne/30 bg-charcoal/95 p-6 shadow-2xl shadow-black/80 backdrop-blur-xl">
+                        <div className="rounded-3xl border border-[#DDD0C2] bg-[#FAF7F2] p-6 shadow-2xl shadow-[#332B28]/15 backdrop-blur-xl">
                           <div className="grid grid-cols-12 gap-6 items-start">
                             {/* Left: Districts List */}
                             <div className="col-span-5 border-r border-ivory/10 pr-5 flex flex-col gap-1">
                               <span className="px-3 pb-2 font-display text-xl normal-case tracking-normal text-ivory">
                                 Districts
                               </span>
-                              <Link
-                                to="/explore-rinchenpong"
-                                onMouseEnter={() => setHoveredDistrict('rinchenpong')}
-                                onClick={() => setTravelDropdownOpen(false)}
-                                className={`rounded-xl px-3 py-2 text-xs normal-case tracking-normal font-medium transition-colors mb-1 ${
-                                  hoveredDistrict === 'rinchenpong'
-                                    ? 'text-champagne bg-champagne/15 border border-champagne/30'
-                                    : 'text-ivory/80 hover:bg-mist hover:text-champagne border border-transparent'
-                                }`}
-                              >
-                                Explore Rinchenpong
-                              </Link>
                               {TRAVEL_DESTINATIONS.map((dest) => {
                                 const displayName = dest.slug === 'mnagan' ? 'Mangan' : dest.name
                                 const isActiveDist = hoveredDistrict === dest.slug
@@ -315,11 +303,18 @@ export default function Navbar() {
                                   </Link>
                                 )
                               })}
+                              <Link
+                                to="/live-conditions"
+                                onClick={() => setTravelDropdownOpen(false)}
+                                className="mt-2 rounded-xl px-3 py-2 text-[11px] normal-case tracking-normal font-medium text-champagne border border-champagne/25 bg-champagne/10 hover:bg-champagne/20 transition-colors"
+                              >
+                                Live Weather &amp; Road Alerts
+                              </Link>
                             </div>
 
                             {/* Right: 2x2 Image Cards for Hovered District */}
                             <div className="col-span-7 grid grid-cols-2 gap-3.5">
-                              {(DISTRICT_SPOTLIGHTS[hoveredDistrict] || DISTRICT_SPOTLIGHTS.rinchenpong).map((spot) => (
+                              {(DISTRICT_SPOTLIGHTS[hoveredDistrict] || DISTRICT_SPOTLIGHTS.gangtok).map((spot) => (
                                 <Link
                                   key={`${hoveredDistrict}-${spot.name}`}
                                   to={spot.to}
@@ -330,9 +325,11 @@ export default function Navbar() {
                                     <img
                                       src={spot.image}
                                       alt={spot.name}
+                                      loading="lazy"
+                                      decoding="async"
                                       className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-110"
                                     />
-                                    <span className="absolute top-2 left-2 rounded bg-champagne px-2 py-0.5 text-[9px] font-semibold uppercase tracking-wider text-obsidian shadow">
+                                    <span className="absolute top-2 left-2 rounded bg-[#800020] px-2 py-0.5 text-[9px] font-semibold uppercase tracking-wider text-white shadow">
                                       {spot.badge}
                                     </span>
                                   </div>
@@ -375,14 +372,15 @@ export default function Navbar() {
         </ul>
 
         {/* Right Actions */}
-        <div className="flex items-center gap-3">
+        <div className="flex items-center gap-2 sm:gap-3 shrink-0">
           {/* Global Search Button */}
           <button
             onClick={openSearch}
             title="Search site (Ctrl + K)"
-            className="flex items-center gap-1.5 rounded-full border border-ivory/15 bg-mist px-3 py-1.5 text-xs text-ivory/80 hover:border-champagne hover:text-champagne transition-all"
+            aria-label="Search site"
+            className="flex h-9 w-9 sm:w-auto items-center justify-center sm:gap-1.5 rounded-full border border-ivory/15 bg-mist sm:px-3 sm:py-1.5 text-xs text-ivory/80 hover:border-champagne hover:text-champagne transition-all"
           >
-            <Search size={14} />
+            <Search size={15} />
             <span className="hidden sm:inline text-[11px] uppercase tracking-wider">Search</span>
           </button>
 
@@ -415,8 +413,8 @@ export default function Navbar() {
 
           {/* Book Now primary CTA */}
           <Link
-            to="/contact"
-            className="hidden sm:inline-flex items-center justify-center rounded-full bg-gradient-to-r from-champagne via-champagne-light to-champagne px-5 py-2.5 text-xs uppercase tracking-widest font-semibold text-obsidian shadow-md hover:shadow-champagne/20 transition-all"
+            to="/book-now"
+            className="hidden sm:inline-flex items-center justify-center rounded-full bg-[#800020] px-5 py-2.5 text-xs uppercase tracking-widest font-semibold text-white shadow-md hover:bg-[#5C1025] transition-all"
           >
             Book Now
           </Link>
@@ -424,10 +422,10 @@ export default function Navbar() {
           {/* Mobile Hamburger Toggle */}
           <button
             onClick={() => setMobileMenuOpen((prev) => !prev)}
-            className="lg:hidden flex h-10 w-10 items-center justify-center rounded-full border border-ivory/15 bg-mist text-ivory"
+            className="lg:hidden flex h-9 w-9 items-center justify-center rounded-full border border-ivory/15 bg-mist text-ivory"
             aria-label="Toggle Navigation Menu"
           >
-            {mobileMenuOpen ? <X size={20} /> : <Menu size={20} />}
+            {mobileMenuOpen ? <X size={18} /> : <Menu size={18} />}
           </button>
         </div>
       </nav>
@@ -439,7 +437,7 @@ export default function Navbar() {
             initial={{ opacity: 0, height: 0 }}
             animate={{ opacity: 1, height: 'auto' }}
             exit={{ opacity: 0, height: 0 }}
-            className="lg:hidden border-b border-ivory/10 bg-charcoal/95 backdrop-blur-xl px-6 py-6"
+            className="lg:hidden max-h-[calc(100vh-5rem)] overflow-y-auto border-b border-ivory/10 bg-charcoal/95 backdrop-blur-xl px-6 py-6"
           >
             <ul className="flex flex-col gap-4 text-sm uppercase tracking-widest">
               {navLinks.map((link) => (
@@ -453,6 +451,15 @@ export default function Navbar() {
                   </Link>
                 </li>
               ))}
+              <li>
+                <Link
+                  to="/live-conditions"
+                  onClick={() => setMobileMenuOpen(false)}
+                  className="block py-1 text-champagne hover:text-[#5C1025]"
+                >
+                  Live Weather &amp; Roads
+                </Link>
+              </li>
               <li className="pt-2 border-t border-ivory/10">
                 <button
                   onClick={() => {
@@ -471,9 +478,9 @@ export default function Navbar() {
               </li>
               <li className="pt-4 border-t border-ivory/10">
                 <Link
-                  to="/contact"
+                  to="/book-now"
                   onClick={() => setMobileMenuOpen(false)}
-                  className="flex w-full items-center justify-center rounded-xl bg-champagne py-3 text-xs uppercase tracking-widest font-semibold text-obsidian"
+                  className="flex w-full items-center justify-center rounded-xl bg-[#800020] py-3 text-xs uppercase tracking-widest font-semibold text-white hover:bg-[#5C1025] transition-colors"
                 >
                   Book Now
                 </Link>

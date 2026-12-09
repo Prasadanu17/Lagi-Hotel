@@ -93,7 +93,7 @@ export default function ExperiencesNearbySection({ title = 'Experiences Nearby',
         <SectionHeading
           eyebrow={eyebrow}
           title={title}
-          subtitle="Explore handpicked destinations and bespoke adventures just moments away from Lagi Hotel sanctuary."
+          subtitle="Explore handpicked destinations and bespoke adventures just moments away from Hotel Golden Pagoda sanctuary."
         />
         <div className="hidden shrink-0 md:block">
           <Button to="/travel" variant="outline" className="gap-2">

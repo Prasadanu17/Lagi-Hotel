@@ -22,7 +22,7 @@ export const STATIC_PAGE_BREADCRUMBS = {
     eyebrow: 'Our Story',
     title: 'About Us',
     subtitle:
-      'Lagi Hotel began as a single heritage bungalow, restored by hand. Today it is a coastal reserve where guests exhale — rooted in place, presence, and considered hospitality.',
+      'Located on iconic M.G. Marg in Gangtok, Hotel Golden Pagoda blends warm Himalayan hospitality with modern comfort and effortless access to all of Sikkim.',
     image: DEFAULT_BREADCRUMB_IMAGE,
     crumbs: [{ label: 'Home', to: '/' }, { label: 'About' }],
   },
@@ -44,13 +44,13 @@ export const STATIC_PAGE_BREADCRUMBS = {
   '/gallery': {
     eyebrow: 'Visual Odyssey',
     title: 'Sanctuary Photo Gallery',
-    subtitle: 'Explore the architecture, coastal vistas, and serene interiors of Lagi Hotel.',
+    subtitle: 'Explore the architecture, Himalayan vistas, and serene interiors of Hotel Golden Pagoda.',
     image: 'https://images.unsplash.com/photo-1611892440504-42a792e24d32?q=80&w=2000&auto=format&fit=crop',
     crumbs: [{ label: 'Home', to: '/' }, { label: 'Gallery' }],
   },
   '/contact': {
     eyebrow: '24/7 Concierge Support',
-    title: 'Contact Lagi Hotel',
+    title: 'Contact Hotel Golden Pagoda',
     subtitle: 'We are at your service for room reservations, dining bookings, and private transfers.',
     image: 'https://images.unsplash.com/photo-1556740738-b6a63e27c4df?q=80&w=2000&auto=format&fit=crop',
     crumbs: [{ label: 'Home', to: '/' }, { label: 'Contact' }],
@@ -98,6 +98,13 @@ export const STATIC_PAGE_BREADCRUMBS = {
     crumbs: [{ label: 'Home', to: '/' }, { label: 'Facilities' }],
   },
   '/explore-rinchenpong': EXPLORE_RINCHENPONG_BREADCRUMB,
+  '/live-conditions': {
+    eyebrow: 'Live Advisory',
+    title: 'Weather, Disaster & Road Conditions',
+    subtitle: 'Live Sikkim district weather, highway updates, and official IMD & NDMA portals.',
+    image: 'https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?q=80&w=2000&auto=format&fit=crop',
+    crumbs: [{ label: 'Home', to: '/' }, { label: 'Travel', to: '/travel' }, { label: 'Live Conditions' }],
+  },
 }
 
 export const NOT_FOUND_BREADCRUMB = {

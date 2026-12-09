@@ -42,7 +42,7 @@ export const MENU_ITEMS = [
   {
     id: 2,
     category: 'Breakfast',
-    name: 'Lagi Heritage Eggs Benedict',
+    name: 'Golden Pagoda Eggs Benedict',
     description: 'Poached free-range eggs on toasted brioche with butter-smoked prawns and saffron hollandaise.',
     price: '₹1,150',
     isVeg: false,
@@ -92,7 +92,7 @@ export const MENU_ITEMS = [
   {
     id: 7,
     category: 'Beverages',
-    name: 'Lagi Kokum & Smoked Rosemary Spritz',
+    name: 'Golden Pagoda Smoked Rosemary Spritz',
     description: 'House-made wild kokum syrup, botanical gin, artisanal tonic, and char-flamed rosemary branch.',
     price: '₹850',
     isVeg: true,

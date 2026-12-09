@@ -214,7 +214,7 @@ export default function GlobalSearchModal() {
           {/* Footer note */}
           <div className="mt-4 flex items-center justify-between border-t border-ivory/10 pt-3 text-[11px] text-ivory/40">
             <span>Press <kbd className="rounded bg-obsidian px-1.5 py-0.5 text-champagne">ESC</kbd> or click outside to close</span>
-            <span>Lagi Hotel Concierge Search</span>
+            <span>Hotel Golden Pagoda Concierge Search</span>
           </div>
         </motion.div>
       </div>

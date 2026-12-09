@@ -33,7 +33,7 @@ export default function StoriesMomentsSection() {
           <div>
             <div className="flex items-center gap-2 text-[11px] uppercase tracking-[0.22em] text-champagne font-medium">
               <Instagram size={13} />
-              <span>@shivaratna_hotel_theme</span>
+              <span>@hotelgoldenpagoda</span>
             </div>
             <h2 className="mt-1 font-display text-2xl sm:text-3xl text-ivory">
               Stories &amp; Moments
@@ -88,9 +88,9 @@ export default function StoriesMomentsSection() {
                   className="h-full w-full"
                   imgClassName="transition-transform duration-500 ease-out group-hover:scale-110"
                 />
-                <div className="absolute inset-0 flex flex-col items-center justify-center gap-1 bg-obsidian/65 opacity-0 transition-opacity duration-300 group-hover:opacity-100">
-                  <Instagram size={16} className="text-champagne" />
-                  <span className="text-[10px] uppercase tracking-wider text-ivory font-medium">
+                <div className="absolute inset-0 flex flex-col items-center justify-center gap-1 bg-[#5C1025]/75 opacity-0 transition-opacity duration-300 group-hover:opacity-100">
+                  <Instagram size={16} className="text-[#FAF7F2]" />
+                  <span className="text-[10px] uppercase tracking-wider text-white font-medium">
                     {item.category}
                   </span>
                 </div>

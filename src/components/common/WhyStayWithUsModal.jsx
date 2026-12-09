@@ -38,7 +38,7 @@ export default function WhyStayWithUsModal({ isOpen, onClose, feature }) {
             </div>
             <div>
               <h3 className="font-display text-2xl text-ivory">{feature.title}</h3>
-              <span className="text-xs text-champagne font-medium">Lagi Hotel Guarantee</span>
+              <span className="text-xs text-champagne font-medium">Hotel Golden Pagoda Guarantee</span>
             </div>
           </div>
 

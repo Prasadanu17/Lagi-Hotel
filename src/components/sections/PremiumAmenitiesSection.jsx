@@ -3,47 +3,80 @@ import { motion, AnimatePresence } from 'framer-motion'
 import { Link } from 'react-router-dom'
 import {
   ArrowRight,
-  Waves,
-  Sparkles,
-  Sun,
-  Dumbbell,
+  ConciergeBell,
+  UtensilsCrossed,
   Wine,
-  Briefcase,
-  Headphones,
+  Wifi,
+  Car,
   ShieldCheck,
 } from 'lucide-react'
 import SectionHeading from '../ui/SectionHeading'
-import { HOTEL_FACILITIES } from '../../data/facilities'
 import { fadeUp, staggerContainer } from '../../animations/variants'
 
-const ICON_MAP = {
-  Waves,
-  Sparkles,
-  Sun,
-  Dumbbell,
-  Wine,
-  Briefcase,
-  Headphones,
-  ShieldCheck,
-}
+const GOLDEN_PAGODA_AMENITIES = [
+  {
+    id: 'room-service',
+    category: 'Service',
+    name: '24/7 Room Service',
+    description:
+      'Attentive in-room dining and personal housekeeping delivered around the clock for effortless comfort.',
+    icon: ConciergeBell,
+    highlights: ['In-Room Dining', 'Daily Housekeeping', '24×7 Hot Water'],
+  },
+  {
+    id: 'all-day-dining',
+    category: 'Dining',
+    name: 'All-Day Dining',
+    description:
+      'Savor freshly prepared Himalayan, Bengali, and continental classics from morning breakfast through late dinner.',
+    icon: UtensilsCrossed,
+    highlights: ['Breakfast Buffet', 'Local Cuisine', 'Freshly Brewed Tea'],
+  },
+  {
+    id: 'rooftop-bar',
+    category: 'Dining',
+    name: 'Rooftop Restaurant & Bar',
+    description:
+      'Dine above the lights of M.G. Marg with panoramic mountain views, signature cocktails, and warm evening ambiance.',
+    icon: Wine,
+    highlights: ['Mountain Views', 'Curated Spirits', 'Evening Lounge'],
+  },
+  {
+    id: 'free-wifi',
+    category: 'Connectivity',
+    name: 'Free High-Speed Wi-Fi',
+    description:
+      'Complimentary fiber-grade wireless internet across all rooms, lounges, and dining spaces.',
+    icon: Wifi,
+    highlights: ['All Rooms', 'Workstation Ready', 'Seamless Streaming'],
+  },
+  {
+    id: 'guest-parking',
+    category: 'Convenience',
+    name: 'In-House Parking & Travel Desk',
+    description:
+      'Dedicated guest parking and local concierge assistance for Sikkim permits, taxis, and guided excursions.',
+    icon: Car,
+    highlights: ['Guest Parking', 'Permit Support', 'Airport Transfers'],
+  },
+  {
+    id: 'power-safety',
+    category: 'Service',
+    name: '24/7 Security & Power Backup',
+    description:
+      'Round-the-clock CCTV surveillance, uninterrupted power backup, and prime central M.G. Marg safety.',
+    icon: ShieldCheck,
+    highlights: ['100% Power Backup', '24/7 Front Desk', 'Prime M.G. Marg'],
+  },
+]
 
 const FILTER_GROUPS = [
   { label: 'All', match: () => true },
+  { label: 'Dining', match: (item) => item.category === 'Dining' },
+  { label: 'Service', match: (item) => item.category === 'Service' },
   {
-    label: 'Wellness',
-    match: (item) =>
-      item.category === 'Relaxation & Wellness' ||
-      item.category === 'Outdoor & Nature' ||
-      item.category === 'Fitness & Health',
-  },
-  {
-    label: 'Dining',
-    match: (item) => item.category === 'Dining & Lounge',
-  },
-  {
-    label: 'Concierge',
-    match: (item) =>
-      item.category === 'Services & Security' || item.category === 'Business & Events',
+    label: 'Connectivity',
+    match: (item) => item.category === 'Connectivity' || item.category === 'Convenience',
   },
 ]
 
@@ -51,18 +84,18 @@ export default function PremiumAmenitiesSection() {
   const [activeFilter, setActiveFilter] = useState('All')
 
   const currentGroup = FILTER_GROUPS.find((g) => g.label === activeFilter) || FILTER_GROUPS[0]
-  const visibleAmenities = HOTEL_FACILITIES.filter(currentGroup.match).slice(0, 6)
+  const visibleAmenities = GOLDEN_PAGODA_AMENITIES.filter(currentGroup.match)
 
   return (
     <section className="container-lux py-10 sm:py-14 border-t border-ivory/10">
-      <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-8 mb-12">
+      <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-8 mb-10">
         <SectionHeading
           eyebrow="What We Offer"
           title="Premium Amenities"
-          subtitle="Thoughtfully curated spaces and discreet round-the-clock services designed for effortless stillness and indulgence."
+          subtitle="Thoughtfully curated spaces and discreet round-the-clock services on M.G. Marg, Gangtok."
         />
 
-        <div className="inline-flex flex-wrap sm:flex-nowrap items-center gap-1 self-start lg:self-end shrink-0 rounded-2xl sm:rounded-full border border-ivory/10 bg-charcoal/80 p-1.5 backdrop-blur-md">
+        <div className="inline-flex max-w-full flex-wrap sm:flex-nowrap items-center gap-1 self-start lg:self-end rounded-2xl sm:rounded-full border border-ivory/10 bg-charcoal/80 p-1.5 backdrop-blur-md">
           {FILTER_GROUPS.map((group) => {
             const isActive = activeFilter === group.label
             return (
@@ -71,9 +104,7 @@ export default function PremiumAmenitiesSection() {
                 type="button"
                 onClick={() => setActiveFilter(group.label)}
                 className={`relative whitespace-nowrap rounded-full px-5 py-2 text-[11px] uppercase tracking-[0.18em] transition-colors duration-300 ${
-                  isActive
-                    ? 'text-obsidian font-semibold'
-                    : 'text-ivory/70 hover:text-ivory'
+                  isActive ? 'text-obsidian font-semibold' : 'text-ivory/70 hover:text-ivory'
                 }`}
               >
                 {isActive && (
@@ -100,7 +131,7 @@ export default function PremiumAmenitiesSection() {
       >
         <AnimatePresence mode="popLayout">
           {visibleAmenities.map((item, idx) => {
-            const Icon = ICON_MAP[item.iconName] || Sparkles
+            const Icon = item.icon
             return (
               <motion.article
                 key={item.id}
@@ -140,7 +171,7 @@ export default function PremiumAmenitiesSection() {
                   </div>
 
                   <div className="mt-6 pt-4 border-t border-ivory/10 flex flex-wrap gap-1.5">
-                    {item.highlights.slice(0, 3).map((highlight) => (
+                    {item.highlights.map((highlight) => (
                       <span
                         key={highlight}
                         className="rounded-full border border-ivory/10 bg-obsidian/60 px-2.5 py-1 text-[10px] tracking-wide text-ivory/75"
@@ -159,7 +190,7 @@ export default function PremiumAmenitiesSection() {
         </AnimatePresence>
       </motion.div>
 
-      <div className="mt-10 flex justify-center">
+      <div className="mt-8 flex justify-center">
         <Link
           to="/facilities"
           className="group inline-flex items-center gap-2.5 rounded-full border border-champagne/40 bg-charcoal/80 px-7 py-3.5 text-xs font-medium uppercase tracking-[0.2em] text-champagne transition-all duration-300 hover:bg-champagne hover:text-obsidian"

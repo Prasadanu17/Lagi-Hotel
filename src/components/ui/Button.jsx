@@ -3,9 +3,9 @@ import { Link } from 'react-router-dom'
 import { motion } from 'framer-motion'
 
 const VARIANTS = {
-  primary: 'bg-champagne text-obsidian hover:bg-champagne-light',
-  outline: 'border border-ivory/40 text-ivory hover:border-champagne hover:text-champagne',
-  ghost: 'text-ivory hover:text-champagne',
+  primary: 'bg-[#800020] text-white hover:bg-[#5C1025] shadow-md shadow-[#800020]/15',
+  outline: 'border border-[#800020] text-[#800020] bg-transparent hover:bg-[#800020] hover:text-white',
+  ghost: 'text-[#332B28] hover:text-[#800020]',
 }
 
 /**

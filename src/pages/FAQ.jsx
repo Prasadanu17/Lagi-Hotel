@@ -25,7 +25,7 @@ export default function FAQ() {
   return (
     <PageTransition>
       <Helmet>
-        <title>Frequently Asked Questions — Lagi Hotel</title>
+        <title>Frequently Asked Questions — Hotel Golden Pagoda</title>
         <meta
           name="description"
           content="Find answers to questions about check-in times, cancellation policies, airport transfers, Wi-Fi, and amenities."

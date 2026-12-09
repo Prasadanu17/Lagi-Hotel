@@ -27,10 +27,10 @@ export default function Gallery() {
   return (
     <PageTransition>
       <Helmet>
-        <title>Photo Gallery — Lagi Hotel Sanctuary</title>
+        <title>Photo Gallery — Hotel Golden Pagoda Sanctuary</title>
         <meta
           name="description"
-          content="Browse high-resolution photographs of Lagi Hotel suites, private villas, infinity pool, spa, and dining venues."
+          content="Browse high-resolution photographs of Hotel Golden Pagoda suites, private villas, infinity pool, spa, and dining venues."
         />
       </Helmet>
 

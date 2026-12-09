@@ -57,7 +57,7 @@ export default function InteractiveHotelMap() {
           {/* Map Overlay Badge */}
           <div className="relative z-10 flex items-center justify-between">
             <span className="inline-flex items-center gap-1.5 rounded-full bg-obsidian/90 px-3.5 py-1.5 text-xs text-champagne font-medium border border-champagne/20">
-              <Compass size={14} /> Lagi Sanctuary Grounds & Area Map
+              <Compass size={14} /> {siteConfig.name} · M.G. Marg, Gangtok
             </span>
             <a
               href={googleMapsUrl}
