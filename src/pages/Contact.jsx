@@ -4,6 +4,7 @@ import { motion } from 'framer-motion'
 import { MapPin, Phone, Mail, MessageCircle, Send, CheckCircle2, Loader2 } from 'lucide-react'
 import toast from 'react-hot-toast'
 import PageTransition from '../components/layout/PageTransition'
+import { slideInLeft, slideInRight, VIEWPORT_REPLAY } from '../animations/variants'
 import { siteConfig } from '../config/siteConfig'
 import { SITE } from '../constants/site'
 import { submitToWeb3Forms } from '../services/web3forms'
@@ -53,10 +54,16 @@ export default function Contact() {
         />
       </Helmet>
 
-      <section className="container-lux pb-28 pt-4">
+      <section className="container-lux pb-28 pt-4 overflow-x-clip">
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-12 items-start">
           {/* Contact Details Column */}
-          <div className="flex flex-col gap-6 rounded-3xl border border-ivory/10 bg-charcoal p-8">
+          <motion.div
+            initial="hidden"
+            whileInView="show"
+            viewport={VIEWPORT_REPLAY}
+            variants={slideInLeft}
+            className="flex flex-col gap-6 rounded-3xl border border-ivory/10 bg-charcoal p-8"
+          >
             <h3 className="font-display text-2xl text-ivory">Concierge Desk</h3>
             <p className="text-xs leading-relaxed text-ivory/70">
               Our hospitality team is available round-the-clock to assist with your stay.
@@ -98,10 +105,16 @@ export default function Contact() {
                 <MessageCircle size={16} /> Chat Directly on WhatsApp
               </a>
             </div>
-          </div>
+          </motion.div>
 
           {/* Form Column */}
-          <div className="lg:col-span-2 rounded-3xl border border-champagne/30 bg-charcoal p-8">
+          <motion.div
+            initial="hidden"
+            whileInView="show"
+            viewport={VIEWPORT_REPLAY}
+            variants={slideInRight}
+            className="lg:col-span-2 rounded-3xl border border-champagne/30 bg-charcoal p-8"
+          >
             {submitted ? (
               <div className="py-12 text-center flex flex-col items-center gap-4">
                 <CheckCircle2 size={48} className="text-champagne" />
@@ -208,7 +221,7 @@ export default function Contact() {
                 </button>
               </form>
             )}
-          </div>
+          </motion.div>
         </div>
 
         {/* Embedded Google Map */}

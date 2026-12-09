@@ -61,7 +61,7 @@ export default function Hero() {
   }
 
   return (
-    <section className="relative min-h-[100svh] lg:h-screen lg:min-h-[680px] w-full overflow-hidden bg-obsidian">
+    <section className="relative flex flex-col min-h-[100svh] lg:h-screen lg:min-h-[680px] w-full overflow-hidden bg-obsidian">
       {/* Full-Screen Background Photo Carousel */}
       <AnimatePresence mode="sync">
         <motion.div
@@ -104,7 +104,7 @@ export default function Hero() {
       </button>
 
       {/* Foreground Content + Booking Date Bar */}
-      <div className="relative z-10 container-lux flex h-full flex-col justify-center items-center text-center pt-28 sm:pt-32 pb-12">
+      <div className="relative z-10 container-lux flex flex-1 w-full flex-col justify-center items-center text-center pt-28 sm:pt-32 pb-12">
         <div className="max-w-3xl mx-auto flex flex-col items-center text-center">
           <motion.div
             initial={{ opacity: 0, y: 16 }}

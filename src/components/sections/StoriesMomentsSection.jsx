@@ -5,7 +5,7 @@ import { Instagram, ArrowUpRight } from 'lucide-react'
 import LazyImage from '../ui/LazyImage'
 import { GALLERY_IMAGES } from '../../data/content'
 import { siteConfig } from '../../config/siteConfig'
-import { fadeUp } from '../../animations/variants'
+import { fadeUp, VIEWPORT_REPLAY } from '../../animations/variants'
 
 const STORY_TILES = [...GALLERY_IMAGES, ...GALLERY_IMAGES]
 
@@ -25,7 +25,7 @@ export default function StoriesMomentsSection() {
         variants={fadeUp}
         initial="hidden"
         whileInView="show"
-        viewport={{ once: true, amount: 0.2 }}
+        viewport={VIEWPORT_REPLAY}
         className="mx-auto max-w-4xl rounded-3xl border border-ivory/10 bg-charcoal/70 p-6 sm:p-8 backdrop-blur-sm"
       >
         {/* Compact Header */}

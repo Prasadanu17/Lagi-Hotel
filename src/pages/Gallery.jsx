@@ -6,6 +6,7 @@ import PageTransition from '../components/layout/PageTransition'
 import LazyImage from '../components/ui/LazyImage'
 import LightboxModal from '../components/common/LightboxModal'
 import { GALLERY_IMAGES } from '../data/content'
+import { fadeUp, imageReveal, staggerContainer, VIEWPORT_REPLAY } from '../animations/variants'
 
 const CATEGORIES = ['All', 'Rooms', 'Suites', 'Pool', 'Dining', 'Spa', 'Beach', 'Villas', 'Events']
 
@@ -34,7 +35,13 @@ export default function Gallery() {
         />
       </Helmet>
 
-      <section className="container-lux pb-8 pt-4 text-center">
+      <motion.section
+        initial="hidden"
+        whileInView="show"
+        viewport={VIEWPORT_REPLAY}
+        variants={fadeUp}
+        className="container-lux pb-8 pt-4 text-center"
+      >
         {/* Category Tabs */}
         <div className="mt-10 flex flex-wrap justify-center gap-2">
           {CATEGORIES.map((cat) => (
@@ -51,19 +58,25 @@ export default function Gallery() {
             </button>
           ))}
         </div>
-      </section>
+      </motion.section>
 
       {/* Gallery Grid */}
       <section className="container-lux pb-28">
-        <motion.div layout className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <motion.div
+          layout
+          variants={staggerContainer(0.14)}
+          initial="hidden"
+          whileInView="show"
+          viewport={VIEWPORT_REPLAY}
+          className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6"
+        >
           <AnimatePresence mode="popLayout">
             {filteredImages.map((img, idx) => (
               <motion.div
                 layout
                 key={img.src}
-                initial={{ opacity: 0, scale: 0.95 }}
-                animate={{ opacity: 1, scale: 1 }}
-                exit={{ opacity: 0, scale: 0.95 }}
+                variants={imageReveal}
+                exit={{ opacity: 0, scale: 0.96, transition: { duration: 0.25 } }}
                 onClick={() => openLightbox(idx)}
                 className="group relative h-80 overflow-hidden rounded-3xl cursor-pointer border border-ivory/10 bg-charcoal"
               >

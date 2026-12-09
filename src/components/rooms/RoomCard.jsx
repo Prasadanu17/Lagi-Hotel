@@ -54,7 +54,7 @@ export default function RoomCard({ room }) {
                 type="button"
                 onClick={prevSlide}
                 aria-label="Previous room photo"
-                className="absolute left-3 top-1/2 -translate-y-1/2 z-10 flex h-8 w-8 items-center justify-center rounded-full border border-ivory/20 bg-obsidian/70 text-ivory opacity-0 transition-opacity duration-300 group-hover:opacity-100 hover:border-champagne hover:text-champagne"
+                className="absolute left-3 top-1/2 -translate-y-1/2 z-10 flex h-8 w-8 items-center justify-center rounded-full border border-ivory/20 bg-obsidian/80 text-ivory opacity-90 sm:opacity-0 transition-opacity duration-300 sm:group-hover:opacity-100 hover:border-champagne hover:text-champagne"
               >
                 <ChevronLeft size={16} />
               </button>
@@ -62,7 +62,7 @@ export default function RoomCard({ room }) {
                 type="button"
                 onClick={nextSlide}
                 aria-label="Next room photo"
-                className="absolute right-3 top-1/2 -translate-y-1/2 z-10 flex h-8 w-8 items-center justify-center rounded-full border border-ivory/20 bg-obsidian/70 text-ivory opacity-0 transition-opacity duration-300 group-hover:opacity-100 hover:border-champagne hover:text-champagne"
+                className="absolute right-3 top-1/2 -translate-y-1/2 z-10 flex h-8 w-8 items-center justify-center rounded-full border border-ivory/20 bg-obsidian/80 text-ivory opacity-90 sm:opacity-0 transition-opacity duration-300 sm:group-hover:opacity-100 hover:border-champagne hover:text-champagne"
               >
                 <ChevronRight size={16} />
               </button>

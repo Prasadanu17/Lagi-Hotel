@@ -1,13 +1,10 @@
 import { useState, useEffect } from 'react'
 import { Link, useLocation } from 'react-router-dom'
 import { motion, AnimatePresence } from 'framer-motion'
-import { Menu, X, Search, Heart, Scale, ChevronDown } from 'lucide-react'
-import { useWishlist } from '../../context/WishlistContext'
+import { Menu, X, Scale, ChevronDown } from 'lucide-react'
 import { useCompare } from '../../context/CompareContext'
-import { useSearch } from '../../context/SearchContext'
 import { TRAVEL_DESTINATIONS } from '../../data/travel'
 import { siteConfig } from '../../config/siteConfig'
-import WishlistModal from '../common/WishlistModal'
 
 const DISTRICT_SPOTLIGHTS = {
   rinchenpong: [
@@ -199,12 +196,9 @@ export default function Navbar() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false)
   const [travelDropdownOpen, setTravelDropdownOpen] = useState(false)
   const [hoveredDistrict, setHoveredDistrict] = useState('gangtok')
-  const [wishlistOpen, setWishlistOpen] = useState(false)
   const location = useLocation()
 
-  const { wishlist } = useWishlist()
   const { compareList } = useCompare()
-  const { openSearch } = useSearch()
 
   useEffect(() => {
     const handleScroll = () => {
@@ -373,31 +367,6 @@ export default function Navbar() {
 
         {/* Right Actions */}
         <div className="flex items-center gap-2 sm:gap-3 shrink-0">
-          {/* Global Search Button */}
-          <button
-            onClick={openSearch}
-            title="Search site (Ctrl + K)"
-            aria-label="Search site"
-            className="flex h-9 w-9 sm:w-auto items-center justify-center sm:gap-1.5 rounded-full border border-ivory/15 bg-mist sm:px-3 sm:py-1.5 text-xs text-ivory/80 hover:border-champagne hover:text-champagne transition-all"
-          >
-            <Search size={15} />
-            <span className="hidden sm:inline text-[11px] uppercase tracking-wider">Search</span>
-          </button>
-
-          {/* Wishlist Indicator Button */}
-          <button
-            onClick={() => setWishlistOpen(true)}
-            title="Saved Wishlist Rooms"
-            className="relative flex h-9 w-9 items-center justify-center rounded-full border border-ivory/15 bg-mist text-ivory hover:border-champagne hover:text-champagne transition-all"
-          >
-            <Heart size={16} />
-            {wishlist.length > 0 && (
-              <span className="absolute -top-1 -right-1 flex h-4 w-4 items-center justify-center rounded-full bg-champagne text-[10px] font-bold text-obsidian">
-                {wishlist.length}
-              </span>
-            )}
-          </button>
-
           {/* Compare Indicator */}
           {compareList.length > 0 && (
             <div
@@ -460,22 +429,6 @@ export default function Navbar() {
                   Live Weather &amp; Roads
                 </Link>
               </li>
-              <li className="pt-2 border-t border-ivory/10">
-                <button
-                  onClick={() => {
-                    setMobileMenuOpen(false)
-                    setWishlistOpen(true)
-                  }}
-                  className="flex w-full items-center justify-between text-ivory/90 hover:text-champagne py-2"
-                >
-                  <span>Saved Rooms</span>
-                  {wishlist.length > 0 && (
-                    <span className="flex h-5 w-5 items-center justify-center rounded-full bg-champagne text-[10px] font-bold text-obsidian">
-                      {wishlist.length}
-                    </span>
-                  )}
-                </button>
-              </li>
               <li className="pt-4 border-t border-ivory/10">
                 <Link
                   to="/book-now"
@@ -489,8 +442,6 @@ export default function Navbar() {
           </motion.div>
         )}
       </AnimatePresence>
-
-      <WishlistModal isOpen={wishlistOpen} onClose={() => setWishlistOpen(false)} />
     </header>
   )
 }

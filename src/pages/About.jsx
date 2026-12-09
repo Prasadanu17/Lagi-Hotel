@@ -3,10 +3,13 @@ import { motion } from 'framer-motion'
 import PageTransition from '../components/layout/PageTransition'
 import SectionHeading from '../components/ui/SectionHeading'
 import LazyImage from '../components/ui/LazyImage'
+import Button from '../components/ui/Button'
+import RoomCard from '../components/rooms/RoomCard'
 import StatsSection from '../components/sections/StatsSection'
-import AmbientScene from '../components/three/AmbientScene'
 import AboutHighlightsSection from '../components/sections/AboutHighlightsSection'
-import { fadeUp, staggerContainer } from '../animations/variants'
+import PremiumAmenitiesSection from '../components/sections/PremiumAmenitiesSection'
+import { ROOMS } from '../data/rooms'
+import { fadeUp, imageReveal, staggerContainer, VIEWPORT_REPLAY } from '../animations/variants'
 
 const VALUES = [
   {
@@ -70,32 +73,47 @@ export default function About() {
         />
       </Helmet>
 
-      {/* Story */}
-      <section className="container-lux py-14 sm:py-20">
-        <div className="grid gap-12 lg:grid-cols-2 lg:items-center">
-          <SectionHeading
-            eyebrow="M.G. Marg, Gangtok"
-            title="Himalayan Warmth in the Heart of Gangtok"
-            subtitle="Positioned directly on Gangtok's iconic pedestrian boulevard, M.G. Marg, Hotel Golden Pagoda places you steps from vibrant cafes, handicraft boutiques, and cultural landmarks — with serene rooms, all-day dining, and a rooftop restaurant & bar overlooking the hills."
-          />
-          <motion.div
-            initial="hidden"
-            whileInView="show"
-            viewport={{ once: true, amount: 0.4 }}
-            variants={fadeUp}
-            className="h-72 rounded-2xl bg-charcoal sm:h-96"
-          >
-            <AmbientScene />
-          </motion.div>
-        </div>
-      </section>
-
-      <div className="container-lux">
+      <div className="container-lux pt-6">
         <StatsSection />
       </div>
 
       {/* About Hotel Golden Pagoda — Sticky Scroll Carousel */}
       <AboutHighlightsSection />
+
+      {/* Accommodations — Featured Suites & Villas */}
+      <section className="container-lux py-10 sm:py-14 border-t border-ivory/10">
+        <motion.div
+          variants={fadeUp}
+          initial="hidden"
+          whileInView="show"
+          viewport={VIEWPORT_REPLAY}
+          className="flex flex-col md:flex-row items-start md:items-end justify-between gap-6 mb-12"
+        >
+          <SectionHeading
+            eyebrow="Accommodations"
+            title="Featured Suites & Villas"
+            subtitle="Discover hand-finished sanctuaries designed for restorative rest."
+          />
+          <Button to="/rooms" variant="outline" className="shrink-0">
+            View All Rooms
+          </Button>
+        </motion.div>
+
+        <motion.div
+          initial="hidden"
+          whileInView="show"
+          viewport={VIEWPORT_REPLAY}
+          variants={staggerContainer(0.16)}
+          className="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3"
+        >
+          {ROOMS.slice(0, 3).map((room) => (
+            <RoomCard key={room.slug} room={room} />
+          ))}
+        </motion.div>
+      </section>
+
+      {/* What We Offer — Premium Amenities */}
+      <PremiumAmenitiesSection />
 
       {/* Values */}
       <section className="container-lux py-14 sm:py-20">
@@ -103,15 +121,17 @@ export default function About() {
         <motion.div
           initial="hidden"
           whileInView="show"
-          viewport={{ once: true, amount: 0.2 }}
-          variants={staggerContainer(0.15)}
+          viewport={VIEWPORT_REPLAY}
+          variants={staggerContainer(0.16)}
           className="mt-14 grid grid-cols-1 gap-8 sm:grid-cols-3"
         >
           {VALUES.map((v) => (
             <motion.div
               key={v.title}
               variants={fadeUp}
-              className="flex flex-col gap-3 rounded-2xl border border-ivory/10 p-8"
+              whileHover={{ y: -4 }}
+              transition={{ duration: 0.3 }}
+              className="flex flex-col gap-3 rounded-2xl border border-ivory/10 p-8 hover:border-champagne/40 transition-colors"
             >
               <h3 className="font-display text-xl text-champagne">{v.title}</h3>
               <p className="text-sm leading-relaxed text-ivory/60">{v.text}</p>
@@ -122,16 +142,24 @@ export default function About() {
 
       {/* Gallery strip */}
       <section className="container-lux pb-24 sm:pb-32">
-        <div className="grid grid-cols-2 gap-4 sm:grid-cols-4">
+        <motion.div
+          initial="hidden"
+          whileInView="show"
+          viewport={VIEWPORT_REPLAY}
+          variants={staggerContainer(0.16)}
+          className="grid grid-cols-2 gap-4 sm:grid-cols-4"
+        >
           {[
             '/assets/hotel/facade/IMG_6809.jpg',
             '/assets/hotel/king-large/IMG_4827.jpg',
             '/assets/hotel/king/IMG_6992.jpg',
             '/assets/hotel/facade/IMG_6882.jpg',
           ].map((src, i) => (
-            <LazyImage key={src} src={src} alt="Hotel Golden Pagoda" className={`aspect-square rounded-2xl ${i % 2 ? 'sm:mt-8' : ''}`} />
+            <motion.div key={src} variants={imageReveal} className={i % 2 ? 'sm:mt-8' : ''}>
+              <LazyImage src={src} alt="Hotel Golden Pagoda" className="aspect-square rounded-2xl" />
+            </motion.div>
           ))}
-        </div>
+        </motion.div>
       </section>
 
     </PageTransition>

@@ -11,7 +11,7 @@ import {
   ShieldCheck,
 } from 'lucide-react'
 import SectionHeading from '../ui/SectionHeading'
-import { fadeUp, staggerContainer } from '../../animations/variants'
+import { fadeUp, staggerContainer, VIEWPORT_REPLAY } from '../../animations/variants'
 
 const GOLDEN_PAGODA_AMENITIES = [
   {
@@ -123,10 +123,10 @@ export default function PremiumAmenitiesSection() {
 
       <motion.div
         layout
-        variants={staggerContainer(0.08, 0.05)}
+        variants={staggerContainer(0.15, 0.05)}
         initial="hidden"
         whileInView="show"
-        viewport={{ once: true, amount: 0.1 }}
+        viewport={VIEWPORT_REPLAY}
         className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"
       >
         <AnimatePresence mode="popLayout">
@@ -137,11 +137,9 @@ export default function PremiumAmenitiesSection() {
                 key={item.id}
                 layout
                 variants={fadeUp}
-                initial="hidden"
-                animate="show"
                 exit={{ opacity: 0, scale: 0.96, transition: { duration: 0.2 } }}
                 whileHover={{ y: -6 }}
-                transition={{ duration: 0.35, ease: [0.16, 1, 0.3, 1] }}
+                transition={{ duration: 0.35, ease: [0.22, 1, 0.36, 1] }}
                 className="group relative flex flex-col justify-between overflow-hidden rounded-3xl border border-ivory/10 bg-charcoal/70 backdrop-blur-sm transition-colors duration-500 hover:border-champagne/40"
               >
                 <div className="flex flex-1 flex-col justify-between p-7">

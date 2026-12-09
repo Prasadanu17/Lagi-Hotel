@@ -6,7 +6,7 @@ gsap.registerPlugin(ScrollTrigger)
 
 /**
  * Attaches a subtle fade + rise reveal to the returned ref when it
- * enters the viewport. Use on section wrappers for scroll-triggered motion.
+ * enters the viewport. Respects prefers-reduced-motion.
  */
 export function useGsapReveal(options = {}) {
   const ref = useRef(null)
@@ -14,6 +14,11 @@ export function useGsapReveal(options = {}) {
   useEffect(() => {
     const el = ref.current
     if (!el) return
+
+    const prefersReducedMotion =
+      typeof window !== 'undefined' &&
+      window.matchMedia('(prefers-reduced-motion: reduce)').matches
+    if (prefersReducedMotion) return
 
     const ctx = gsap.context(() => {
       const targets = options.stagger ? el.querySelectorAll('[data-reveal]') : el
@@ -23,13 +28,13 @@ export function useGsapReveal(options = {}) {
         {
           opacity: 1,
           y: 0,
-          duration: options.duration ?? 1,
+          duration: options.duration ?? 1.0,
           ease: 'power3.out',
-          stagger: options.stagger ?? 0,
+          stagger: options.stagger ?? 0.16,
           scrollTrigger: {
             trigger: el,
-            start: options.start ?? 'top 80%',
-            once: true,
+            start: options.start ?? 'top 78%',
+            toggleActions: options.once ? 'play none none none' : 'play none none reverse',
           },
         }
       )

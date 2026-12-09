@@ -12,7 +12,7 @@ import Button from '../components/ui/Button'
 import { ROOMS } from '../data/rooms'
 import { GUEST_REVIEWS, REVIEW_CATEGORIES } from '../data/reviews'
 import { FAQ_ITEMS } from '../data/faq'
-import { fadeUp, staggerContainer } from '../animations/variants'
+import { fadeUp, slideInLeft, slideInRight, staggerContainer, VIEWPORT_REPLAY } from '../animations/variants'
 import { siteConfig } from '../config/siteConfig'
 
 const PremiumAmenitiesSection = lazy(() => import('../components/sections/PremiumAmenitiesSection'))
@@ -84,24 +84,25 @@ export default function Home() {
       <AboutHighlightsSection />
 
       {/* 3. Welcome / About Sanctuary */}
-      <motion.section
-        variants={fadeUp}
-        initial="hidden"
-        whileInView="show"
-        viewport={{ once: true, amount: 0.15 }}
-        className="container-lux py-10 sm:py-14"
-      >
+      <section className="container-lux py-10 sm:py-14 overflow-x-clip">
         <div className="grid gap-12 lg:grid-cols-2 lg:items-center">
-          <SectionHeading
-            eyebrow="Sanctuary of Stillness"
-            title="Sikkim — A Land Beyond the Ordinary"
-            subtitle="A considered Himalayan retreat shaped by forest light, generous stillness, and the mountain roads that lead deeper into Sikkim."
-          />
           <motion.div
             initial="hidden"
             whileInView="show"
-            viewport={{ once: true, amount: 0.3 }}
-            variants={fadeUp}
+            viewport={VIEWPORT_REPLAY}
+            variants={slideInLeft}
+          >
+            <SectionHeading
+              eyebrow="Sanctuary of Stillness"
+              title="Sikkim — A Land Beyond the Ordinary"
+              subtitle="A considered Himalayan retreat shaped by forest light, generous stillness, and the mountain roads that lead deeper into Sikkim."
+            />
+          </motion.div>
+          <motion.div
+            initial="hidden"
+            whileInView="show"
+            viewport={VIEWPORT_REPLAY}
+            variants={slideInRight}
             className="flex flex-col gap-6"
           >
             <p className="text-sm leading-relaxed text-ivory/70 sm:text-base">
@@ -120,7 +121,7 @@ export default function Home() {
             </div>
           </motion.div>
         </div>
-      </motion.section>
+      </section>
 
       {/* 4. Featured Rooms */}
       <section className="container-lux py-10 sm:py-14 border-t border-ivory/10">
@@ -128,7 +129,7 @@ export default function Home() {
           variants={fadeUp}
           initial="hidden"
           whileInView="show"
-          viewport={{ once: true, amount: 0.2 }}
+          viewport={VIEWPORT_REPLAY}
           className="flex flex-col md:flex-row items-start md:items-end justify-between gap-6 mb-12"
         >
           <SectionHeading
@@ -144,8 +145,8 @@ export default function Home() {
         <motion.div
           initial="hidden"
           whileInView="show"
-          viewport={{ once: true, amount: 0.1 }}
-          variants={staggerContainer(0.12)}
+          viewport={VIEWPORT_REPLAY}
+          variants={staggerContainer(0.16)}
           className="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3"
         >
           {featuredRooms.map((room) => (
@@ -166,8 +167,8 @@ export default function Home() {
         <motion.div
           initial="hidden"
           whileInView="show"
-          viewport={{ once: true, amount: 0.2 }}
-          variants={staggerContainer(0.15)}
+          viewport={VIEWPORT_REPLAY}
+          variants={staggerContainer(0.16)}
           className="mt-10 sm:mt-14 grid grid-cols-1 gap-5 sm:gap-8 sm:grid-cols-2 lg:grid-cols-4"
         >
           {WHY_STAY_FEATURES.map((item) => {
@@ -207,7 +208,7 @@ export default function Home() {
         variants={fadeUp}
         initial="hidden"
         whileInView="show"
-        viewport={{ once: true, amount: 0.2 }}
+        viewport={VIEWPORT_REPLAY}
         className="container-lux py-10 sm:py-14 border-t border-ivory/10 flex flex-col gap-10"
       >
         <Suspense fallback={null}>
@@ -260,10 +261,10 @@ export default function Home() {
 
         <motion.div
           layout
-          variants={staggerContainer(0.08)}
+          variants={staggerContainer(0.15)}
           initial="hidden"
           whileInView="show"
-          viewport={{ once: true, amount: 0.15 }}
+          viewport={VIEWPORT_REPLAY}
           className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 sm:gap-6"
         >
           <AnimatePresence mode="popLayout">
@@ -317,10 +318,10 @@ export default function Home() {
           />
 
           <motion.div
-            variants={staggerContainer(0.07)}
+            variants={staggerContainer(0.14)}
             initial="hidden"
             whileInView="show"
-            viewport={{ once: true, amount: 0.15 }}
+            viewport={VIEWPORT_REPLAY}
             className="mt-12 flex flex-col gap-3"
           >
             {FAQ_ITEMS.slice(0, 5).map((faq) => {
