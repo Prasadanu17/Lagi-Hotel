@@ -9,13 +9,46 @@ import { fadeUp, VIEWPORT_REPLAY } from '../../animations/variants'
 
 export default function StoriesMomentsSection() {
   const [isPaused, setIsPaused] = useState(false)
+  const [isVisible, setIsVisible] = useState(false)
   const trackRef = useRef(null)
   const directionRef = useRef(1)
+  const maxScrollRef = useRef(0)
+  const scrollPosRef = useRef(0)
 
   useEffect(() => {
     const el = trackRef.current
-    if (!el || isPaused) return
+    if (!el) return
+
+    const updateBounds = () => {
+      maxScrollRef.current = Math.max(0, el.scrollWidth - el.clientWidth)
+      scrollPosRef.current = el.scrollLeft
+    }
+
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        setIsVisible(entry.isIntersecting)
+        if (entry.isIntersecting) {
+          updateBounds()
+        }
+      },
+      { rootMargin: '100px 0px' }
+    )
+    observer.observe(el)
+    window.addEventListener('resize', updateBounds, { passive: true })
+
+    return () => {
+      observer.disconnect()
+      window.removeEventListener('resize', updateBounds)
+    }
+  }, [])
+
+  useEffect(() => {
+    const el = trackRef.current
+    if (!el || isPaused || !isVisible) return
     if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return
+
+    maxScrollRef.current = Math.max(0, el.scrollWidth - el.clientWidth)
+    scrollPosRef.current = el.scrollLeft
 
     let rafId = 0
     let lastTime = performance.now()
@@ -23,24 +56,28 @@ export default function StoriesMomentsSection() {
     const step = (now) => {
       const dt = Math.min(50, now - lastTime)
       lastTime = now
-      const maxScroll = el.scrollWidth - el.clientWidth
+      const maxScroll = maxScrollRef.current
       if (maxScroll > 0) {
-        el.scrollLeft += directionRef.current * (dt * 0.022)
-        if (el.scrollLeft >= maxScroll - 1) {
+        let next = scrollPosRef.current + directionRef.current * (dt * 0.022)
+        if (next >= maxScroll - 1) {
+          next = maxScroll - 1
           directionRef.current = -1
-        } else if (el.scrollLeft <= 1) {
+        } else if (next <= 1) {
+          next = 1
           directionRef.current = 1
         }
+        scrollPosRef.current = next
+        el.scrollLeft = next
       }
       rafId = requestAnimationFrame(step)
     }
 
     rafId = requestAnimationFrame(step)
     return () => cancelAnimationFrame(rafId)
-  }, [isPaused])
+  }, [isPaused, isVisible])
 
   return (
-    <section className="container-lux py-10 sm:py-14 border-t border-ivory/10">
+    <section className="container-lux py-10 sm:py-14 border-t border-ivory/10 perf-offscreen">
       <motion.div
         variants={fadeUp}
         initial="hidden"

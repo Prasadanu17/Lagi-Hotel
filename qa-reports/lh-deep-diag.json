@@ -1,0 +1,503 @@
+{
+  "scores": {
+    "perf": 59,
+    "a11y": 96,
+    "bp": 100,
+    "seo": 100
+  },
+  "metrics": {
+    "fcp": "2.5 s",
+    "lcp": "4.2 s",
+    "tbt": "1,110 ms",
+    "cls": "0.002",
+    "si": "3.5 s"
+  },
+  "mainthread": [
+    {
+      "group": "styleLayout",
+      "groupLabel": "Style & Layout",
+      "duration": 2254.4239999999995
+    },
+    {
+      "group": "scriptEvaluation",
+      "groupLabel": "Script Evaluation",
+      "duration": 1486.1639999999907
+    },
+    {
+      "group": "other",
+      "groupLabel": "Other",
+      "duration": 1360.0599999999902
+    },
+    {
+      "group": "paintCompositeRender",
+      "groupLabel": "Rendering",
+      "duration": 369.2640000000036
+    },
+    {
+      "group": "parseHTML",
+      "groupLabel": "Parse HTML & CSS",
+      "duration": 33.332
+    },
+    {
+      "group": "garbageCollection",
+      "groupLabel": "Garbage Collection",
+      "duration": 16.028
+    },
+    {
+      "group": "scriptParseCompile",
+      "groupLabel": "Script Parsing & Compilation",
+      "duration": 14.951999999999996
+    }
+  ],
+  "bootup": [
+    {
+      "url": "http://127.0.0.1:4189/assets/vendor-CmQvEdet.js",
+      "total": 1606.8839999999939,
+      "scripting": 1198.199999999993,
+      "scriptParseCompile": 4.352
+    },
+    {
+      "url": "http://127.0.0.1:4189/assets/motion-DzfHnRb3.js",
+      "total": 1455.3880000000001,
+      "scripting": 86.95600000000009,
+      "scriptParseCompile": 0.516
+    },
+    {
+      "url": "http://127.0.0.1:4189/assets/StoriesMomentsSection-Cg59n5oF.js",
+      "total": 871.7240000000004,
+      "scripting": 56.092,
+      "scriptParseCompile": 0.22
+    },
+    {
+      "url": "Unattributable",
+      "total": 781.155999999991,
+      "scripting": 7.112000000000001,
+      "scriptParseCompile": 0
+    },
+    {
+      "url": "http://127.0.0.1:4189/",
+      "total": 635.9720000000001,
+      "scripting": 36.956000000000024,
+      "scriptParseCompile": 4.0600000000000005
+    },
+    {
+      "url": "http://127.0.0.1:4189/assets/dist-DgdQNGqn.js",
+      "total": 109.35600000000011,
+      "scripting": 99.71600000000011,
+      "scriptParseCompile": 0.372
+    }
+  ],
+  "longTasks": [
+    {
+      "url": "http://127.0.0.1:4189/assets/motion-DzfHnRb3.js",
+      "duration": 596,
+      "startTime": 3093.9752
+    },
+    {
+      "url": "http://127.0.0.1:4189/assets/vendor-CmQvEdet.js",
+      "duration": 590,
+      "startTime": 4705.4814
+    },
+    {
+      "url": "http://127.0.0.1:4189/assets/vendor-CmQvEdet.js",
+      "duration": 217,
+      "startTime": 5608.4814
+    },
+    {
+      "url": "http://127.0.0.1:4189/assets/vendor-CmQvEdet.js",
+      "duration": 201,
+      "startTime": 5825.4814
+    },
+    {
+      "url": "Unattributable",
+      "duration": 195,
+      "startTime": 675.4938
+    },
+    {
+      "url": "http://127.0.0.1:4189/assets/dist-DgdQNGqn.js",
+      "duration": 110,
+      "startTime": 4595.4814
+    },
+    {
+      "url": "http://127.0.0.1:4189/assets/vendor-CmQvEdet.js",
+      "duration": 104,
+      "startTime": 5430.4814
+    },
+    {
+      "url": "http://127.0.0.1:4189/assets/motion-DzfHnRb3.js",
+      "duration": 98,
+      "startTime": 3742.9752
+    },
+    {
+      "url": "http://127.0.0.1:4189/assets/vendor-CmQvEdet.js",
+      "duration": 88,
+      "startTime": 5295.4814
+    },
+    {
+      "url": "Unattributable",
+      "duration": 80,
+      "startTime": 950.4938
+    }
+  ],
+  "unusedJs": [
+    {
+      "url": "http://127.0.0.1:4189/assets/vendor-CmQvEdet.js",
+      "totalBytes": 87659,
+      "wastedBytes": 41190,
+      "wastedPercent": 46.988760817264534
+    },
+    {
+      "url": "http://127.0.0.1:4189/assets/motion-DzfHnRb3.js",
+      "totalBytes": 46396,
+      "wastedBytes": 25816,
+      "wastedPercent": 55.643225665678905
+    }
+  ],
+  "imageSavings": [
+    {
+      "node": {
+        "type": "node",
+        "lhId": "page-11-IMG",
+        "path": "1,HTML,1,BODY,0,DIV,0,DIV,3,MAIN,0,DIV,3,SECTION,2,DIV,2,ARTICLE,0,DIV,0,DIV,0,PICTURE,1,IMG",
+        "selector": "div.relative > div.relative > picture.block > img.h-full",
+        "boundingRect": {
+          "top": 3621,
+          "bottom": 3909,
+          "left": 17,
+          "right": 395,
+          "width": 378,
+          "height": 288
+        },
+        "snippet": "<img alt=\"Heritage Luxury Suite — photo 1\" loading=\"lazy\" decoding=\"async\" class=\"h-full w-full object-cover transition-all duration-700 ease-out scale-100 …\" src=\"http://127.0.0.1:4189/assets/hotel/queen/IMG_7029.webp\">",
+        "nodeLabel": "Heritage Luxury Suite — photo 1"
+      },
+      "url": "http://127.0.0.1:4189/assets/hotel/queen/IMG_7029.webp",
+      "totalBytes": 86770,
+      "wastedBytes": 67573,
+      "subItems": {
+        "type": "subitems",
+        "items": [
+          {
+            "reason": "This image file is larger than it needs to be (1418x1080) for its displayed dimensions (672x504). Use responsive images to reduce the image download size.",
+            "wastedBytes": 67573
+          }
+        ]
+      }
+    },
+    {
+      "node": {
+        "type": "node",
+        "lhId": "page-0-IMG",
+        "path": "0,PICTURE,1,IMG",
+        "selector": "div.absolute > picture.block > img.h-full",
+        "boundingRect": {
+          "top": 0,
+          "bottom": 0,
+          "left": 0,
+          "right": 0,
+          "width": 0,
+          "height": 0
+        },
+        "snippet": "<img alt=\"Hotel Golden Pagoda · M.G. Marg, Gangtok\" loading=\"eager\" fetchpriority=\"high\" decoding=\"async\" class=\"h-full w-full object-cover\" src=\"http://127.0.0.1:4189/assets/hotel/facade/IMG_6854-768w.webp\">",
+        "nodeLabel": "Hotel Golden Pagoda · M.G. Marg, Gangtok"
+      },
+      "url": "http://127.0.0.1:4189/assets/hotel/facade/IMG_6854-768w.webp",
+      "totalBytes": 79974,
+      "wastedBytes": 52309,
+      "subItems": {
+        "type": "subitems",
+        "items": [
+          {
+            "reason": "Increasing the image compression factor could improve this image’s download size",
+            "wastedBytes": 52309
+          }
+        ]
+      }
+    },
+    {
+      "node": {
+        "type": "node",
+        "lhId": "page-12-IMG",
+        "path": "1,HTML,1,BODY,0,DIV,0,DIV,3,MAIN,0,DIV,3,SECTION,2,DIV,1,ARTICLE,0,DIV,0,DIV,0,PICTURE,1,IMG",
+        "selector": "div.relative > div.relative > picture.block > img.h-full",
+        "boundingRect": {
+          "top": 2956,
+          "bottom": 3244,
+          "left": 17,
+          "right": 395,
+          "width": 378,
+          "height": 288
+        },
+        "snippet": "<img alt=\"Ocean View Sanctuary — photo 1\" loading=\"lazy\" decoding=\"async\" class=\"h-full w-full object-cover transition-all duration-700 ease-out scale-100 …\" src=\"http://127.0.0.1:4189/assets/hotel/king/IMG_6992.webp\">",
+        "nodeLabel": "Ocean View Sanctuary — photo 1"
+      },
+      "url": "http://127.0.0.1:4189/assets/hotel/king/IMG_6992.webp",
+      "totalBytes": 90972,
+      "wastedBytes": 42595,
+      "subItems": {
+        "type": "subitems",
+        "items": [
+          {
+            "reason": "This image file is larger than it needs to be (1200x914) for its displayed dimensions (662x882). Use responsive images to reduce the image download size.",
+            "wastedBytes": 42595
+          }
+        ]
+      }
+    }
+  ],
+  "unoptimizedImgs": [],
+  "a11yFails": [
+    {
+      "id": "target-size",
+      "title": "Touch targets do not have sufficient size or spacing.",
+      "items": [
+        {
+          "node": {
+            "type": "node",
+            "lhId": "2-0-BUTTON",
+            "path": "1,HTML,1,BODY,0,DIV,0,DIV,3,MAIN,0,DIV,0,SECTION,4,DIV,2,DIV,1,DIV,1,BUTTON",
+            "selector": "div.relative > div.mt-5 > div.flex > button.h-1.5",
+            "boundingRect": {
+              "top": 717,
+              "bottom": 723,
+              "left": 204,
+              "right": 212,
+              "width": 8,
+              "height": 6
+            },
+            "snippet": "<button type=\"button\" aria-label=\"Go to slide 2\" class=\"h-1.5 rounded-full transition-all duration-300 w-2 bg-white/40 hover:bg-wh…\">",
+            "nodeLabel": "Go to slide 2",
+            "explanation": "Fix any of the following:\n  Target has insufficient size (8px by 6px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 8px instead of at least 24px."
+          },
+          "subItems": {
+            "type": "subitems",
+            "items": [
+              {
+                "relatedNode": {
+                  "type": "node",
+                  "lhId": "2-1-BUTTON",
+                  "path": "1,HTML,1,BODY,0,DIV,0,DIV,3,MAIN,0,DIV,0,SECTION,4,DIV,2,DIV,1,DIV,2,BUTTON",
+                  "selector": "div.relative > div.mt-5 > div.flex > button.h-1.5",
+                  "boundingRect": {
+                    "top": 717,
+                    "bottom": 723,
+                    "left": 220,
+                    "right": 228,
+                    "width": 8,
+                    "height": 6
+                  },
+                  "snippet": "<button type=\"button\" aria-label=\"Go to slide 3\" class=\"h-1.5 rounded-full transition-all duration-300 w-2 bg-white/40 hover:bg-wh…\">",
+                  "nodeLabel": "Go to slide 3"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "node": {
+            "type": "node",
+            "lhId": "2-1-BUTTON",
+            "path": "1,HTML,1,BODY,0,DIV,0,DIV,3,MAIN,0,DIV,0,SECTION,4,DIV,2,DIV,1,DIV,2,BUTTON",
+            "selector": "div.relative > div.mt-5 > div.flex > button.h-1.5",
+            "boundingRect": {
+              "top": 717,
+              "bottom": 723,
+              "left": 220,
+              "right": 228,
+              "width": 8,
+              "height": 6
+            },
+            "snippet": "<button type=\"button\" aria-label=\"Go to slide 3\" class=\"h-1.5 rounded-full transition-all duration-300 w-2 bg-white/40 hover:bg-wh…\">",
+            "nodeLabel": "Go to slide 3",
+            "explanation": "Fix any of the following:\n  Target has insufficient size (8px by 6px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 8px instead of at least 24px."
+          },
+          "subItems": {
+            "type": "subitems",
+            "items": [
+              {
+                "relatedNode": {
+                  "type": "node",
+                  "lhId": "2-0-BUTTON",
+                  "path": "1,HTML,1,BODY,0,DIV,0,DIV,3,MAIN,0,DIV,0,SECTION,4,DIV,2,DIV,1,DIV,1,BUTTON",
+                  "selector": "div.relative > div.mt-5 > div.flex > button.h-1.5",
+                  "boundingRect": {
+                    "top": 717,
+                    "bottom": 723,
+                    "left": 204,
+                    "right": 212,
+                    "width": 8,
+                    "height": 6
+                  },
+                  "snippet": "<button type=\"button\" aria-label=\"Go to slide 2\" class=\"h-1.5 rounded-full transition-all duration-300 w-2 bg-white/40 hover:bg-wh…\">",
+                  "nodeLabel": "Go to slide 2"
+                }
+              },
+              {
+                "relatedNode": {
+                  "type": "node",
+                  "lhId": "2-2-BUTTON",
+                  "path": "1,HTML,1,BODY,0,DIV,0,DIV,3,MAIN,0,DIV,0,SECTION,4,DIV,2,DIV,1,DIV,3,BUTTON",
+                  "selector": "div.relative > div.mt-5 > div.flex > button.h-1.5",
+                  "boundingRect": {
+                    "top": 717,
+                    "bottom": 723,
+                    "left": 236,
+                    "right": 244,
+                    "width": 8,
+                    "height": 6
+                  },
+                  "snippet": "<button type=\"button\" aria-label=\"Go to slide 4\" class=\"h-1.5 rounded-full transition-all duration-300 w-2 bg-white/40 hover:bg-wh…\">",
+                  "nodeLabel": "Go to slide 4"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "node": {
+            "type": "node",
+            "lhId": "2-2-BUTTON",
+            "path": "1,HTML,1,BODY,0,DIV,0,DIV,3,MAIN,0,DIV,0,SECTION,4,DIV,2,DIV,1,DIV,3,BUTTON",
+            "selector": "div.relative > div.mt-5 > div.flex > button.h-1.5",
+            "boundingRect": {
+              "top": 717,
+              "bottom": 723,
+              "left": 236,
+              "right": 244,
+              "width": 8,
+              "height": 6
+            },
+            "snippet": "<button type=\"button\" aria-label=\"Go to slide 4\" class=\"h-1.5 rounded-full transition-all duration-300 w-2 bg-white/40 hover:bg-wh…\">",
+            "nodeLabel": "Go to slide 4",
+            "explanation": "Fix any of the following:\n  Target has insufficient size (8px by 6px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 8px instead of at least 24px."
+          },
+          "subItems": {
+            "type": "subitems",
+            "items": [
+              {
+                "relatedNode": {
+                  "type": "node",
+                  "lhId": "2-1-BUTTON",
+                  "path": "1,HTML,1,BODY,0,DIV,0,DIV,3,MAIN,0,DIV,0,SECTION,4,DIV,2,DIV,1,DIV,2,BUTTON",
+                  "selector": "div.relative > div.mt-5 > div.flex > button.h-1.5",
+                  "boundingRect": {
+                    "top": 717,
+                    "bottom": 723,
+                    "left": 220,
+                    "right": 228,
+                    "width": 8,
+                    "height": 6
+                  },
+                  "snippet": "<button type=\"button\" aria-label=\"Go to slide 3\" class=\"h-1.5 rounded-full transition-all duration-300 w-2 bg-white/40 hover:bg-wh…\">",
+                  "nodeLabel": "Go to slide 3"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "node": {
+            "type": "node",
+            "lhId": "2-3-BUTTON",
+            "path": "1,HTML,1,BODY,0,DIV,0,DIV,3,MAIN,0,DIV,1,SECTION,0,DIV,0,DIV,1,DIV,1,DIV,0,DIV,1,BUTTON",
+            "selector": "div.col-span-12 > div.mt-4 > div.flex > button.h-2",
+            "boundingRect": {
+              "top": 1352,
+              "bottom": 1360,
+              "left": 52,
+              "right": 60,
+              "width": 8,
+              "height": 8
+            },
+            "snippet": "<button type=\"button\" aria-label=\"View highlight 2\" class=\"h-2 rounded-full transition-all duration-300 w-2 bg-ivory/25 hover:bg-ivor…\">",
+            "nodeLabel": "View highlight 2",
+            "explanation": "Fix any of the following:\n  Target has insufficient size (8px by 8px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 8px instead of at least 24px."
+          },
+          "subItems": {
+            "type": "subitems",
+            "items": [
+              {
+                "relatedNode": {
+                  "type": "node",
+                  "lhId": "2-4-BUTTON",
+                  "path": "1,HTML,1,BODY,0,DIV,0,DIV,3,MAIN,0,DIV,1,SECTION,0,DIV,0,DIV,1,DIV,1,DIV,0,DIV,2,BUTTON",
+                  "selector": "div.col-span-12 > div.mt-4 > div.flex > button.h-2",
+                  "boundingRect": {
+                    "top": 1352,
+                    "bottom": 1360,
+                    "left": 68,
+                    "right": 76,
+                    "width": 8,
+                    "height": 8
+                  },
+                  "snippet": "<button type=\"button\" aria-label=\"View highlight 3\" class=\"h-2 rounded-full transition-all duration-300 w-2 bg-ivory/25 hover:bg-ivor…\">",
+                  "nodeLabel": "View highlight 3"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "node": {
+            "type": "node",
+            "lhId": "2-4-BUTTON",
+            "path": "1,HTML,1,BODY,0,DIV,0,DIV,3,MAIN,0,DIV,1,SECTION,0,DIV,0,DIV,1,DIV,1,DIV,0,DIV,2,BUTTON",
+            "selector": "div.col-span-12 > div.mt-4 > div.flex > button.h-2",
+            "boundingRect": {
+              "top": 1352,
+              "bottom": 1360,
+              "left": 68,
+              "right": 76,
+              "width": 8,
+              "height": 8
+            },
+            "snippet": "<button type=\"button\" aria-label=\"View highlight 3\" class=\"h-2 rounded-full transition-all duration-300 w-2 bg-ivory/25 hover:bg-ivor…\">",
+            "nodeLabel": "View highlight 3",
+            "explanation": "Fix any of the following:\n  Target has insufficient size (8px by 8px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 8px instead of at least 24px."
+          },
+          "subItems": {
+            "type": "subitems",
+            "items": [
+              {
+                "relatedNode": {
+                  "type": "node",
+                  "lhId": "2-3-BUTTON",
+                  "path": "1,HTML,1,BODY,0,DIV,0,DIV,3,MAIN,0,DIV,1,SECTION,0,DIV,0,DIV,1,DIV,1,DIV,0,DIV,1,BUTTON",
+                  "selector": "div.col-span-12 > div.mt-4 > div.flex > button.h-2",
+                  "boundingRect": {
+                    "top": 1352,
+                    "bottom": 1360,
+                    "left": 52,
+                    "right": 60,
+                    "width": 8,
+                    "height": 8
+                  },
+                  "snippet": "<button type=\"button\" aria-label=\"View highlight 2\" class=\"h-2 rounded-full transition-all duration-300 w-2 bg-ivory/25 hover:bg-ivor…\">",
+                  "nodeLabel": "View highlight 2"
+                }
+              },
+              {
+                "relatedNode": {
+                  "type": "node",
+                  "lhId": "2-5-BUTTON",
+                  "path": "1,HTML,1,BODY,0,DIV,0,DIV,3,MAIN,0,DIV,1,SECTION,0,DIV,0,DIV,1,DIV,1,DIV,0,DIV,3,BUTTON",
+                  "selector": "div.col-span-12 > div.mt-4 > div.flex > button.h-2",
+                  "boundingRect": {
+                    "top": 1352,
+                    "bottom": 1360,
+                    "left": 84,
+                    "right": 92,
+                    "width": 8,
+                    "height": 8
+                  },
+                  "snippet": "<button type=\"button\" aria-label=\"View highlight 4\" class=\"h-2 rounded-full transition-all duration-300 w-2 bg-ivory/25 hover:bg-ivor…\">",
+                  "nodeLabel": "View highlight 4"
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

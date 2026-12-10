@@ -245,17 +245,21 @@ export default function Hero() {
           <span className="text-[11px] uppercase tracking-[0.2em] text-[#FAF7F2]/80">
             {HERO_SLIDES[currentSlide].caption}
           </span>
-          <div className="flex items-center gap-2">
+          <div className="flex items-center gap-0.5">
             {HERO_SLIDES.map((slide, idx) => (
               <button
                 key={slide.src}
                 type="button"
                 onClick={() => setCurrentSlide(idx)}
                 aria-label={`Go to slide ${idx + 1}`}
-                className={`h-1.5 rounded-full transition-all duration-300 ${
-                  currentSlide === idx ? 'w-7 bg-[#800020]' : 'w-2 bg-white/40 hover:bg-white/70'
-                }`}
-              />
+                className="flex h-6 min-w-[24px] items-center justify-center px-1"
+              >
+                <span
+                  className={`block h-1.5 rounded-full transition-all duration-300 ${
+                    currentSlide === idx ? 'w-7 bg-[#800020]' : 'w-2 bg-white/40 hover:bg-white/70'
+                  }`}
+                />
+              </button>
             ))}
           </div>
         </div>

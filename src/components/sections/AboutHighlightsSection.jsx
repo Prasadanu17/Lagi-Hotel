@@ -165,17 +165,21 @@ export default function AboutHighlightsSection() {
 
             {/* Mobile & Tablet Carousel Controls (hidden on laptop/desktop) */}
             <div className="mt-4 flex lg:hidden items-center justify-between gap-4">
-              <div className="flex items-center gap-2">
+              <div className="flex items-center gap-0.5">
                 {ABOUT_HIGHLIGHTS.map((item, idx) => (
                   <button
                     key={item.heading}
                     type="button"
                     onClick={() => setActiveIndex(idx)}
                     aria-label={`View highlight ${idx + 1}`}
-                    className={`h-2 rounded-full transition-all duration-300 ${
-                      activeIndex === idx ? 'w-7 bg-champagne' : 'w-2 bg-ivory/25 hover:bg-ivory/45'
-                    }`}
-                  />
+                    className="flex h-6 min-w-[24px] items-center justify-center px-1"
+                  >
+                    <span
+                      className={`block h-2 rounded-full transition-all duration-300 ${
+                        activeIndex === idx ? 'w-7 bg-champagne' : 'w-2 bg-ivory/25 hover:bg-ivory/45'
+                      }`}
+                    />
+                  </button>
                 ))}
               </div>
               <div className="flex items-center gap-2">

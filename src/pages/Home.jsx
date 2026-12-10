@@ -208,7 +208,7 @@ export default function Home() {
       </section>
 
       {/* 4. Featured Rooms */}
-      <section className="container-lux py-10 sm:py-14 border-t border-ivory/10">
+      <section className="container-lux py-10 sm:py-14 border-t border-ivory/10 perf-offscreen">
         <motion.div
           variants={fadeUp}
           initial="hidden"
@@ -244,7 +244,7 @@ export default function Home() {
       </section>
 
       {/* 5. Why Stay With Us — Layered Editorial Panels + Tall Hotel Photography */}
-      <section className="bg-[#F5EBDD]/65 border-y border-[#DDD0C2] py-16 sm:py-24">
+      <section className="bg-[#F5EBDD]/65 border-y border-[#DDD0C2] py-16 sm:py-24 perf-offscreen">
         <div className="container-lux grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
           {/* Tall Photograph with Overlapping Ivory Plaque */}
           <motion.div
@@ -257,6 +257,8 @@ export default function Home() {
             <div className="aspect-[4/5] overflow-hidden rounded-3xl border border-[#DDD0C2] shadow-lg">
               <LazyImage
                 src="/assets/hotel/king-large/IMG_4827.jpg"
+                srcSet="/assets/hotel/king-large/IMG_4827-640w.webp 640w, /assets/hotel/king-large/IMG_4827.webp 1440w"
+                sizes="(min-width: 1024px) 42vw, 100vw"
                 alt="Warm interior hospitality at Hotel Golden Pagoda"
                 className="h-full w-full"
                 imgClassName="transition-transform duration-700 hover:scale-105"
@@ -318,7 +320,7 @@ export default function Home() {
       </section>
 
       {/* 6. Premium Amenities — Image-Led Editorial Presentation */}
-      <section className="container-lux py-16 sm:py-24">
+      <section className="container-lux py-16 sm:py-24 perf-offscreen">
         <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-12">
           <SectionHeading
             eyebrow="What We Offer"
@@ -413,7 +415,7 @@ export default function Home() {
         initial="hidden"
         whileInView="show"
         viewport={VIEWPORT_REPLAY}
-        className="container-lux py-10 sm:py-14 border-t border-ivory/10 flex flex-col gap-10"
+        className="container-lux py-10 sm:py-14 border-t border-ivory/10 flex flex-col gap-10 perf-offscreen"
       >
         <Suspense fallback={null}>
           <WeatherDashboard />
@@ -422,7 +424,7 @@ export default function Home() {
 
       {/* 8. Guest Testimonials — Compact Deep Burgundy Editorial Quote Split */}
       <section
-        className="bg-[#5C1025] text-[#FAF7F2] py-12 sm:py-14"
+        className="bg-[#5C1025] text-[#FAF7F2] py-12 sm:py-14 perf-offscreen"
         onMouseEnter={() => setReviewsPaused(true)}
         onMouseLeave={() => setReviewsPaused(false)}
       >
@@ -504,19 +506,23 @@ export default function Home() {
 
                 {filteredReviews.length > 1 && (
                   <div className="mt-6 pt-4 border-t border-[#FAF7F2]/15 flex items-center justify-between gap-3">
-                    <div className="flex items-center gap-1.5">
+                    <div className="flex items-center gap-0.5">
                       {filteredReviews.map((rev, idx) => (
                         <button
                           key={rev.id}
                           type="button"
                           aria-label={`View story by ${rev.name}`}
                           onClick={() => setActiveReviewIdx(idx)}
-                          className={`h-1.5 rounded-full transition-all duration-300 ${
-                            idx === activeReviewIdx
-                              ? 'w-7 bg-[#E5D5C3]'
-                              : 'w-1.5 bg-[#FAF7F2]/30 hover:bg-[#FAF7F2]/60'
-                          }`}
-                        />
+                          className="flex h-6 min-w-[24px] items-center justify-center px-1"
+                        >
+                          <span
+                            className={`block h-1.5 rounded-full transition-all duration-300 ${
+                              idx === activeReviewIdx
+                                ? 'w-7 bg-[#E5D5C3]'
+                                : 'w-1.5 bg-[#FAF7F2]/30 hover:bg-[#FAF7F2]/60'
+                            }`}
+                          />
+                        </button>
                       ))}
                     </div>
                     <div className="flex items-center gap-2">
@@ -552,7 +558,7 @@ export default function Home() {
       </section>
 
       {/* 9. FAQ Accordion */}
-      <section className="container-lux py-16 sm:py-20">
+      <section className="container-lux py-16 sm:py-20 perf-offscreen">
         <div className="max-w-3xl mx-auto">
           <SectionHeading
             align="center"

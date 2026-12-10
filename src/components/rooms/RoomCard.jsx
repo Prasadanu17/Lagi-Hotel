@@ -40,12 +40,24 @@ export default function RoomCard({ room }) {
       >
         {/* Room Photo Carousel Container */}
         <div className="relative h-72 sm:h-80 w-full overflow-hidden">
-          <LazyImage
-            src={slides[slideIndex] || room.image}
-            alt={`${room.name} — photo ${slideIndex + 1}`}
-            className="h-full w-full object-cover"
-            imgClassName="transition-transform duration-700 ease-out group-hover:scale-105"
-          />
+          {(() => {
+            const activeSrc = slides[slideIndex] || room.image
+            const has640 =
+              activeSrc === '/assets/hotel/king-large/IMG_4827.jpg' ||
+              activeSrc === '/assets/hotel/king/IMG_6992.jpg' ||
+              activeSrc === '/assets/hotel/queen/IMG_7029.jpg'
+            const base = activeSrc.replace(/\.(jpe?g|png)$/i, '')
+            return (
+              <LazyImage
+                src={activeSrc}
+                srcSet={has640 ? `${base}-640w.webp 640w, ${base}.webp 1440w` : undefined}
+                sizes={has640 ? '(min-width: 1024px) 33vw, (min-width: 768px) 50vw, 100vw' : undefined}
+                alt={`${room.name} — photo ${slideIndex + 1}`}
+                className="h-full w-full object-cover"
+                imgClassName="transition-transform duration-700 ease-out group-hover:scale-105"
+              />
+            )
+          })()}
           <div className="absolute inset-0 bg-gradient-to-t from-[#1E1412]/80 via-[#1E1412]/15 to-transparent" />
 
           {slides.length > 1 && (
@@ -67,7 +79,7 @@ export default function RoomCard({ room }) {
                 <ChevronRight size={16} />
               </button>
 
-              <div className="absolute bottom-14 left-1/2 -translate-x-1/2 z-10 flex items-center gap-1.5">
+              <div className="absolute bottom-12 left-1/2 -translate-x-1/2 z-10 flex items-center gap-0.5">
                 {slides.map((_, idx) => (
                   <button
                     key={idx}
@@ -77,10 +89,14 @@ export default function RoomCard({ room }) {
                       setSlideIndex(idx)
                     }}
                     aria-label={`View photo ${idx + 1}`}
-                    className={`h-1.5 rounded-full transition-all ${
-                      slideIndex === idx ? 'w-5 bg-champagne' : 'w-1.5 bg-ivory/40 hover:bg-ivory/70'
-                    }`}
-                  />
+                    className="flex h-6 min-w-[24px] items-center justify-center px-1"
+                  >
+                    <span
+                      className={`block h-1.5 rounded-full transition-all ${
+                        slideIndex === idx ? 'w-5 bg-champagne' : 'w-1.5 bg-ivory/40 hover:bg-ivory/70'
+                      }`}
+                    />
+                  </button>
                 ))}
               </div>
             </>
