@@ -75,7 +75,7 @@ export default function SikkimGuidelinesSection() {
   return (
     <div className="border-t border-ivory/10">
       {/* Festivals & Events */}
-      <section className="container-lux py-14 sm:py-16">
+      <section id="festivals" className="container-lux py-14 sm:py-16 scroll-mt-28">
         <div className="mb-8">
           <SectionHeading
             eyebrow="Cultural Calendar"
@@ -109,7 +109,7 @@ export default function SikkimGuidelinesSection() {
       </section>
 
       {/* Guidelines Grid: Transport, Documents, Smart Tips */}
-      <section className="container-lux py-14 sm:py-16 border-t border-ivory/10">
+      <section id="guidelines" className="container-lux py-14 sm:py-16 border-t border-ivory/10 scroll-mt-28">
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
           <div className="rounded-3xl border border-ivory/10 bg-charcoal/70 p-7">
             <div className="flex items-center gap-3 mb-4">
@@ -128,7 +128,7 @@ export default function SikkimGuidelinesSection() {
             </ul>
           </div>
 
-          <div className="rounded-3xl border border-ivory/10 bg-charcoal/70 p-7">
+          <div id="permits" className="rounded-3xl border border-ivory/10 bg-charcoal/70 p-7 scroll-mt-28">
             <div className="flex items-center gap-3 mb-4">
               <div className="flex h-10 w-10 items-center justify-center rounded-xl border border-champagne/30 bg-champagne/10 text-champagne">
                 <FileCheck2 size={18} />
@@ -145,7 +145,7 @@ export default function SikkimGuidelinesSection() {
             </ul>
           </div>
 
-          <div className="rounded-3xl border border-ivory/10 bg-charcoal/70 p-7">
+          <div id="tips" className="rounded-3xl border border-ivory/10 bg-charcoal/70 p-7 scroll-mt-28">
             <div className="flex items-center gap-3 mb-4">
               <div className="flex h-10 w-10 items-center justify-center rounded-xl border border-champagne/30 bg-champagne/10 text-champagne">
                 <Lightbulb size={18} />
@@ -165,7 +165,7 @@ export default function SikkimGuidelinesSection() {
       </section>
 
       {/* Sikkim Travel FAQs */}
-      <section className="container-lux py-14 sm:py-16 border-t border-ivory/10">
+      <section id="faqs" className="container-lux py-14 sm:py-16 border-t border-ivory/10 scroll-mt-28">
         <div className="max-w-3xl mx-auto">
           <div className="text-center mb-8">
             <SectionHeading

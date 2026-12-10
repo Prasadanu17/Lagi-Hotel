@@ -241,9 +241,6 @@ export default function AITravelPlanner() {
                 <Button to="/contact" variant="primary">
                   Book with concierge
                 </Button>
-                <Button to="/explore-rinchenpong" variant="outline">
-                  Explore Rinchenpong
-                </Button>
               </div>
             </div>
           )}

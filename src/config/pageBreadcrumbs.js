@@ -40,6 +40,18 @@ export const STATIC_PAGE_BREADCRUMBS = {
     image: '/assets/sikkim/east/tsomgo-lake.jpg',
     crumbs: [{ label: 'Home', to: '/' }, { label: 'Travel' }],
   },
+  '/live-conditions': {
+    eyebrow: 'Official Travel Advisory',
+    title: 'Live Travel Updates',
+    subtitle:
+      'Real-time weather across all six districts of Sikkim paired with official IMD, NDMA, SSDMA, and Sikkim Police advisories.',
+    image: '/assets/sikkim/east/tsomgo-lake.jpg',
+    crumbs: [
+      { label: 'Home', to: '/' },
+      { label: 'Explore Sikkim', to: '/travel' },
+      { label: 'Live Travel Updates' },
+    ],
+  },
   '/gallery': {
     eyebrow: 'Visual Odyssey',
     title: 'Sanctuary Photo Gallery',
@@ -97,19 +109,12 @@ export const STATIC_PAGE_BREADCRUMBS = {
     crumbs: [{ label: 'Home', to: '/' }, { label: 'Facilities' }],
   },
   '/explore-rinchenpong': EXPLORE_RINCHENPONG_BREADCRUMB,
-  '/live-conditions': {
-    eyebrow: 'Live Advisory',
-    title: 'Weather, Disaster & Road Conditions',
-    subtitle: 'Live Sikkim district weather, highway updates, and official IMD & NDMA portals.',
-    image: 'https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?q=80&w=2000&auto=format&fit=crop',
-    crumbs: [{ label: 'Home', to: '/' }, { label: 'Travel', to: '/travel' }, { label: 'Live Conditions' }],
-  },
 }
 
 export const NOT_FOUND_BREADCRUMB = {
   eyebrow: 'Lost Path',
   title: 'Page Not Found',
   subtitle: 'The page you are looking for may have been moved or no longer exists.',
-  image: 'https://images.unsplash.com/photo-1472214103451-9374bd1c798e?q=80&w=2000&auto=format&fit=crop',
+  image: '/assets/hotel/facade/IMG_6854.jpg',
   crumbs: [{ label: 'Home', to: '/' }, { label: '404' }],
 }

@@ -101,7 +101,6 @@ export const GALLERY_IMAGES = [
 
   // 03_Queen
   { src: '/assets/hotel/queen/IMG_7029.jpg', category: 'Queen', title: 'Queen Room' },
-  { src: '/assets/hotel/queen/IMG_7208.jpg', category: 'Queen', title: 'Queen Room Washroom' },
   { src: '/assets/hotel/queen/IMG_7215.jpg', category: 'Queen', title: 'Queen Room Interior' },
   { src: '/assets/hotel/queen/IMG_7222.jpg', category: 'Queen', title: 'Queen Room Comfort' },
   { src: '/assets/hotel/queen/IMG_7224.jpg', category: 'Queen', title: 'Queen Room View' },

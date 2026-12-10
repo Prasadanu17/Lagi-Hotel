@@ -103,7 +103,7 @@ export default function Travel() {
       </section>
 
       {/* Regional Destination Cards */}
-      <section className="container-lux pb-20">
+      <section id="districts" className="container-lux pb-20 scroll-mt-28">
         <motion.div
           initial="hidden"
           animate="show"

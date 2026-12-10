@@ -1,7 +1,7 @@
-import { useState, useEffect } from 'react'
+import { useState, useEffect, useRef } from 'react'
 import { Link, useLocation } from 'react-router-dom'
 import { motion, AnimatePresence } from 'framer-motion'
-import { Menu, X, Scale, ChevronDown } from 'lucide-react'
+import { Menu, X, Scale, ChevronDown, Radio } from 'lucide-react'
 import { useCompare } from '../../context/CompareContext'
 import { TRAVEL_DESTINATIONS } from '../../data/travel'
 import { siteConfig } from '../../config/siteConfig'
@@ -191,11 +191,27 @@ const DISTRICT_SPOTLIGHTS = {
   ],
 }
 
+const EXPLORE_DROPDOWN_LINKS = [
+  { label: 'Explore Destinations', to: '/travel' },
+  { label: 'Six Districts of Sikkim', to: '/travel#districts' },
+  { label: 'Festivals & Events', to: '/travel#festivals' },
+  { label: 'Travel Guidelines', to: '/travel#guidelines' },
+  { label: 'Permits & Documents', to: '/travel#permits' },
+  ...(import.meta.env.VITE_ENABLE_LIVE_CONDITIONS === 'true'
+    ? [{ label: 'Live Travel Updates', to: '/live-conditions', isLive: true }]
+    : []),
+  { label: 'Smart Travel Tips', to: '/travel#tips' },
+  { label: 'Travel FAQs', to: '/travel#faqs' },
+]
+
 export default function Navbar() {
   const [scrolled, setScrolled] = useState(false)
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false)
+  const [mobileExploreOpen, setMobileExploreOpen] = useState(false)
   const [travelDropdownOpen, setTravelDropdownOpen] = useState(false)
   const [hoveredDistrict, setHoveredDistrict] = useState('gangtok')
+  const dropdownRef = useRef(null)
+  const openedViaHoverRef = useRef(false)
   const location = useLocation()
 
   const { compareList } = useCompare()
@@ -204,20 +220,41 @@ export default function Navbar() {
     const handleScroll = () => {
       setScrolled(window.scrollY > 40)
     }
-    window.addEventListener('scroll', handleScroll)
+    window.addEventListener('scroll', handleScroll, { passive: true })
     return () => window.removeEventListener('scroll', handleScroll)
   }, [])
 
   useEffect(() => {
     setMobileMenuOpen(false)
+    setMobileExploreOpen(false)
     setTravelDropdownOpen(false)
-  }, [location.pathname])
+  }, [location.pathname, location.hash])
+
+  useEffect(() => {
+    const handleOutsideClick = (e) => {
+      if (dropdownRef.current && !dropdownRef.current.contains(e.target)) {
+        setTravelDropdownOpen(false)
+      }
+    }
+    const handleKeyDown = (e) => {
+      if (e.key === 'Escape') {
+        setTravelDropdownOpen(false)
+        setMobileMenuOpen(false)
+      }
+    }
+    document.addEventListener('mousedown', handleOutsideClick)
+    document.addEventListener('keydown', handleKeyDown)
+    return () => {
+      document.removeEventListener('mousedown', handleOutsideClick)
+      document.removeEventListener('keydown', handleKeyDown)
+    }
+  }, [])
 
   const navLinks = [
     { name: 'Home', path: '/' },
     { name: 'About', path: '/about' },
     { name: 'Rooms', path: '/rooms' },
-    { name: 'Travel', path: '/travel', hasDropdown: true },
+    { name: 'Explore Sikkim', path: '/travel', hasDropdown: true },
     { name: 'Gallery', path: '/gallery' },
     { name: 'Contact', path: '/contact' },
   ]
@@ -242,100 +279,158 @@ export default function Navbar() {
         {/* Desktop Navigation */}
         <ul className="hidden lg:flex items-center gap-7 text-xs uppercase tracking-[0.2em]">
           {navLinks.map((link) => {
-            const isActive = location.pathname === link.path
+            const isActive = link.hasDropdown
+              ? location.pathname.startsWith('/travel') || location.pathname === '/live-conditions'
+              : location.pathname === link.path
 
             if (link.hasDropdown) {
               return (
                 <li
                   key={link.name}
-                  className="relative group"
-                  onMouseEnter={() => setTravelDropdownOpen(true)}
-                  onMouseLeave={() => setTravelDropdownOpen(false)}
+                  ref={dropdownRef}
+                  className="relative"
+                  onMouseEnter={() => {
+                    if (!travelDropdownOpen) {
+                      openedViaHoverRef.current = true
+                      setTravelDropdownOpen(true)
+                    }
+                  }}
+                  onMouseLeave={() => {
+                    openedViaHoverRef.current = false
+                    setTravelDropdownOpen(false)
+                  }}
                 >
-                  <Link
-                    to={link.path}
-                    className={`flex items-center gap-1 py-1 transition-colors ${
-                      isActive ? 'text-champagne font-medium' : 'text-ivory/80 hover:text-champagne'
-                    }`}
-                  >
-                    <span>{link.name}</span>
-                    <ChevronDown size={12} className="transition-transform group-hover:rotate-180" />
-                  </Link>
+                  <div className="flex items-center gap-1">
+                    <Link
+                      to={link.path}
+                      className={`py-1 transition-colors ${
+                        isActive ? 'text-champagne font-medium' : 'text-ivory/80 hover:text-champagne'
+                      }`}
+                    >
+                      {link.name}
+                    </Link>
+                    <button
+                      type="button"
+                      onClick={() => {
+                        if (openedViaHoverRef.current) {
+                          openedViaHoverRef.current = false
+                          setTravelDropdownOpen(true)
+                        } else {
+                          setTravelDropdownOpen((prev) => !prev)
+                        }
+                      }}
+                      aria-expanded={travelDropdownOpen}
+                      aria-haspopup="true"
+                      aria-label="Toggle Explore Sikkim menu"
+                      className={`p-1 transition-colors ${
+                        isActive ? 'text-champagne' : 'text-ivory/80 hover:text-champagne'
+                      }`}
+                    >
+                      <ChevronDown
+                        size={13}
+                        className={`transition-transform duration-200 ${travelDropdownOpen ? 'rotate-180' : ''}`}
+                      />
+                    </button>
+                  </div>
 
                   {/* Mega Dropdown */}
                   <AnimatePresence>
                     {travelDropdownOpen && (
                       <motion.div
-                        initial={{ opacity: 0, y: 10 }}
+                        initial={{ opacity: 0, y: 8 }}
                         animate={{ opacity: 1, y: 0 }}
-                        exit={{ opacity: 0, y: 10 }}
-                        className="absolute left-1/2 -translate-x-1/2 top-full pt-3 w-[640px] z-50"
+                        exit={{ opacity: 0, y: 8 }}
+                        transition={{ duration: 0.2, ease: [0.16, 1, 0.3, 1] }}
+                        className="absolute left-1/2 -translate-x-1/2 top-full pt-3 w-[740px] max-w-[calc(100vw-2rem)] z-50"
                       >
                         <div className="rounded-3xl border border-[#DDD0C2] bg-[#FAF7F2] p-6 shadow-2xl shadow-[#332B28]/15 backdrop-blur-xl">
                           <div className="grid grid-cols-12 gap-6 items-start">
-                            {/* Left: Districts List */}
+                            {/* Left: Organized Travel Guide Links */}
                             <div className="col-span-5 border-r border-ivory/10 pr-5 flex flex-col gap-1">
-                              <span className="px-3 pb-2 font-display text-xl normal-case tracking-normal text-ivory">
-                                Districts
+                              <span className="px-3 pb-1.5 font-display text-lg normal-case tracking-normal text-ivory">
+                                Explore Sikkim
                               </span>
-                              {TRAVEL_DESTINATIONS.map((dest) => {
-                                const displayName = dest.slug === 'mnagan' ? 'Mangan' : dest.name
-                                const isActiveDist = hoveredDistrict === dest.slug
+                              {EXPLORE_DROPDOWN_LINKS.map((item) => {
+                                const currentFull = `${location.pathname}${location.hash}`
+                                const isItemActive = item.to.includes('#')
+                                  ? currentFull === item.to
+                                  : location.pathname === item.to && !location.hash
+
                                 return (
                                   <Link
-                                    key={dest.slug}
-                                    to={`/travel/${dest.slug}`}
-                                    onMouseEnter={() => setHoveredDistrict(dest.slug)}
+                                    key={item.to}
+                                    to={item.to}
                                     onClick={() => setTravelDropdownOpen(false)}
-                                    className={`rounded-xl px-3 py-1.5 text-xs normal-case tracking-normal transition-colors ${
-                                      isActiveDist
-                                        ? 'text-champagne bg-champagne/15 font-medium'
-                                        : 'text-ivory/80 hover:bg-mist hover:text-champagne'
+                                    className={`flex items-center justify-between gap-2 rounded-xl px-3 py-1.5 text-xs normal-case tracking-normal transition-colors ${
+                                      item.isLive
+                                        ? isItemActive
+                                          ? 'bg-[#800020] text-white font-semibold'
+                                          : 'mt-1 mb-1 border border-[#800020]/30 bg-[#800020]/10 text-[#800020] font-medium hover:bg-[#800020] hover:text-white'
+                                        : isItemActive
+                                          ? 'text-champagne bg-champagne/15 font-medium'
+                                          : 'text-ivory/80 hover:bg-mist hover:text-champagne'
                                     }`}
                                   >
-                                    {displayName}
+                                    <span>{item.label}</span>
+                                    {item.isLive && <Radio size={12} className="shrink-0" />}
                                   </Link>
                                 )
                               })}
-                              {import.meta.env.VITE_ENABLE_LIVE_CONDITIONS === 'true' && (
-                                <Link
-                                  to="/live-conditions"
-                                  onClick={() => setTravelDropdownOpen(false)}
-                                  className="mt-2 rounded-xl px-3 py-2 text-[11px] normal-case tracking-normal font-medium text-champagne border border-champagne/25 bg-champagne/10 hover:bg-champagne/20 transition-colors"
-                                >
-                                  Live Weather &amp; Road Alerts
-                                </Link>
-                              )}
                             </div>
 
-                            {/* Right: 2x2 Image Cards for Hovered District */}
-                            <div className="col-span-7 grid grid-cols-2 gap-3.5">
-                              {(DISTRICT_SPOTLIGHTS[hoveredDistrict] || DISTRICT_SPOTLIGHTS.gangtok).map((spot) => (
-                                <Link
-                                  key={`${hoveredDistrict}-${spot.name}`}
-                                  to={spot.to}
-                                  onClick={() => setTravelDropdownOpen(false)}
-                                  className="group overflow-hidden rounded-xl border border-ivory/10 bg-obsidian/70 hover:border-champagne/40 transition-all"
-                                >
-                                  <div className="relative h-24 w-full overflow-hidden">
-                                    <img
-                                      src={spot.image}
-                                      alt={spot.name}
-                                      loading="lazy"
-                                      decoding="async"
-                                      className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-110"
-                                    />
-                                    <span className="absolute top-2 left-2 rounded bg-[#800020] px-2 py-0.5 text-[9px] font-semibold uppercase tracking-wider text-white shadow">
-                                      {spot.badge}
-                                    </span>
-                                  </div>
-                                  <div className="py-2 px-2 text-center">
-                                    <span className="font-display text-sm normal-case tracking-normal text-ivory group-hover:text-champagne transition-colors">
-                                      {spot.name}
-                                    </span>
-                                  </div>
-                                </Link>
-                              ))}
+                            {/* Right: 6 Districts Selector + 2x2 Spotlight Cards */}
+                            <div className="col-span-7 flex flex-col gap-3.5">
+                              <div className="flex flex-wrap gap-1.5">
+                                {TRAVEL_DESTINATIONS.map((dest) => {
+                                  const displayName = dest.slug === 'mnagan' ? 'Mangan' : dest.name
+                                  const isActiveDist = hoveredDistrict === dest.slug
+                                  return (
+                                    <Link
+                                      key={dest.slug}
+                                      to={`/travel/${dest.slug}`}
+                                      onMouseEnter={() => setHoveredDistrict(dest.slug)}
+                                      onFocus={() => setHoveredDistrict(dest.slug)}
+                                      onClick={() => setTravelDropdownOpen(false)}
+                                      className={`rounded-full px-3 py-1 text-[11px] normal-case tracking-normal transition-colors ${
+                                        isActiveDist
+                                          ? 'bg-[#800020] text-white font-medium'
+                                          : 'border border-[#DDD0C2] bg-white/60 text-ivory/80 hover:border-[#800020]/40 hover:text-champagne'
+                                      }`}
+                                    >
+                                      {displayName}
+                                    </Link>
+                                  )
+                                })}
+                              </div>
+
+                              <div className="grid grid-cols-2 gap-3">
+                                {(DISTRICT_SPOTLIGHTS[hoveredDistrict] || DISTRICT_SPOTLIGHTS.gangtok).map((spot) => (
+                                  <Link
+                                    key={`${hoveredDistrict}-${spot.name}`}
+                                    to={spot.to}
+                                    onClick={() => setTravelDropdownOpen(false)}
+                                    className="group overflow-hidden rounded-xl border border-ivory/10 bg-obsidian/70 hover:border-champagne/40 transition-all"
+                                  >
+                                    <div className="relative h-24 w-full overflow-hidden">
+                                      <img
+                                        src={spot.image}
+                                        alt={spot.name}
+                                        loading="lazy"
+                                        decoding="async"
+                                        className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-110"
+                                      />
+                                      <span className="absolute top-2 left-2 rounded bg-[#800020] px-2 py-0.5 text-[9px] font-semibold uppercase tracking-wider text-white shadow">
+                                        {spot.badge}
+                                      </span>
+                                    </div>
+                                    <div className="py-2 px-2 text-center">
+                                      <span className="font-display text-sm normal-case tracking-normal text-ivory group-hover:text-champagne transition-colors">
+                                        {spot.name}
+                                      </span>
+                                    </div>
+                                  </Link>
+                                ))}
+                              </div>
                             </div>
                           </div>
                         </div>
@@ -410,29 +505,65 @@ export default function Navbar() {
             exit={{ opacity: 0, height: 0 }}
             className="lg:hidden max-h-[calc(100vh-5rem)] overflow-y-auto border-b border-ivory/10 bg-charcoal/95 backdrop-blur-xl px-6 py-6"
           >
-            <ul className="flex flex-col gap-4 text-sm uppercase tracking-widest">
-              {navLinks.map((link) => (
-                <li key={link.name}>
-                  <Link
-                    to={link.path}
-                    onClick={() => setMobileMenuOpen(false)}
-                    className="block py-1 text-ivory/90 hover:text-champagne"
-                  >
-                    {link.name}
-                  </Link>
-                </li>
-              ))}
-              {import.meta.env.VITE_ENABLE_LIVE_CONDITIONS === 'true' && (
-                <li>
-                  <Link
-                    to="/live-conditions"
-                    onClick={() => setMobileMenuOpen(false)}
-                    className="block py-1 text-champagne hover:text-[#5C1025]"
-                  >
-                    Live Weather &amp; Roads
-                  </Link>
-                </li>
-              )}
+            <ul className="flex flex-col gap-3 text-sm uppercase tracking-widest">
+              {navLinks.map((link) => {
+                if (link.hasDropdown) {
+                  const isExploreActive =
+                    location.pathname.startsWith('/travel') || location.pathname === '/live-conditions'
+                  return (
+                    <li key={link.name} className="flex flex-col">
+                      <button
+                        type="button"
+                        onClick={() => setMobileExploreOpen((prev) => !prev)}
+                        aria-expanded={mobileExploreOpen}
+                        className={`flex w-full items-center justify-between py-1 text-left transition-colors ${
+                          isExploreActive ? 'text-champagne font-semibold' : 'text-ivory/90 hover:text-champagne'
+                        }`}
+                      >
+                        <span>{link.name}</span>
+                        <ChevronDown
+                          size={16}
+                          className={`transition-transform duration-200 ${mobileExploreOpen ? 'rotate-180' : ''}`}
+                        />
+                      </button>
+
+                      {mobileExploreOpen && (
+                        <div className="mt-2 ml-3 flex flex-col gap-2 border-l border-champagne/30 pl-4 text-xs normal-case tracking-normal">
+                          {EXPLORE_DROPDOWN_LINKS.map((item) => (
+                            <Link
+                              key={item.to}
+                              to={item.to}
+                              onClick={() => setMobileMenuOpen(false)}
+                              className={`py-1 transition-colors ${
+                                item.isLive
+                                  ? 'font-semibold text-[#800020] hover:text-[#5C1025]'
+                                  : 'text-ivory/80 hover:text-champagne'
+                              }`}
+                            >
+                              {item.label}
+                            </Link>
+                          ))}
+                        </div>
+                      )}
+                    </li>
+                  )
+                }
+                return (
+                  <li key={link.name}>
+                    <Link
+                      to={link.path}
+                      onClick={() => setMobileMenuOpen(false)}
+                      className={`block py-1 transition-colors ${
+                        location.pathname === link.path
+                          ? 'text-champagne font-semibold'
+                          : 'text-ivory/90 hover:text-champagne'
+                      }`}
+                    >
+                      {link.name}
+                    </Link>
+                  </li>
+                )
+              })}
               <li className="pt-4 border-t border-ivory/10">
                 <Link
                   to="/book-now"

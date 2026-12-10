@@ -1,0 +1,13 @@
+{
+  "all8DropdownLinksPresent": true,
+  "dropdownClosedOnEscape": true,
+  "all6DistrictsRendered": true,
+  "noFakeGenerallyOpenRoad": true,
+  "officialPortalsVerified": true,
+  "emergencyNumbersPresent": true,
+  "districtFilterWorks": true,
+  "apiErrorStateHandled": true,
+  "mobileNoOverflow": true,
+  "mobileExploreAccordionHasAllLinks": true,
+  "consoleErrors": 0
+}
