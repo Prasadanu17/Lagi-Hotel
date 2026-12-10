@@ -1,14 +1,14 @@
 import { useState } from 'react'
 import { Helmet } from 'react-helmet-async'
 import { motion } from 'framer-motion'
-import { Clock, Utensils, Star, Calendar } from 'lucide-react'
+import { Clock } from 'lucide-react'
 import PageTransition from '../components/layout/PageTransition'
 import SectionHeading from '../components/ui/SectionHeading'
 import LazyImage from '../components/ui/LazyImage'
 import Button from '../components/ui/Button'
 import BookingFormModal from '../components/booking/BookingFormModal'
 import { DINING_VENUES, MENU_ITEMS, DINING_CATEGORIES } from '../data/dining'
-import { fadeUp, staggerContainer } from '../animations/variants'
+import { staggerContainer } from '../animations/variants'
 
 export default function Dining() {
   const [selectedCategory, setSelectedCategory] = useState('All')

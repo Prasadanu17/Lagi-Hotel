@@ -12,7 +12,7 @@ export const SITE = {
   email: 'ceo@sh1eldtech.com',
   address: 'M.G. Marg, Gangtok, Sikkim (East) - 737101',
   mapEmbed:
-    'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3544.5!2d88.6138!3d27.3314!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39e6a56a5805eafb%3A0x73d6132c501c8f20!2sMG%20Marg%2C%20Gangtok%2C%20Sikkim%20737101!5e0!3m2!1sen!2sin!4v1700000000000',
+    'https://maps.google.com/maps?q=Hotel+Golden+Pagoda,+MG+Marg,+Gangtok,+Sikkim+737101&t=&z=17&ie=UTF8&iwloc=&output=embed',
   hours: {
     frontDesk: '24/7',
     restaurant: '7:00 AM – 11:00 PM',

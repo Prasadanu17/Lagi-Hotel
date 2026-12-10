@@ -1,4 +1,4 @@
-import { matchPath, useLocation, useParams } from 'react-router-dom'
+import { matchPath, useLocation } from 'react-router-dom'
 import {
   DEFAULT_BREADCRUMB_IMAGE,
   NOT_FOUND_BREADCRUMB,
@@ -9,7 +9,6 @@ import { TRAVEL_DESTINATIONS } from '../data/travel'
 
 export function usePageBreadcrumbMeta() {
   const { pathname } = useLocation()
-  const params = useParams()
 
   if (pathname === '/') return null
 

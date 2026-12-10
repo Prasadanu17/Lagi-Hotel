@@ -1,3 +1,7 @@
+/**
+ * TEMPORARY PREVIEW CONTENT — Awaiting verified Hotel Golden Pagoda
+ * guest testimonials from client.
+ */
 export const GUEST_REVIEWS = [
   {
     id: 1,

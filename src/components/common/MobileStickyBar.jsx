@@ -13,7 +13,7 @@ export default function MobileStickyBar() {
           href={whatsappUrl}
           target="_blank"
           rel="noopener noreferrer"
-          className="flex-1 flex items-center justify-center gap-1.5 rounded-xl border border-emerald-500/30 bg-emerald-950/40 py-2.5 text-xs font-medium text-emerald-400 active:scale-95 transition-transform"
+          className="flex-1 flex items-center justify-center gap-1.5 rounded-xl border border-emerald-600/30 bg-emerald-50 py-2.5 text-xs font-medium text-emerald-800 active:scale-95 transition-transform"
         >
           <MessageCircle size={16} />
           <span>WhatsApp</span>

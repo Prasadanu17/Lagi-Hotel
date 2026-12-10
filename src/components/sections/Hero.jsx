@@ -2,24 +2,33 @@ import { useState, useEffect } from 'react'
 import { useNavigate } from 'react-router-dom'
 import { motion, AnimatePresence } from 'framer-motion'
 import { Calendar, Users, ArrowRight, ChevronLeft, ChevronRight, MapPin } from 'lucide-react'
+import toast from 'react-hot-toast'
 import { siteConfig } from '../../config/siteConfig'
 import { buildBookingUrl } from '../../utils/booking'
 
 const HERO_SLIDES = [
   {
     src: '/assets/hotel/facade/IMG_6854.jpg',
+    srcSet:
+      '/assets/hotel/facade/IMG_6854-480w.webp 480w, /assets/hotel/facade/IMG_6854-768w.webp 768w, /assets/hotel/facade/IMG_6854-1024w.webp 1024w, /assets/hotel/facade/IMG_6854-1440w.webp 1440w',
     caption: 'Hotel Golden Pagoda · M.G. Marg, Gangtok',
   },
   {
     src: '/assets/hotel/king-large/IMG_4827.jpg',
+    srcSet:
+      '/assets/hotel/king-large/IMG_4827-480w.webp 480w, /assets/hotel/king-large/IMG_4827-768w.webp 768w, /assets/hotel/king-large/IMG_4827-1024w.webp 1024w, /assets/hotel/king-large/IMG_4827-1440w.webp 1440w',
     caption: 'King Large Suite · Himalayan Comfort',
   },
   {
     src: '/assets/hotel/facade/IMG_6873.jpg',
+    srcSet:
+      '/assets/hotel/facade/IMG_6873-480w.webp 480w, /assets/hotel/facade/IMG_6873-768w.webp 768w, /assets/hotel/facade/IMG_6873-1024w.webp 1024w',
     caption: 'Lobby & Common Spaces on M.G. Marg',
   },
   {
     src: '/assets/hotel/king/IMG_6992.jpg',
+    srcSet:
+      '/assets/hotel/king/IMG_6992-480w.webp 480w, /assets/hotel/king/IMG_6992-768w.webp 768w, /assets/hotel/king/IMG_6992-1024w.webp 1024w',
     caption: 'Thoughtfully Appointed King Rooms',
   },
 ]
@@ -34,6 +43,20 @@ export default function Hero() {
   const [checkIn, setCheckIn] = useState(today)
   const [checkOut, setCheckOut] = useState(dayAfter)
   const [guests, setGuests] = useState('2')
+
+  const nextDayFrom = (dateStr) => {
+    const base = dateStr ? new Date(`${dateStr}T00:00:00`) : new Date()
+    base.setDate(base.getDate() + 1)
+    return base.toISOString().split('T')[0]
+  }
+  const minCheckOut = nextDayFrom(checkIn || today)
+
+  const handleCheckInChange = (val) => {
+    setCheckIn(val)
+    if (val && checkOut && checkOut <= val) {
+      setCheckOut(nextDayFrom(val))
+    }
+  }
 
   useEffect(() => {
     const timer = setInterval(() => {
@@ -52,6 +75,14 @@ export default function Hero() {
 
   const handleBookNow = (e) => {
     e.preventDefault()
+    if (!checkIn || checkIn < today) {
+      toast.error('Check-in date cannot be in the past.')
+      return
+    }
+    if (!checkOut || checkOut <= checkIn) {
+      toast.error('Check-out date must be after check-in date.')
+      return
+    }
     const target = buildBookingUrl({ checkIn, checkOut, guests })
     if (target.external) {
       window.open(target.url, '_blank', 'noopener,noreferrer')
@@ -66,19 +97,23 @@ export default function Hero() {
       <AnimatePresence mode="sync">
         <motion.div
           key={HERO_SLIDES[currentSlide].src}
-          initial={{ opacity: 0, scale: 1.06 }}
+          initial={currentSlide === 0 ? false : { opacity: 0, scale: 1.04 }}
           animate={{ opacity: 1, scale: 1 }}
           exit={{ opacity: 0 }}
-          transition={{ duration: 1.1, ease: [0.16, 1, 0.3, 1] }}
+          transition={{ duration: 0.9, ease: [0.16, 1, 0.3, 1] }}
           className="absolute inset-0"
         >
-          <img
-            src={HERO_SLIDES[currentSlide].src}
-            alt={HERO_SLIDES[currentSlide].caption}
-            loading={currentSlide === 0 ? 'eager' : 'lazy'}
-            decoding="async"
-            className="h-full w-full object-cover"
-          />
+          <picture className="block h-full w-full">
+            <source type="image/webp" srcSet={HERO_SLIDES[currentSlide].srcSet} sizes="100vw" />
+            <img
+              src={HERO_SLIDES[currentSlide].src}
+              alt={HERO_SLIDES[currentSlide].caption}
+              loading={currentSlide === 0 ? 'eager' : 'lazy'}
+              fetchPriority={currentSlide === 0 ? 'high' : 'auto'}
+              decoding="async"
+              className="h-full w-full object-cover"
+            />
+          </picture>
         </motion.div>
       </AnimatePresence>
 
@@ -107,7 +142,7 @@ export default function Hero() {
       <div className="relative z-10 container-lux flex flex-1 w-full flex-col justify-center items-center text-center pt-28 sm:pt-32 pb-12">
         <div className="max-w-3xl mx-auto flex flex-col items-center text-center">
           <motion.div
-            initial={{ opacity: 0, y: 16 }}
+            initial={false}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.7 }}
             className="inline-flex items-center gap-2 rounded-full border border-white/30 bg-[#1E1412]/60 px-4 py-1.5 text-[11px] uppercase tracking-[0.22em] text-[#FAF7F2] backdrop-blur-md"
@@ -117,7 +152,7 @@ export default function Hero() {
           </motion.div>
 
           <motion.h1
-            initial={{ opacity: 0, y: 20 }}
+            initial={false}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.1 }}
             className="mt-5 font-display text-4xl sm:text-6xl lg:text-7xl leading-[1.05] text-white drop-shadow-md"
@@ -126,7 +161,7 @@ export default function Hero() {
           </motion.h1>
 
           <motion.p
-            initial={{ opacity: 0, y: 20 }}
+            initial={false}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.2 }}
             className="mt-4 max-w-xl mx-auto text-sm sm:text-base leading-relaxed text-[#FAF7F2]/90"
@@ -153,7 +188,7 @@ export default function Hero() {
               type="date"
               value={checkIn}
               min={today}
-              onChange={(e) => setCheckIn(e.target.value)}
+              onChange={(e) => handleCheckInChange(e.target.value)}
               required
               className="bg-transparent text-xs sm:text-sm text-[#332B28] outline-none"
             />
@@ -168,7 +203,7 @@ export default function Hero() {
               id="hero-checkout"
               type="date"
               value={checkOut}
-              min={checkIn || today}
+              min={minCheckOut}
               onChange={(e) => setCheckOut(e.target.value)}
               required
               className="bg-transparent text-xs sm:text-sm text-[#332B28] outline-none"

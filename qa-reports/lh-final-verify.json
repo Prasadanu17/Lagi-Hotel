@@ -1,0 +1,38 @@
+[
+  {
+    "route": "/",
+    "preset": "mobile",
+    "perf": 41,
+    "a11y": 96,
+    "bp": 100,
+    "seo": 100,
+    "fcp": "3.4 s",
+    "lcp": "5.3 s",
+    "cls": "0.001",
+    "tbt": "2,790 ms"
+  },
+  {
+    "route": "/",
+    "preset": "desktop",
+    "perf": 57,
+    "a11y": 96,
+    "bp": 100,
+    "seo": 100,
+    "fcp": "0.7 s",
+    "lcp": "1.8 s",
+    "cls": "0.004",
+    "tbt": "890 ms"
+  },
+  {
+    "route": "/about",
+    "preset": "mobile",
+    "perf": 65,
+    "a11y": 91,
+    "bp": 100,
+    "seo": 100,
+    "fcp": "2.7 s",
+    "lcp": "2.8 s",
+    "cls": "0.019",
+    "tbt": "1,530 ms"
+  }
+]

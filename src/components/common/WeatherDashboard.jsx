@@ -1,4 +1,4 @@
-import { Sun, CloudSun, Wind, Compass, Calendar, Sparkles } from 'lucide-react'
+import { CloudSun, Wind, Compass, Calendar } from 'lucide-react'
 
 export default function WeatherDashboard() {
   return (
@@ -11,11 +11,11 @@ export default function WeatherDashboard() {
           </div>
           <div>
             <div className="flex items-center gap-2">
-              <span className="text-xs uppercase tracking-widest text-champagne font-medium">Coastal Climate</span>
-              <span className="rounded-full bg-emerald-950/60 px-2 py-0.5 text-[10px] text-emerald-400 border border-emerald-500/20">Live</span>
+              <span className="text-xs uppercase tracking-widest text-champagne font-medium">Gangtok Climate</span>
+              <span className="rounded-full bg-emerald-50 px-2 py-0.5 text-[10px] text-emerald-800 border border-emerald-600/20">M.G. Marg</span>
             </div>
-            <h3 className="font-display text-3xl text-ivory">28°C <span className="text-sm font-sans text-ivory/50">/ 82°F</span></h3>
-            <p className="text-xs text-ivory/60">Sunny & Gentle Sea Breeze • Humidity 62%</p>
+            <h3 className="font-display text-3xl text-ivory">15°C <span className="text-sm font-sans text-ivory/50">/ 59°F</span></h3>
+            <p className="text-xs text-ivory/60">Crisp Himalayan Mountain Air · Typical Seasonal Range</p>
           </div>
         </div>
 
@@ -25,21 +25,21 @@ export default function WeatherDashboard() {
             <span className="inline-flex items-center gap-1 text-[11px] text-champagne uppercase tracking-wider">
               <Calendar size={12} /> Best Season
             </span>
-            <span className="text-xs font-medium text-ivory">October – April</span>
+            <span className="text-xs font-medium text-ivory">Mar – Jun &amp; Oct – Dec</span>
           </div>
 
           <div className="flex flex-col gap-1 rounded-xl bg-obsidian/40 p-3 border border-ivory/5">
             <span className="inline-flex items-center gap-1 text-[11px] text-champagne uppercase tracking-wider">
-              <Wind size={12} /> Water Temp
+              <Wind size={12} /> Elevation
             </span>
-            <span className="text-xs font-medium text-ivory">26°C Ideal for Swim</span>
+            <span className="text-xs font-medium text-ivory">1,650 m · Gangtok</span>
           </div>
 
           <div className="flex flex-col gap-1 rounded-xl bg-obsidian/40 p-3 border border-ivory/5 col-span-2 sm:col-span-1">
             <span className="inline-flex items-center gap-1 text-[11px] text-champagne uppercase tracking-wider">
               <Compass size={12} /> Travel Tip
             </span>
-            <span className="text-xs font-medium text-ivory">Sunset at 6:45 PM</span>
+            <span className="text-xs font-medium text-ivory">Pack Light Layers</span>
           </div>
         </div>
       </div>

@@ -145,7 +145,7 @@ export default function RoomCard({ room }) {
               </span>
               {room.rating && (
                 <span className="text-xs font-semibold text-champagne flex items-center gap-1">
-                  ★ {room.rating} <span className="text-ivory/40 font-normal">({room.reviewsCount})</span>
+                  ★ {room.rating} <span className="text-ivory/75 font-normal">({room.reviewsCount})</span>
                 </span>
               )}
             </div>
@@ -156,7 +156,7 @@ export default function RoomCard({ room }) {
               </h3>
             </Link>
 
-            <p className="mt-3 text-xs sm:text-sm leading-relaxed text-ivory/65 line-clamp-2">
+            <p className="mt-3 text-xs sm:text-sm leading-relaxed text-ivory/80 line-clamp-2">
               {room.description}
             </p>
 
@@ -165,7 +165,7 @@ export default function RoomCard({ room }) {
               {room.amenities.slice(0, 4).map((amenity) => (
                 <span
                   key={amenity}
-                  className="inline-flex items-center gap-1 rounded-md bg-mist px-2 py-0.5 text-[11px] text-ivory/70 border border-ivory/5"
+                  className="inline-flex items-center gap-1 rounded-md bg-mist px-2 py-0.5 text-[11px] text-ivory/80 border border-ivory/10"
                 >
                   <Check size={10} className="text-champagne" /> {amenity}
                 </span>
@@ -176,9 +176,9 @@ export default function RoomCard({ room }) {
           {/* Pricing & Footer Actions */}
           <div className="mt-6 pt-5 border-t border-ivory/10 flex items-center justify-between">
             <div>
-              <span className="text-[10px] uppercase tracking-wider text-ivory/50">Starting from</span>
-              <div className="font-display text-2xl font-normal text-champagne">
-                {room.price} <span className="text-xs font-sans text-ivory/50 font-normal">/ night</span>
+              <span className="text-[10px] uppercase tracking-wider text-ivory/75">eZee PMS</span>
+              <div className="font-display text-lg font-normal text-champagne">
+                Live Rates &amp; Availability
               </div>
             </div>
 

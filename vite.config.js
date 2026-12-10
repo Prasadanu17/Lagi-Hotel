@@ -10,7 +10,9 @@ export default defineConfig({
         manualChunks(id) {
           if (id.includes('three') || id.includes('@react-three')) return 'three'
           if (id.includes('framer-motion') || id.includes('gsap')) return 'motion'
-          if (id.includes('node_modules/react') || id.includes('react-router-dom')) return 'vendor'
+          if (/[\\/]node_modules[\\/](react|react-dom|react-router|react-router-dom|scheduler)[\\/]/.test(id)) {
+            return 'vendor'
+          }
         },
       },
     },

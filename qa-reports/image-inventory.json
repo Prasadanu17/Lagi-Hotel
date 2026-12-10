@@ -1,0 +1,1069 @@
+{
+  "totalFilesConverted": 125,
+  "totalOriginalMB": 63.93,
+  "totalWebpMB": 15.69,
+  "savingsMB": 48.24,
+  "reductionPct": 75.5,
+  "inventory": [
+    {
+      "file": "hotel/facade/IMG_6809.jpg",
+      "width": 1200,
+      "height": 1600,
+      "origKB": 228.3,
+      "webpKB": 112.4,
+      "variants": []
+    },
+    {
+      "file": "hotel/facade/IMG_6812.jpg",
+      "width": 1200,
+      "height": 1600,
+      "origKB": 238.6,
+      "webpKB": 123.4,
+      "variants": []
+    },
+    {
+      "file": "hotel/facade/IMG_6813.jpg",
+      "width": 1200,
+      "height": 1600,
+      "origKB": 167.4,
+      "webpKB": 62.5,
+      "variants": []
+    },
+    {
+      "file": "hotel/facade/IMG_6854.jpg",
+      "width": 1600,
+      "height": 1200,
+      "origKB": 457.4,
+      "webpKB": 241.3,
+      "variants": [
+        {
+          "width": 480,
+          "sizeKB": 34
+        },
+        {
+          "width": 768,
+          "sizeKB": 78.1
+        },
+        {
+          "width": 1024,
+          "sizeKB": 138.2
+        },
+        {
+          "width": 1440,
+          "sizeKB": 241.3
+        }
+      ]
+    },
+    {
+      "file": "hotel/facade/IMG_6858.jpg",
+      "width": 1200,
+      "height": 1600,
+      "origKB": 368.1,
+      "webpKB": 228.1,
+      "variants": []
+    },
+    {
+      "file": "hotel/facade/IMG_6862.jpg",
+      "width": 1200,
+      "height": 1600,
+      "origKB": 403,
+      "webpKB": 264.3,
+      "variants": []
+    },
+    {
+      "file": "hotel/facade/IMG_6863.jpg",
+      "width": 1200,
+      "height": 1600,
+      "origKB": 527.1,
+      "webpKB": 360.3,
+      "variants": []
+    },
+    {
+      "file": "hotel/facade/IMG_6866.jpg",
+      "width": 1600,
+      "height": 1200,
+      "origKB": 432.2,
+      "webpKB": 228.1,
+      "variants": []
+    },
+    {
+      "file": "hotel/facade/IMG_6873.jpg",
+      "width": 1200,
+      "height": 1600,
+      "origKB": 368.8,
+      "webpKB": 234,
+      "variants": [
+        {
+          "width": 480,
+          "sizeKB": 39.8
+        },
+        {
+          "width": 768,
+          "sizeKB": 93.3
+        },
+        {
+          "width": 1024,
+          "sizeKB": 171.6
+        }
+      ]
+    },
+    {
+      "file": "hotel/facade/IMG_6882.jpg",
+      "width": 1600,
+      "height": 1200,
+      "origKB": 482.6,
+      "webpKB": 268.3,
+      "variants": []
+    },
+    {
+      "file": "hotel/facade/IMG_6885.jpg",
+      "width": 1600,
+      "height": 1200,
+      "origKB": 475.6,
+      "webpKB": 260,
+      "variants": []
+    },
+    {
+      "file": "hotel/facade/IMG_6894.jpg",
+      "width": 1200,
+      "height": 1600,
+      "origKB": 383.3,
+      "webpKB": 247.4,
+      "variants": []
+    },
+    {
+      "file": "hotel/facade/IMG_6898.jpg",
+      "width": 1200,
+      "height": 1600,
+      "origKB": 407.8,
+      "webpKB": 261.8,
+      "variants": []
+    },
+    {
+      "file": "hotel/king/IMG_6992.jpg",
+      "width": 1200,
+      "height": 1600,
+      "origKB": 184.8,
+      "webpKB": 88.8,
+      "variants": [
+        {
+          "width": 480,
+          "sizeKB": 18.1
+        },
+        {
+          "width": 768,
+          "sizeKB": 37.9
+        },
+        {
+          "width": 1024,
+          "sizeKB": 66.5
+        }
+      ]
+    },
+    {
+      "file": "hotel/king/IMG_6995.jpg",
+      "width": 1200,
+      "height": 1600,
+      "origKB": 199.5,
+      "webpKB": 92.8,
+      "variants": []
+    },
+    {
+      "file": "hotel/king/IMG_7059.jpg",
+      "width": 1200,
+      "height": 1600,
+      "origKB": 238.5,
+      "webpKB": 121.1,
+      "variants": []
+    },
+    {
+      "file": "hotel/king/IMG_7067.jpg",
+      "width": 1200,
+      "height": 1600,
+      "origKB": 213.4,
+      "webpKB": 106.2,
+      "variants": []
+    },
+    {
+      "file": "hotel/king/IMG_7078.jpg",
+      "width": 1200,
+      "height": 1600,
+      "origKB": 264.5,
+      "webpKB": 137.9,
+      "variants": []
+    },
+    {
+      "file": "hotel/king/IMG_7087.jpg",
+      "width": 1200,
+      "height": 1600,
+      "origKB": 214.4,
+      "webpKB": 101.8,
+      "variants": []
+    },
+    {
+      "file": "hotel/king-large/IMG_4827.jpg",
+      "width": 1600,
+      "height": 1200,
+      "origKB": 265.8,
+      "webpKB": 111.8,
+      "variants": [
+        {
+          "width": 480,
+          "sizeKB": 17
+        },
+        {
+          "width": 768,
+          "sizeKB": 36.7
+        },
+        {
+          "width": 1024,
+          "sizeKB": 65.7
+        },
+        {
+          "width": 1440,
+          "sizeKB": 111.8
+        }
+      ]
+    },
+    {
+      "file": "hotel/king-large/IMG_4832.jpg",
+      "width": 1600,
+      "height": 1200,
+      "origKB": 257.3,
+      "webpKB": 106.7,
+      "variants": []
+    },
+    {
+      "file": "hotel/king-large/IMG_4840.jpg",
+      "width": 1600,
+      "height": 1200,
+      "origKB": 254.1,
+      "webpKB": 106.2,
+      "variants": []
+    },
+    {
+      "file": "hotel/king-large/IMG_4841.jpg",
+      "width": 1600,
+      "height": 1200,
+      "origKB": 283.6,
+      "webpKB": 131.4,
+      "variants": []
+    },
+    {
+      "file": "hotel/king-large/IMG_7044.jpg",
+      "width": 1200,
+      "height": 1600,
+      "origKB": 223.8,
+      "webpKB": 100.9,
+      "variants": []
+    },
+    {
+      "file": "hotel/king-large/IMG_7208.jpg",
+      "width": 1200,
+      "height": 1600,
+      "origKB": 222.8,
+      "webpKB": 108.6,
+      "variants": []
+    },
+    {
+      "file": "hotel/queen/IMG_7029.jpg",
+      "width": 1600,
+      "height": 1200,
+      "origKB": 216.5,
+      "webpKB": 84.7,
+      "variants": []
+    },
+    {
+      "file": "hotel/queen/IMG_7208.jpg",
+      "width": 1200,
+      "height": 1600,
+      "origKB": 222.8,
+      "webpKB": 108.6,
+      "variants": []
+    },
+    {
+      "file": "hotel/queen/IMG_7215.jpg",
+      "width": 1200,
+      "height": 1600,
+      "origKB": 261.4,
+      "webpKB": 145.2,
+      "variants": []
+    },
+    {
+      "file": "hotel/queen/IMG_7222.jpg",
+      "width": 1600,
+      "height": 1200,
+      "origKB": 259.3,
+      "webpKB": 108.7,
+      "variants": []
+    },
+    {
+      "file": "hotel/queen/IMG_7224.jpg",
+      "width": 1200,
+      "height": 1600,
+      "origKB": 251.2,
+      "webpKB": 127.1,
+      "variants": []
+    },
+    {
+      "file": "hotel/standard/IMG_7154.jpg",
+      "width": 1200,
+      "height": 1600,
+      "origKB": 218.7,
+      "webpKB": 108.7,
+      "variants": []
+    },
+    {
+      "file": "hotel/standard/IMG_7158.jpg",
+      "width": 1200,
+      "height": 1600,
+      "origKB": 247.4,
+      "webpKB": 133.9,
+      "variants": []
+    },
+    {
+      "file": "hotel/standard/IMG_7164.jpg",
+      "width": 1200,
+      "height": 1600,
+      "origKB": 230.3,
+      "webpKB": 117.7,
+      "variants": []
+    },
+    {
+      "file": "hotel/standard/IMG_7167.jpg",
+      "width": 1200,
+      "height": 1600,
+      "origKB": 233.6,
+      "webpKB": 112.4,
+      "variants": []
+    },
+    {
+      "file": "hotel/standard/IMG_7177.jpg",
+      "width": 1200,
+      "height": 1600,
+      "origKB": 220.2,
+      "webpKB": 119.1,
+      "variants": []
+    },
+    {
+      "file": "hotel/standard/IMG_7180.jpg",
+      "width": 1200,
+      "height": 1600,
+      "origKB": 209,
+      "webpKB": 104.4,
+      "variants": []
+    },
+    {
+      "file": "sikkim/east/aritar-lake.png",
+      "width": 653,
+      "height": 596,
+      "origKB": 542.2,
+      "webpKB": 30.2,
+      "variants": []
+    },
+    {
+      "file": "sikkim/east/baba-mandir.png",
+      "width": 800,
+      "height": 600,
+      "origKB": 855.3,
+      "webpKB": 87.9,
+      "variants": []
+    },
+    {
+      "file": "sikkim/east/Bakthang-Waterfalls.png",
+      "width": 276,
+      "height": 183,
+      "origKB": 122.5,
+      "webpKB": 17.1,
+      "variants": []
+    },
+    {
+      "file": "sikkim/east/banjhakiri-falls.jpg",
+      "width": 780,
+      "height": 1040,
+      "origKB": 232.8,
+      "webpKB": 221.3,
+      "variants": []
+    },
+    {
+      "file": "sikkim/east/Do-Drul-Chorten.png",
+      "width": 1000,
+      "height": 748,
+      "origKB": 861.8,
+      "webpKB": 63,
+      "variants": []
+    },
+    {
+      "file": "sikkim/east/Enchey-Monastery.png",
+      "width": 800,
+      "height": 547,
+      "origKB": 801.4,
+      "webpKB": 73.6,
+      "variants": []
+    },
+    {
+      "file": "sikkim/east/Fambong-Lho-Sanctuary.jpg",
+      "width": 1024,
+      "height": 768,
+      "origKB": 753.3,
+      "webpKB": 209.3,
+      "variants": []
+    },
+    {
+      "file": "sikkim/east/Flower-Pavilion.jpg",
+      "width": 750,
+      "height": 500,
+      "origKB": 95.7,
+      "webpKB": 82.3,
+      "variants": []
+    },
+    {
+      "file": "sikkim/east/Ganesh-Tok.png",
+      "width": 962,
+      "height": 659,
+      "origKB": 1111.7,
+      "webpKB": 122.9,
+      "variants": []
+    },
+    {
+      "file": "sikkim/east/Gnathang-Valley.jpg",
+      "width": 960,
+      "height": 720,
+      "origKB": 119.4,
+      "webpKB": 110.6,
+      "variants": []
+    },
+    {
+      "file": "sikkim/east/Gonjang-Monastery.jpg",
+      "width": 1000,
+      "height": 750,
+      "origKB": 211.3,
+      "webpKB": 113.3,
+      "variants": []
+    },
+    {
+      "file": "sikkim/east/Hanuman-Tok.png",
+      "width": 1200,
+      "height": 792,
+      "origKB": 1319.8,
+      "webpKB": 118.7,
+      "variants": []
+    },
+    {
+      "file": "sikkim/east/kupup_lake.png",
+      "width": 1121,
+      "height": 720,
+      "origKB": 1456.6,
+      "webpKB": 163.4,
+      "variants": []
+    },
+    {
+      "file": "sikkim/east/Lingdum-Monastery.jpg",
+      "width": 620,
+      "height": 413,
+      "origKB": 72.7,
+      "webpKB": 63.2,
+      "variants": []
+    },
+    {
+      "file": "sikkim/east/Menmecho-Lake.jpg",
+      "width": 800,
+      "height": 600,
+      "origKB": 227.7,
+      "webpKB": 132.2,
+      "variants": []
+    },
+    {
+      "file": "sikkim/east/mg-marg.jpg",
+      "width": 736,
+      "height": 1308,
+      "origKB": 214.5,
+      "webpKB": 169.8,
+      "variants": []
+    },
+    {
+      "file": "sikkim/east/nathula-pass.jpg",
+      "width": 1000,
+      "height": 666,
+      "origKB": 107.6,
+      "webpKB": 75.6,
+      "variants": []
+    },
+    {
+      "file": "sikkim/east/Pastanga.jpg",
+      "width": 1024,
+      "height": 410,
+      "origKB": 115,
+      "webpKB": 96.1,
+      "variants": []
+    },
+    {
+      "file": "sikkim/east/Rolep-Village.jpg",
+      "width": 1184,
+      "height": 724,
+      "origKB": 147.2,
+      "webpKB": 184.4,
+      "variants": []
+    },
+    {
+      "file": "sikkim/east/rumtek-monastery.jpg",
+      "width": 600,
+      "height": 398,
+      "origKB": 64.9,
+      "webpKB": 57.1,
+      "variants": []
+    },
+    {
+      "file": "sikkim/east/Saramsa-Garden.jpg",
+      "width": 640,
+      "height": 425,
+      "origKB": 51.1,
+      "webpKB": 68.5,
+      "variants": []
+    },
+    {
+      "file": "sikkim/east/tashi-view-point.jpg",
+      "width": 648,
+      "height": 388,
+      "origKB": 38.1,
+      "webpKB": 26.1,
+      "variants": []
+    },
+    {
+      "file": "sikkim/east/Tholung Monastery.jpg",
+      "width": 275,
+      "height": 183,
+      "origKB": 10.2,
+      "webpKB": 10.6,
+      "variants": []
+    },
+    {
+      "file": "sikkim/east/Tibetology-Institute.jpg",
+      "width": 1280,
+      "height": 720,
+      "origKB": 225,
+      "webpKB": 167.2,
+      "variants": []
+    },
+    {
+      "file": "sikkim/east/tsomgo-lake.jpg",
+      "width": 1000,
+      "height": 571,
+      "origKB": 122.3,
+      "webpKB": 96.7,
+      "variants": []
+    },
+    {
+      "file": "sikkim/east/Zuluk.png",
+      "width": 477,
+      "height": 403,
+      "origKB": 434,
+      "webpKB": 52.4,
+      "variants": []
+    },
+    {
+      "file": "sikkim/north/Chopta-Valley.jpg",
+      "width": 755,
+      "height": 348,
+      "origKB": 87,
+      "webpKB": 70.3,
+      "variants": []
+    },
+    {
+      "file": "sikkim/north/Crow's-Lake.jpg",
+      "width": 1438,
+      "height": 960,
+      "origKB": 106.4,
+      "webpKB": 74.7,
+      "variants": []
+    },
+    {
+      "file": "sikkim/north/Dikchu.jpg",
+      "width": 1012,
+      "height": 1200,
+      "origKB": 299.6,
+      "webpKB": 224.3,
+      "variants": []
+    },
+    {
+      "file": "sikkim/north/Donkiala-Pass.jpg",
+      "width": 1184,
+      "height": 724,
+      "origKB": 260,
+      "webpKB": 149,
+      "variants": []
+    },
+    {
+      "file": "sikkim/north/Green-Lake.jpg",
+      "width": 800,
+      "height": 489,
+      "origKB": 67.6,
+      "webpKB": 77.2,
+      "variants": []
+    },
+    {
+      "file": "sikkim/north/gurudongmar-lake.jpg",
+      "width": 640,
+      "height": 480,
+      "origKB": 55.3,
+      "webpKB": 43.7,
+      "variants": []
+    },
+    {
+      "file": "sikkim/north/Kabi-Lungchok.jpg",
+      "width": 1200,
+      "height": 900,
+      "origKB": 405.8,
+      "webpKB": 307.7,
+      "variants": []
+    },
+    {
+      "file": "sikkim/north/Kala-Patthar.jpg",
+      "width": 1200,
+      "height": 841,
+      "origKB": 131,
+      "webpKB": 49.4,
+      "variants": []
+    },
+    {
+      "file": "sikkim/north/Katao-Mount.jpg",
+      "width": 900,
+      "height": 500,
+      "origKB": 102.7,
+      "webpKB": 72.4,
+      "variants": []
+    },
+    {
+      "file": "sikkim/north/Labrang-Monastery.jpg",
+      "width": 1200,
+      "height": 864,
+      "origKB": 149.9,
+      "webpKB": 124.3,
+      "variants": []
+    },
+    {
+      "file": "sikkim/north/Lachen-Monastery.jpg",
+      "width": 600,
+      "height": 400,
+      "origKB": 72.1,
+      "webpKB": 55.1,
+      "variants": []
+    },
+    {
+      "file": "sikkim/north/Lachen.jpg",
+      "width": 1400,
+      "height": 960,
+      "origKB": 414.7,
+      "webpKB": 310.5,
+      "variants": []
+    },
+    {
+      "file": "sikkim/north/Lachung-Monastery.jpg",
+      "width": 700,
+      "height": 468,
+      "origKB": 396.8,
+      "webpKB": 56.9,
+      "variants": []
+    },
+    {
+      "file": "sikkim/north/lachung-valley.jpg",
+      "width": 600,
+      "height": 750,
+      "origKB": 113.6,
+      "webpKB": 106.7,
+      "variants": []
+    },
+    {
+      "file": "sikkim/north/Mangan.jpg",
+      "width": 826,
+      "height": 368,
+      "origKB": 61.6,
+      "webpKB": 56.6,
+      "variants": []
+    },
+    {
+      "file": "sikkim/north/Naga-Falls.jpg",
+      "width": 640,
+      "height": 427,
+      "origKB": 180.1,
+      "webpKB": 92.6,
+      "variants": []
+    },
+    {
+      "file": "sikkim/north/Phensang-Gompa.jpg",
+      "width": 2048,
+      "height": 1365,
+      "origKB": 374.5,
+      "webpKB": 133.8,
+      "variants": []
+    },
+    {
+      "file": "sikkim/north/phodong-monastery.jpg",
+      "width": 900,
+      "height": 600,
+      "origKB": 275.5,
+      "webpKB": 142.3,
+      "variants": []
+    },
+    {
+      "file": "sikkim/north/Shingba-Sanctuary.jpg",
+      "width": 960,
+      "height": 644,
+      "origKB": 104.8,
+      "webpKB": 98.7,
+      "variants": []
+    },
+    {
+      "file": "sikkim/north/Toong-Village.jpeg",
+      "width": 2560,
+      "height": 1920,
+      "origKB": 1192.2,
+      "webpKB": 365.2,
+      "variants": []
+    },
+    {
+      "file": "sikkim/north/Tsunthang.jpg",
+      "width": 1600,
+      "height": 775,
+      "origKB": 257.6,
+      "webpKB": 193.7,
+      "variants": []
+    },
+    {
+      "file": "sikkim/north/yumthang-valley.jpg",
+      "width": 1128,
+      "height": 550,
+      "origKB": 160.5,
+      "webpKB": 154.7,
+      "variants": []
+    },
+    {
+      "file": "sikkim/north/zero-point.jpg",
+      "width": 736,
+      "height": 414,
+      "origKB": 61.8,
+      "webpKB": 48.6,
+      "variants": []
+    },
+    {
+      "file": "sikkim/south/Bhalay-Dhunga.jpg",
+      "width": 770,
+      "height": 515,
+      "origKB": 87.2,
+      "webpKB": 65.3,
+      "variants": []
+    },
+    {
+      "file": "sikkim/south/Borong-Springs.jpg",
+      "width": 1280,
+      "height": 720,
+      "origKB": 212,
+      "webpKB": 143.8,
+      "variants": []
+    },
+    {
+      "file": "sikkim/south/char-dham.jpg",
+      "width": 1200,
+      "height": 942,
+      "origKB": 439.8,
+      "webpKB": 168.8,
+      "variants": []
+    },
+    {
+      "file": "sikkim/south/Damthang.jpg",
+      "width": 800,
+      "height": 600,
+      "origKB": 73.3,
+      "webpKB": 34.3,
+      "variants": []
+    },
+    {
+      "file": "sikkim/south/Lepcha-Gompa.jpg",
+      "width": 3264,
+      "height": 1836,
+      "origKB": 2694.3,
+      "webpKB": 156.2,
+      "variants": []
+    },
+    {
+      "file": "sikkim/south/Maenam-Hill.jpg",
+      "width": 600,
+      "height": 400,
+      "origKB": 37.9,
+      "webpKB": 22.5,
+      "variants": []
+    },
+    {
+      "file": "sikkim/south/maenam_park.jpg",
+      "width": 275,
+      "height": 183,
+      "origKB": 14.3,
+      "webpKB": 16.8,
+      "variants": []
+    },
+    {
+      "file": "sikkim/south/Namchi-Ropeway.jpg",
+      "width": 550,
+      "height": 364,
+      "origKB": 39.1,
+      "webpKB": 26.5,
+      "variants": []
+    },
+    {
+      "file": "sikkim/south/namchi.jpg",
+      "width": 640,
+      "height": 640,
+      "origKB": 79.7,
+      "webpKB": 61.1,
+      "variants": []
+    },
+    {
+      "file": "sikkim/south/Neya-Khola-Falls.jpg",
+      "width": 1200,
+      "height": 975,
+      "origKB": 564.9,
+      "webpKB": 476.7,
+      "variants": []
+    },
+    {
+      "file": "sikkim/south/Ralong-Monastery.jpg",
+      "width": 900,
+      "height": 506,
+      "origKB": 108.3,
+      "webpKB": 71.9,
+      "variants": []
+    },
+    {
+      "file": "sikkim/south/ravangla-buddha-park.jpg",
+      "width": 1200,
+      "height": 799,
+      "origKB": 272.1,
+      "webpKB": 246.8,
+      "variants": []
+    },
+    {
+      "file": "sikkim/south/Ravangla.jpg",
+      "width": 500,
+      "height": 450,
+      "origKB": 29,
+      "webpKB": 15.1,
+      "variants": []
+    },
+    {
+      "file": "sikkim/south/Rock-Garden.jpg",
+      "width": 512,
+      "height": 384,
+      "origKB": 99.5,
+      "webpKB": 61.1,
+      "variants": []
+    },
+    {
+      "file": "sikkim/south/Sai-Mandir.jpg",
+      "width": 854,
+      "height": 600,
+      "origKB": 182.5,
+      "webpKB": 88.3,
+      "variants": []
+    },
+    {
+      "file": "sikkim/south/Sikip.jpg",
+      "width": 923,
+      "height": 677,
+      "origKB": 752.3,
+      "webpKB": 134.5,
+      "variants": []
+    },
+    {
+      "file": "sikkim/south/sirdang-monastery.jpg",
+      "width": 784,
+      "height": 1168,
+      "origKB": 411.1,
+      "webpKB": 146.3,
+      "variants": []
+    },
+    {
+      "file": "sikkim/south/Tarey-Bhir.jpg",
+      "width": 1024,
+      "height": 538,
+      "origKB": 115.3,
+      "webpKB": 75.4,
+      "variants": []
+    },
+    {
+      "file": "sikkim/south/temi-tarku.jpg",
+      "width": 735,
+      "height": 536,
+      "origKB": 104.8,
+      "webpKB": 91.6,
+      "variants": []
+    },
+    {
+      "file": "sikkim/south/Tig-Day-Cho.jpg",
+      "width": 1200,
+      "height": 800,
+      "origKB": 130.2,
+      "webpKB": 165.8,
+      "variants": []
+    },
+    {
+      "file": "sikkim/south/Yangang-Gompa.jpg",
+      "width": 6000,
+      "height": 4000,
+      "origKB": 16640,
+      "webpKB": 199.8,
+      "variants": []
+    },
+    {
+      "file": "sikkim/south/Yangang.jpg",
+      "width": 259,
+      "height": 194,
+      "origKB": 9,
+      "webpKB": 9.6,
+      "variants": []
+    },
+    {
+      "file": "sikkim/west/Chakung-Temple.jpg",
+      "width": 1024,
+      "height": 683,
+      "origKB": 224.5,
+      "webpKB": 122.8,
+      "variants": []
+    },
+    {
+      "file": "sikkim/west/dubdi-monastery.jpg",
+      "width": 700,
+      "height": 458,
+      "origKB": 79.4,
+      "webpKB": 68.2,
+      "variants": []
+    },
+    {
+      "file": "sikkim/west/Dzongri-Trek.jpg",
+      "width": 700,
+      "height": 400,
+      "origKB": 86.4,
+      "webpKB": 67.7,
+      "variants": []
+    },
+    {
+      "file": "sikkim/west/Heeyangthang.jpg",
+      "width": 259,
+      "height": 194,
+      "origKB": 11,
+      "webpKB": 11.8,
+      "variants": []
+    },
+    {
+      "file": "sikkim/west/Kaluk.jpg",
+      "width": 900,
+      "height": 506,
+      "origKB": 65.5,
+      "webpKB": 99.7,
+      "variants": []
+    },
+    {
+      "file": "sikkim/west/Kanchenjunga-Falls.jpg",
+      "width": 4032,
+      "height": 3024,
+      "origKB": 4300.7,
+      "webpKB": 364.8,
+      "variants": []
+    },
+    {
+      "file": "sikkim/west/Kartok-Monastery.jpg",
+      "width": 600,
+      "height": 400,
+      "origKB": 77.5,
+      "webpKB": 58.9,
+      "variants": []
+    },
+    {
+      "file": "sikkim/west/khecheopalri-lake.jpg",
+      "width": 1000,
+      "height": 750,
+      "origKB": 132.3,
+      "webpKB": 101,
+      "variants": []
+    },
+    {
+      "file": "sikkim/west/Pelling.jpg",
+      "width": 1200,
+      "height": 800,
+      "origKB": 167.3,
+      "webpKB": 124.3,
+      "variants": []
+    },
+    {
+      "file": "sikkim/west/pemayangtse-monastery.jpg",
+      "width": 753,
+      "height": 450,
+      "origKB": 84.3,
+      "webpKB": 70.6,
+      "variants": []
+    },
+    {
+      "file": "sikkim/west/Phamrong-Waterfalls.jpg",
+      "width": 1590,
+      "height": 1050,
+      "origKB": 2364.8,
+      "webpKB": 523.1,
+      "variants": []
+    },
+    {
+      "file": "sikkim/west/rabdentse-ruins.jpg",
+      "width": 680,
+      "height": 383,
+      "origKB": 65.7,
+      "webpKB": 56.4,
+      "variants": []
+    },
+    {
+      "file": "sikkim/west/Sangachoeling-Monastery.jpg",
+      "width": 1400,
+      "height": 480,
+      "origKB": 743,
+      "webpKB": 138.6,
+      "variants": []
+    },
+    {
+      "file": "sikkim/west/Sewaro-Rock-Garden.jpg",
+      "width": 715,
+      "height": 459,
+      "origKB": 115.7,
+      "webpKB": 98.5,
+      "variants": []
+    },
+    {
+      "file": "sikkim/west/Singalila-Park.jpg",
+      "width": 1019,
+      "height": 675,
+      "origKB": 161.1,
+      "webpKB": 130.6,
+      "variants": []
+    },
+    {
+      "file": "sikkim/west/singshore-bridge.jpg",
+      "width": 1080,
+      "height": 1080,
+      "origKB": 154.9,
+      "webpKB": 102.5,
+      "variants": []
+    },
+    {
+      "file": "sikkim/west/Soreng.jpg",
+      "width": 4000,
+      "height": 2500,
+      "origKB": 7441.4,
+      "webpKB": 251.9,
+      "variants": []
+    },
+    {
+      "file": "sikkim/west/yuksom.jpg",
+      "width": 960,
+      "height": 540,
+      "origKB": 118.6,
+      "webpKB": 102,
+      "variants": []
+    }
+  ]
+}

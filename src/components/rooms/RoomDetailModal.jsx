@@ -1,6 +1,6 @@
 import { useState, useEffect } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
-import { X, Heart, Scale, Check, Maximize, Users, Star, Calendar, ShieldCheck, Eye } from 'lucide-react'
+import { X, Heart, Scale, Check, Maximize, Users, Calendar, ShieldCheck } from 'lucide-react'
 import LazyImage from '../ui/LazyImage'
 import VirtualTourViewer from './VirtualTourViewer'
 import BookingFormModal from '../booking/BookingFormModal'
@@ -20,7 +20,7 @@ export default function RoomDetailModal({ isOpen, onClose, room }) {
     if (isOpen && room?.slug) {
       addRecentlyViewed(room.slug)
     }
-  }, [isOpen, room?.slug])
+  }, [isOpen, room?.slug, addRecentlyViewed])
 
   if (!isOpen || !room) return null
 

@@ -1,7 +1,6 @@
 import { useState, useMemo } from 'react'
 import { Helmet } from 'react-helmet-async'
-import { motion } from 'framer-motion'
-import { Search, HelpCircle, MessageSquare } from 'lucide-react'
+import { Search } from 'lucide-react'
 import PageTransition from '../components/layout/PageTransition'
 import Button from '../components/ui/Button'
 import { FAQ_ITEMS, FAQ_CATEGORIES } from '../data/faq'

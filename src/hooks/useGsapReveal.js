@@ -41,7 +41,7 @@ export function useGsapReveal(options = {}) {
     }, ref)
 
     return () => ctx.revert()
-  }, [options.duration, options.stagger, options.start, options.y])
+  }, [options.duration, options.once, options.stagger, options.start, options.y])
 
   return ref
 }

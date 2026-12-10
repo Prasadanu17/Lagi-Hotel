@@ -12,25 +12,25 @@ const DISTRICT_SPOTLIGHTS = {
       name: 'Gangtok',
       badge: 'POPULAR',
       to: '/travel/gangtok',
-      image: 'https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?q=80&w=900&auto=format&fit=crop',
+      image: '/assets/sikkim/east/mg-marg.jpg',
     },
     {
       name: 'Geyzing',
       badge: 'POPULAR',
       to: '/travel/geyzng',
-      image: 'https://images.unsplash.com/photo-1509395176047-4a66953fd231?q=80&w=900&auto=format&fit=crop',
+      image: '/assets/sikkim/west/khecheopalri-lake.jpg',
     },
     {
       name: 'Mangan',
       badge: 'EXPLORE',
       to: '/travel/mnagan',
-      image: 'https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?q=80&w=900&auto=format&fit=crop',
+      image: '/assets/sikkim/north/gurudongmar-lake.jpg',
     },
     {
       name: 'Namchi',
       badge: 'EXPLORE',
       to: '/travel/namchi',
-      image: 'https://images.unsplash.com/photo-1524492412937-b28074a5d7da?q=80&w=900&auto=format&fit=crop',
+      image: '/assets/sikkim/south/namchi.jpg',
     },
   ],
   gangtok: [
@@ -38,25 +38,25 @@ const DISTRICT_SPOTLIGHTS = {
       name: 'Tsomgo Lake',
       badge: 'POPULAR',
       to: '/travel/gangtok',
-      image: 'https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?q=80&w=900&auto=format&fit=crop',
+      image: '/assets/sikkim/east/tsomgo-lake.jpg',
     },
     {
       name: 'Rumtek Monastery',
       badge: 'POPULAR',
       to: '/travel/gangtok',
-      image: 'https://images.unsplash.com/photo-1544735716-392fe2489ffa?q=80&w=900&auto=format&fit=crop',
+      image: '/assets/sikkim/east/rumtek-monastery.jpg',
     },
     {
       name: 'MG Marg',
       badge: 'EXPLORE',
       to: '/travel/gangtok',
-      image: 'https://images.unsplash.com/photo-1494526585095-c41746248156?q=80&w=900&auto=format&fit=crop',
+      image: '/assets/sikkim/east/mg-marg.jpg',
     },
     {
       name: 'Tashi Viewpoint',
       badge: 'EXPLORE',
       to: '/travel/gangtok',
-      image: 'https://images.unsplash.com/photo-1508873699372-7ae6d8a4e071?q=80&w=900&auto=format&fit=crop',
+      image: '/assets/sikkim/east/tashi-view-point.jpg',
     },
   ],
   geyzng: [
@@ -64,25 +64,25 @@ const DISTRICT_SPOTLIGHTS = {
       name: 'Khecheopalri Lake',
       badge: 'POPULAR',
       to: '/travel/geyzng',
-      image: 'https://images.unsplash.com/photo-1509395176047-4a66953fd231?q=80&w=900&auto=format&fit=crop',
+      image: '/assets/sikkim/west/khecheopalri-lake.jpg',
     },
     {
       name: 'Pemayangtse Monastery',
       badge: 'POPULAR',
       to: '/travel/geyzng',
-      image: 'https://images.unsplash.com/photo-1470770841072-f978cf4d019e?q=80&w=900&auto=format&fit=crop',
+      image: '/assets/sikkim/west/pemayangtse-monastery.jpg',
     },
     {
       name: 'Rabdentse Ruins',
       badge: 'EXPLORE',
       to: '/travel/geyzng',
-      image: 'https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?q=80&w=900&auto=format&fit=crop',
+      image: '/assets/sikkim/west/rabdentse-ruins.jpg',
     },
     {
       name: 'Kanchenjunga Falls',
       badge: 'EXPLORE',
       to: '/travel/geyzng',
-      image: 'https://images.unsplash.com/photo-1432405972618-c60b0225b8f9?q=80&w=900&auto=format&fit=crop',
+      image: '/assets/sikkim/west/Kanchenjunga-Falls.jpg',
     },
   ],
   mnagan: [
@@ -90,25 +90,25 @@ const DISTRICT_SPOTLIGHTS = {
       name: 'Gurudongmar Lake',
       badge: 'POPULAR',
       to: '/travel/mnagan',
-      image: 'https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?q=80&w=900&auto=format&fit=crop',
+      image: '/assets/sikkim/north/gurudongmar-lake.jpg',
     },
     {
       name: 'Yumthang Valley',
       badge: 'POPULAR',
       to: '/travel/mnagan',
-      image: 'https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?q=80&w=900&auto=format&fit=crop',
+      image: '/assets/sikkim/north/lachung-valley.jpg',
     },
     {
       name: 'Lachung Monastery',
       badge: 'EXPLORE',
       to: '/travel/mnagan',
-      image: 'https://images.unsplash.com/photo-1506744038136-46273834b3fb?q=80&w=900&auto=format&fit=crop',
+      image: '/assets/sikkim/north/Lachung-Monastery.jpg',
     },
     {
       name: 'Zero Point',
       badge: 'EXPLORE',
       to: '/travel/mnagan',
-      image: 'https://images.unsplash.com/photo-1519681393784-d120267933ba?q=80&w=900&auto=format&fit=crop',
+      image: '/assets/sikkim/north/Kala-Patthar.jpg',
     },
   ],
   namchi: [
@@ -116,25 +116,25 @@ const DISTRICT_SPOTLIGHTS = {
       name: 'Char Dham',
       badge: 'POPULAR',
       to: '/travel/namchi',
-      image: 'https://images.unsplash.com/photo-1524492412937-b28074a5d7da?q=80&w=900&auto=format&fit=crop',
+      image: '/assets/sikkim/south/namchi.jpg',
     },
     {
       name: 'Samdruptse Hill',
       badge: 'POPULAR',
       to: '/travel/namchi',
-      image: 'https://images.unsplash.com/photo-1544735716-392fe2489ffa?q=80&w=900&auto=format&fit=crop',
+      image: '/assets/sikkim/south/Samdruptse-Hill.webp',
     },
     {
       name: 'Temi Tea Garden',
       badge: 'EXPLORE',
       to: '/travel/namchi',
-      image: 'https://images.unsplash.com/photo-1501785888041-af3ef285b470?q=80&w=900&auto=format&fit=crop',
+      image: '/assets/sikkim/south/temi-tarku.jpg',
     },
     {
       name: 'Tendong Hill',
       badge: 'EXPLORE',
       to: '/travel/namchi',
-      image: 'https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?q=80&w=900&auto=format&fit=crop',
+      image: '/assets/sikkim/south/Tendong-Hill.avif',
     },
   ],
   pakyong: [
@@ -142,25 +142,25 @@ const DISTRICT_SPOTLIGHTS = {
       name: 'Aritar Lake',
       badge: 'POPULAR',
       to: '/travel/pakyong',
-      image: 'https://images.unsplash.com/photo-1506744038136-46273834b3fb?q=80&w=900&auto=format&fit=crop',
+      image: '/assets/sikkim/east/aritar-lake.png',
     },
     {
       name: 'Zuluk Silk Route',
       badge: 'POPULAR',
       to: '/travel/pakyong',
-      image: 'https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?q=80&w=900&auto=format&fit=crop',
+      image: '/assets/sikkim/east/Zuluk.png',
     },
     {
       name: 'Saramsa Garden',
       badge: 'EXPLORE',
       to: '/travel/pakyong',
-      image: 'https://images.unsplash.com/photo-1501785888041-af3ef285b470?q=80&w=900&auto=format&fit=crop',
+      image: '/assets/sikkim/east/Saramsa-Garden.jpg',
     },
     {
       name: 'Pakyong Ridge',
       badge: 'EXPLORE',
       to: '/travel/pakyong',
-      image: 'https://images.unsplash.com/photo-1470770841072-f978cf4d019e?q=80&w=900&auto=format&fit=crop',
+      image: '/assets/sikkim/east/Gnathang-Valley.jpg',
     },
   ],
   soreng: [
@@ -168,25 +168,25 @@ const DISTRICT_SPOTLIGHTS = {
       name: 'Barsey Sanctuary',
       badge: 'POPULAR',
       to: '/travel/soreng',
-      image: 'https://images.unsplash.com/photo-1441974231531-c6227db76b6e?q=80&w=900&auto=format&fit=crop',
+      image: '/assets/sikkim/west/Varsey-Sanctuary.webp',
     },
     {
       name: 'Rinchenpong Monastery',
       badge: 'POPULAR',
       to: '/travel/soreng',
-      image: 'https://images.unsplash.com/photo-1544735716-392fe2489ffa?q=80&w=900&auto=format&fit=crop',
+      image: '/assets/sikkim/west/Rinchenpong.avif',
     },
     {
       name: 'Varsey Trek Trail',
       badge: 'EXPLORE',
       to: '/travel/soreng',
-      image: 'https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?q=80&w=900&auto=format&fit=crop',
+      image: '/assets/sikkim/west/Soreng.jpg',
     },
     {
       name: 'Hee Bermiok Valley',
       badge: 'EXPLORE',
       to: '/travel/soreng',
-      image: 'https://images.unsplash.com/photo-1509395176047-4a66953fd231?q=80&w=900&auto=format&fit=crop',
+      image: '/assets/sikkim/west/Bermiok.webp',
     },
   ],
 }
@@ -297,13 +297,15 @@ export default function Navbar() {
                                   </Link>
                                 )
                               })}
-                              <Link
-                                to="/live-conditions"
-                                onClick={() => setTravelDropdownOpen(false)}
-                                className="mt-2 rounded-xl px-3 py-2 text-[11px] normal-case tracking-normal font-medium text-champagne border border-champagne/25 bg-champagne/10 hover:bg-champagne/20 transition-colors"
-                              >
-                                Live Weather &amp; Road Alerts
-                              </Link>
+                              {import.meta.env.VITE_ENABLE_LIVE_CONDITIONS === 'true' && (
+                                <Link
+                                  to="/live-conditions"
+                                  onClick={() => setTravelDropdownOpen(false)}
+                                  className="mt-2 rounded-xl px-3 py-2 text-[11px] normal-case tracking-normal font-medium text-champagne border border-champagne/25 bg-champagne/10 hover:bg-champagne/20 transition-colors"
+                                >
+                                  Live Weather &amp; Road Alerts
+                                </Link>
+                              )}
                             </div>
 
                             {/* Right: 2x2 Image Cards for Hovered District */}
@@ -420,15 +422,17 @@ export default function Navbar() {
                   </Link>
                 </li>
               ))}
-              <li>
-                <Link
-                  to="/live-conditions"
-                  onClick={() => setMobileMenuOpen(false)}
-                  className="block py-1 text-champagne hover:text-[#5C1025]"
-                >
-                  Live Weather &amp; Roads
-                </Link>
-              </li>
+              {import.meta.env.VITE_ENABLE_LIVE_CONDITIONS === 'true' && (
+                <li>
+                  <Link
+                    to="/live-conditions"
+                    onClick={() => setMobileMenuOpen(false)}
+                    className="block py-1 text-champagne hover:text-[#5C1025]"
+                  >
+                    Live Weather &amp; Roads
+                  </Link>
+                </li>
+              )}
               <li className="pt-4 border-t border-ivory/10">
                 <Link
                   to="/book-now"

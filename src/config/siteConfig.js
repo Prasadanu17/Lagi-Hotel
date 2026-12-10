@@ -28,11 +28,11 @@ export const siteConfig = {
     tripadvisor: 'https://tripadvisor.com',
   },
   amenitiesHighlights: [
-    'Infinity Ocean Pool',
-    'Ayurvedic Serenity Spa',
-    'Private Beach Access',
-    'Open-Air Gym',
-    'Sommelier Wine Cellar',
     '24/7 Room Service',
+    'All-Day Dining',
+    'Rooftop Restaurant & Bar',
+    'Free High-Speed Wi-Fi',
+    'M.G. Marg Central Location',
+    'Travel & Permit Desk',
   ],
 }

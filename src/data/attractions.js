@@ -6,7 +6,7 @@ export const NEARBY_ATTRACTIONS = [
     distance: '2.5 km',
     travelTime: '8 mins drive',
     coordinates: { lat: 15.602, lng: 73.734 },
-    image: 'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=800&auto=format&fit=crop',
+    image: '/assets/sikkim/east/tashi-view-point.jpg',
     description: 'Panoramic red cliff viewpoint overlooking golden coves and sweeping Arabian sea sunsets.',
   },
   {
@@ -16,7 +16,7 @@ export const NEARBY_ATTRACTIONS = [
     distance: '3.8 km',
     travelTime: '12 mins drive',
     coordinates: { lat: 15.606, lng: 73.736 },
-    image: 'https://images.unsplash.com/photo-1524492412937-b28074a5d7da?q=80&w=800&auto=format&fit=crop',
+    image: '/assets/sikkim/east/Enchey-Monastery.png',
     description: '17th-century Portuguese fortress ruin offering panoramic river mouth vistas.',
   },
   {
@@ -26,7 +26,7 @@ export const NEARBY_ATTRACTIONS = [
     distance: '1.2 km',
     travelTime: '4 mins drive',
     coordinates: { lat: 15.596, lng: 73.739 },
-    image: 'https://images.unsplash.com/photo-1414235077428-338989a2e8c0?q=80&w=800&auto=format&fit=crop',
+    image: '/assets/sikkim/east/mg-marg.jpg',
     description: 'Cliffside open-air dining serving authentic Mediterranean grills and wine.',
   },
   {
@@ -36,7 +36,7 @@ export const NEARBY_ATTRACTIONS = [
     distance: '4.5 km',
     travelTime: '15 mins drive',
     coordinates: { lat: 15.578, lng: 73.742 },
-    image: 'https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=800&auto=format&fit=crop',
+    image: '/assets/sikkim/east/rumtek-monastery.jpg',
     description: 'Vibrant evening market featuring handmade jewelry, spices, textiles, and live music.',
   },
   {
@@ -46,7 +46,7 @@ export const NEARBY_ATTRACTIONS = [
     distance: '28 km',
     travelTime: '35 mins drive',
     coordinates: { lat: 15.75, lng: 73.86 },
-    image: 'https://images.unsplash.com/photo-1556740738-b6a63e27c4df?q=80&w=800&auto=format&fit=crop',
+    image: '/assets/sikkim/east/Saramsa-Garden.jpg',
     description: 'Primary international airport terminal with direct luxury hotel transfers.',
   },
   {
@@ -56,7 +56,7 @@ export const NEARBY_ATTRACTIONS = [
     distance: '8.5 km',
     travelTime: '18 mins drive',
     coordinates: { lat: 15.54, lng: 73.77 },
-    image: 'https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?q=80&w=800&auto=format&fit=crop',
+    image: '/assets/sikkim/east/tsomgo-lake.jpg',
     description: '24/7 advanced medical center and emergency hospital.',
   },
 ]

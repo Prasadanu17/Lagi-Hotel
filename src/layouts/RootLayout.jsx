@@ -1,11 +1,12 @@
+import { lazy, Suspense } from 'react'
 import { Outlet } from 'react-router-dom'
 import { Toaster } from 'react-hot-toast'
 import Navbar from '../components/layout/Navbar'
 import Footer from '../components/layout/Footer'
-import GlobalSearchModal from '../components/common/GlobalSearchModal'
 import MobileStickyBar from '../components/common/MobileStickyBar'
 import FloatingActions from '../components/common/FloatingActions'
-import RoomComparisonModal from '../components/rooms/RoomComparisonModal'
+const GlobalSearchModal = lazy(() => import('../components/common/GlobalSearchModal'))
+const RoomComparisonModal = lazy(() => import('../components/rooms/RoomComparisonModal'))
 import { WishlistProvider } from '../context/WishlistContext'
 import { RecentlyViewedProvider } from '../context/RecentlyViewedContext'
 import { CompareProvider } from '../context/CompareContext'
@@ -41,10 +42,12 @@ function LayoutInner() {
       <Footer />
 
       {/* Global Interactive Utilities */}
-      <GlobalSearchModal />
+      <Suspense fallback={null}>
+        <GlobalSearchModal />
+        <RoomComparisonModal />
+      </Suspense>
       <MobileStickyBar />
       <FloatingActions />
-      <RoomComparisonModal />
     </div>
   )
 }

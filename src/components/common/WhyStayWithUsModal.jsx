@@ -1,5 +1,5 @@
 import { motion, AnimatePresence } from 'framer-motion'
-import { X, Sparkles, Check } from 'lucide-react'
+import { X } from 'lucide-react'
 
 export default function WhyStayWithUsModal({ isOpen, onClose, feature }) {
   if (!isOpen || !feature) return null

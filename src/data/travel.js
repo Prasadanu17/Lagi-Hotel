@@ -28,9 +28,9 @@ export const TRAVEL_DESTINATIONS = [
     perfectFor:
       'Travelers seeking a central hill station base with culture, cuisine, and easy access to the state’s top attractions.',
     gallery: [
-      'https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?q=80&w=1600&auto=format&fit=crop',
-      'https://images.unsplash.com/photo-1494526585095-c41746248156?q=80&w=1600&auto=format&fit=crop',
-      'https://images.unsplash.com/photo-1508873699372-7ae6d8a4e071?q=80&w=1600&auto=format&fit=crop',
+      '/assets/sikkim/east/mg-marg.jpg',
+      '/assets/sikkim/east/tsomgo-lake.jpg',
+      '/assets/sikkim/east/rumtek-monastery.jpg',
     ],
     practical: [
       {
@@ -49,8 +49,7 @@ export const TRAVEL_DESTINATIONS = [
           'Mobile coverage is generally good in town, but remote valleys may have limited signal. Wi-Fi is available at select hotels and cafes.',
       },
     ],
-    image:
-      'https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?q=80&w=1600&auto=format&fit=crop',
+    image: '/assets/sikkim/east/mg-marg.jpg',
   },
   {
     slug: 'geyzng',
@@ -81,9 +80,9 @@ export const TRAVEL_DESTINATIONS = [
     perfectFor:
       'Guests who want a gentle valley retreat with nature walks, tea gardens, and photo-worthy scenery.',
     gallery: [
-      'https://images.unsplash.com/photo-1509395176047-4a66953fd231?q=80&w=1600&auto=format&fit=crop',
-      'https://images.unsplash.com/photo-1470770841072-f978cf4d019e?q=80&w=1600&auto=format&fit=crop',
-      'https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?q=80&w=1600&auto=format&fit=crop',
+      '/assets/sikkim/west/khecheopalri-lake.jpg',
+      '/assets/sikkim/west/pemayangtse-monastery.jpg',
+      '/assets/sikkim/west/rabdentse-ruins.jpg',
     ],
     practical: [
       {
@@ -102,20 +101,19 @@ export const TRAVEL_DESTINATIONS = [
           'The town sits at a moderate elevation. Stay hydrated and take easy walks if you are still adjusting to the hills.',
       },
     ],
-    image:
-      'https://images.unsplash.com/photo-1509395176047-4a66953fd231?q=80&w=1600&auto=format&fit=crop',
+    image: '/assets/sikkim/west/khecheopalri-lake.jpg',
   },
   {
     slug: 'mnagan',
-    name: 'Mnagan',
+    name: 'Mangan',
     region: 'Highland Retreat',
     description:
       'A quiet upland district of pine forests, traditional villages, and trails that open onto alpine meadows.',
     overview:
-      'Mnagan is a peaceful highland escape where pine-scented forests and traditional villages surround pristine meadows. It is perfect for travelers looking to unplug, hike gentle trails, and experience an authentic mountain lifestyle.',
+      'Mangan is a peaceful highland escape where pine-scented forests and traditional villages surround pristine meadows. It is perfect for travelers looking to unplug, hike gentle trails, and experience an authentic mountain lifestyle.',
     bestTime: 'April to June and September to November',
     howToGetThere:
-      'A scenic drive from Gangtok reaches Mnagan through forested ridge roads. Private transfers are the most comfortable option.',
+      'A scenic drive from Gangtok reaches Mangan through forested ridge roads. Private transfers are the most comfortable option.',
     topExperiences: [
       'Walk through pine forests and village lanes',
       'Visit local homestays and farming hamlets',
@@ -134,9 +132,9 @@ export const TRAVEL_DESTINATIONS = [
     perfectFor:
       'Travelers who want calm highland scenery and thoughtful nature walks away from the crowds.',
     gallery: [
-      'https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?q=80&w=1600&auto=format&fit=crop',
-      'https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?q=80&w=1600&auto=format&fit=crop',
-      'https://images.unsplash.com/photo-1508873699372-7ae6d8a4e071?q=80&w=1600&auto=format&fit=crop',
+      '/assets/sikkim/north/gurudongmar-lake.jpg',
+      '/assets/sikkim/north/lachung-valley.jpg',
+      '/assets/sikkim/north/Lachung-Monastery.jpg',
     ],
     practical: [
       {
@@ -155,8 +153,7 @@ export const TRAVEL_DESTINATIONS = [
           'Basic amenities are available, but the true appeal is the natural setting. Carry any specialty items you may need.',
       },
     ],
-    image:
-      'https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?q=80&w=1600&auto=format&fit=crop',
+    image: '/assets/sikkim/north/gurudongmar-lake.jpg',
   },
   {
     slug: 'namchi',
@@ -187,9 +184,9 @@ export const TRAVEL_DESTINATIONS = [
     perfectFor:
       'Guests seeking cultural discovery, peaceful lakeside views, and spiritual landmarks in a serene setting.',
     gallery: [
-      'https://images.unsplash.com/photo-1494526585095-c41746248156?q=80&w=1600&auto=format&fit=crop',
-      'https://images.unsplash.com/photo-1509395176047-4a66953fd231?q=80&w=1600&auto=format&fit=crop',
-      'https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?q=80&w=1600&auto=format&fit=crop',
+      '/assets/sikkim/south/namchi.jpg',
+      '/assets/sikkim/south/Samdruptse-Hill.webp',
+      '/assets/sikkim/south/ravangla-buddha-park.jpg',
     ],
     practical: [
       {
@@ -208,8 +205,7 @@ export const TRAVEL_DESTINATIONS = [
           'Pick up handcrafted prayer flags, woolens, and locally made teas from markets around the town.',
       },
     ],
-    image:
-      'https://images.unsplash.com/photo-1494526585095-c41746248156?q=80&w=1600&auto=format&fit=crop',
+    image: '/assets/sikkim/south/namchi.jpg',
   },
   {
     slug: 'pakyong',
@@ -240,9 +236,9 @@ export const TRAVEL_DESTINATIONS = [
     perfectFor:
       'Travelers who want a calm valley base with fast access to Sikkim’s eastern highlands and new airport link.',
     gallery: [
-      'https://images.unsplash.com/photo-1470770841072-f978cf4d019e?q=80&w=1600&auto=format&fit=crop',
-      'https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?q=80&w=1600&auto=format&fit=crop',
-      'https://images.unsplash.com/photo-1508873699372-7ae6d8a4e071?q=80&w=1600&auto=format&fit=crop',
+      '/assets/sikkim/east/aritar-lake.png',
+      '/assets/sikkim/east/Zuluk.png',
+      '/assets/sikkim/east/Saramsa-Garden.jpg',
     ],
     practical: [
       {
@@ -261,8 +257,7 @@ export const TRAVEL_DESTINATIONS = [
           'Small local markets sell fresh produce, tea, and hillstation snacks. Plan to buy essentials before heading into more remote areas.',
       },
     ],
-    image:
-      'https://images.unsplash.com/photo-1470770841072-f978cf4d019e?q=80&w=1600&auto=format&fit=crop',
+    image: '/assets/sikkim/east/aritar-lake.png',
   },
   {
     slug: 'soreng',
@@ -293,9 +288,9 @@ export const TRAVEL_DESTINATIONS = [
     perfectFor:
       'Nature lovers who want to experience tea country, quiet landscapes, and authentic Sikkimese village life.',
     gallery: [
-      'https://images.unsplash.com/photo-1508873699372-7ae6d8a4e071?q=80&w=1600&auto=format&fit=crop',
-      'https://images.unsplash.com/photo-1509395176047-4a66953fd231?q=80&w=1600&auto=format&fit=crop',
-      'https://images.unsplash.com/photo-1494526585095-c41746248156?q=80&w=1600&auto=format&fit=crop',
+      '/assets/sikkim/west/Soreng.jpg',
+      '/assets/sikkim/west/Varsey-Sanctuary.webp',
+      '/assets/sikkim/west/Rinchenpong.avif',
     ],
     practical: [
       {
@@ -314,7 +309,6 @@ export const TRAVEL_DESTINATIONS = [
           'Mornings are cool and misty; afternoons warm gently. Pack a rain layer if you visit during pre-monsoon or post-monsoon months.',
       },
     ],
-    image:
-      'https://images.unsplash.com/photo-1508873699372-7ae6d8a4e071?q=80&w=1600&auto=format&fit=crop',
+    image: '/assets/sikkim/west/Soreng.jpg',
   },
 ]

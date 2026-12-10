@@ -1,6 +1,6 @@
 export default function Loader() {
   return (
-    <div className="fixed inset-0 z-[100] flex items-center justify-center bg-obsidian">
+    <div className="flex min-h-[85vh] w-full items-center justify-center bg-obsidian">
       <div className="flex flex-col items-center gap-4">
         <span className="font-display text-xl sm:text-2xl tracking-[0.28em] text-champagne text-center px-4">
           GOLDEN PAGODA

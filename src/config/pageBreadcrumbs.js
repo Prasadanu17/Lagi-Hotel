@@ -1,11 +1,10 @@
-export const DEFAULT_BREADCRUMB_IMAGE =
-  'https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?q=80&w=2000&auto=format&fit=crop'
+export const DEFAULT_BREADCRUMB_IMAGE = '/assets/hotel/facade/IMG_6854.jpg'
 
 export const EXPLORE_RINCHENPONG_BREADCRUMB = {
   eyebrow: 'West Sikkim',
   title: 'Explore Rinchenpong',
   subtitle: 'Discover the beauty, culture and hidden gems of West Sikkim.',
-  image: 'https://images.unsplash.com/photo-1542289659-19aa01f56608?auto=format&fit=crop&q=80',
+  image: '/assets/sikkim/east/tsomgo-lake.jpg',
   crumbs: [
     { label: 'Home', to: '/' },
     { label: 'Travel', to: '/travel' },
@@ -28,31 +27,31 @@ export const STATIC_PAGE_BREADCRUMBS = {
   },
   '/rooms': {
     eyebrow: 'Accommodations',
-    title: 'Sanctuaries & Suites',
-    subtitle: 'Designed for restorative quietness, panoramic horizons, and refined coastal living.',
-    image: 'https://images.unsplash.com/photo-1590490360182-c33d57733427?q=80&w=2000&auto=format&fit=crop',
+    title: 'Rooms & Suites',
+    subtitle: 'Thoughtfully appointed rooms on M.G. Marg, Gangtok designed for serene Himalayan comfort.',
+    image: '/assets/hotel/king-large/IMG_4827.jpg',
     crumbs: [{ label: 'Home', to: '/' }, { label: 'Rooms' }],
   },
   '/travel': {
     eyebrow: 'Regional Discovery',
-    title: 'Explore the Surroundings',
+    title: 'Explore Sikkim',
     subtitle:
-      'From coastal cliffs and heritage tea gardens to secret waterfalls and local artisanal markets.',
-    image: 'https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?q=80&w=2000&auto=format&fit=crop',
+      'Discover all 6 districts of Sikkim — sacred monasteries, alpine lakes, tea gardens, and mountain passes.',
+    image: '/assets/sikkim/east/tsomgo-lake.jpg',
     crumbs: [{ label: 'Home', to: '/' }, { label: 'Travel' }],
   },
   '/gallery': {
     eyebrow: 'Visual Odyssey',
     title: 'Sanctuary Photo Gallery',
     subtitle: 'Explore the architecture, Himalayan vistas, and serene interiors of Hotel Golden Pagoda.',
-    image: 'https://images.unsplash.com/photo-1611892440504-42a792e24d32?q=80&w=2000&auto=format&fit=crop',
+    image: '/assets/hotel/facade/IMG_6854.jpg',
     crumbs: [{ label: 'Home', to: '/' }, { label: 'Gallery' }],
   },
   '/contact': {
     eyebrow: '24/7 Concierge Support',
     title: 'Contact Hotel Golden Pagoda',
-    subtitle: 'We are at your service for room reservations, dining bookings, and private transfers.',
-    image: 'https://images.unsplash.com/photo-1556740738-b6a63e27c4df?q=80&w=2000&auto=format&fit=crop',
+    subtitle: 'We are at your service for room reservations, dining inquiries, and Sikkim travel assistance.',
+    image: '/assets/hotel/facade/IMG_6873.jpg',
     crumbs: [{ label: 'Home', to: '/' }, { label: 'Contact' }],
   },
   '/booking': {
@@ -71,15 +70,15 @@ export const STATIC_PAGE_BREADCRUMBS = {
   },
   '/dining': {
     eyebrow: 'Culinary Heritage',
-    title: 'Fine Dining & Cellars',
-    subtitle: 'A feast for the senses, from morning organic harvests to twilight oceanfront grills.',
-    image: 'https://images.unsplash.com/photo-1414235077428-338989a2e8c0?q=80&w=2000&auto=format&fit=crop',
+    title: 'All-Day Dining & Rooftop Bar',
+    subtitle: 'Warm Himalayan hospitality, all-day dining, and evening views above M.G. Marg.',
+    image: '/assets/hotel/facade/IMG_6894.jpg',
     crumbs: [{ label: 'Home', to: '/' }, { label: 'Dining' }],
   },
   '/offers': {
     eyebrow: 'Special Curations',
     title: 'Offers & Escape Packages',
-    subtitle: 'Designed for romantic retreats, wellness journeys, and extended coastal stays.',
+    subtitle: 'Seasonal Gangtok stays crafted for couples, families, and Himalayan explorers.',
     image: DEFAULT_BREADCRUMB_IMAGE,
     crumbs: [{ label: 'Home', to: '/' }, { label: 'Offers' }],
   },
@@ -94,7 +93,7 @@ export const STATIC_PAGE_BREADCRUMBS = {
     eyebrow: 'World-Class Experience',
     title: 'Resort Facilities & Amenities',
     subtitle: 'Designed to nurture wellness, deep relaxation, culinary indulgence, and seamless security.',
-    image: 'https://images.unsplash.com/photo-1540555700478-4be289fbecef?q=80&w=2000&auto=format&fit=crop',
+    image: '/assets/hotel/facade/IMG_6873.jpg',
     crumbs: [{ label: 'Home', to: '/' }, { label: 'Facilities' }],
   },
   '/explore-rinchenpong': EXPLORE_RINCHENPONG_BREADCRUMB,

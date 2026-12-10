@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
-import { X, Calendar, CheckCircle2, Loader2, Send } from 'lucide-react'
+import { X, CheckCircle2, Loader2, Send } from 'lucide-react'
 import toast from 'react-hot-toast'
 import { submitToWeb3Forms } from '../../services/web3forms'
 

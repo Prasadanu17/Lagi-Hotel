@@ -1,0 +1,50 @@
+[
+  {
+    "run": 1,
+    "scores": {
+      "performance": 90,
+      "accessibility": 96,
+      "bestPractices": 100,
+      "seo": 100
+    },
+    "metrics": {
+      "fcp": "0.8 s",
+      "lcp": "3.4 s",
+      "cls": "0.002",
+      "tbt": "150 ms",
+      "speedIndex": "1.6 s"
+    }
+  },
+  {
+    "run": 2,
+    "scores": {
+      "performance": 92,
+      "accessibility": 96,
+      "bestPractices": 100,
+      "seo": 100
+    },
+    "metrics": {
+      "fcp": "0.8 s",
+      "lcp": "3.4 s",
+      "cls": "0.002",
+      "tbt": "60 ms",
+      "speedIndex": "1.9 s"
+    }
+  },
+  {
+    "run": 3,
+    "scores": {
+      "performance": 66,
+      "accessibility": 96,
+      "bestPractices": 100,
+      "seo": 100
+    },
+    "metrics": {
+      "fcp": "2.1 s",
+      "lcp": "4.2 s",
+      "cls": "0.001",
+      "tbt": "740 ms",
+      "speedIndex": "2.9 s"
+    }
+  }
+]

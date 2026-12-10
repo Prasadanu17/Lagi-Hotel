@@ -8,7 +8,7 @@ import LightboxModal from '../components/common/LightboxModal'
 import { GALLERY_IMAGES } from '../data/content'
 import { fadeUp, imageReveal, staggerContainer, VIEWPORT_REPLAY } from '../animations/variants'
 
-const CATEGORIES = ['All', 'Rooms', 'Suites', 'Pool', 'Dining', 'Spa', 'Beach', 'Villas', 'Events']
+const CATEGORIES = ['All', 'King Large', 'King', 'Queen', 'Standard', 'Facade & Common Areas']
 
 export default function Gallery() {
   const [selectedCategory, setSelectedCategory] = useState('All')
@@ -28,10 +28,10 @@ export default function Gallery() {
   return (
     <PageTransition>
       <Helmet>
-        <title>Photo Gallery — Hotel Golden Pagoda Sanctuary</title>
+        <title>Photo Gallery — Hotel Golden Pagoda, M.G. Marg, Gangtok</title>
         <meta
           name="description"
-          content="Browse high-resolution photographs of Hotel Golden Pagoda suites, private villas, infinity pool, spa, and dining venues."
+          content="Browse high-resolution photographs of Hotel Golden Pagoda rooms, lobby, facade, and common areas on M.G. Marg, Gangtok."
         />
       </Helmet>
 
@@ -82,14 +82,14 @@ export default function Gallery() {
               >
                 <LazyImage
                   src={img.src}
-                  alt={img.category}
+                  alt={img.title || img.category}
                   className="h-full w-full object-cover"
                   imgClassName="transition-transform duration-700 ease-out group-hover:scale-105"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-obsidian/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6" />
-                <div className="absolute bottom-4 left-4 right-4 flex items-center justify-between opacity-0 group-hover:opacity-100 transition-opacity duration-300">
-                  <span className="rounded-full bg-obsidian/80 px-3 py-1 text-xs text-champagne uppercase font-medium">
-                    {img.category}
+                <div className="absolute bottom-4 left-4 right-4 flex items-center justify-between gap-2 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                  <span className="rounded-full bg-obsidian/85 px-3 py-1 text-xs text-champagne uppercase font-medium truncate">
+                    {img.title || img.category}
                   </span>
                   <div className="flex h-8 w-8 items-center justify-center rounded-full bg-champagne text-obsidian">
                     <Maximize2 size={14} />

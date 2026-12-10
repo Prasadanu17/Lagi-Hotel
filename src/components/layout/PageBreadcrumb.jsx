@@ -91,6 +91,15 @@ function BreadcrumbContent({
 }
 
 function BreadcrumbImage({ image, title }) {
+  const responsiveWebpSet =
+    image === '/assets/hotel/facade/IMG_6854.jpg'
+      ? '/assets/hotel/facade/IMG_6854-480w.webp 480w, /assets/hotel/facade/IMG_6854-768w.webp 768w'
+      : image === '/assets/hotel/facade/IMG_6873.jpg'
+        ? '/assets/hotel/facade/IMG_6873-480w.webp 480w, /assets/hotel/facade/IMG_6873-768w.webp 768w'
+        : image === '/assets/hotel/king-large/IMG_4827.jpg'
+          ? '/assets/hotel/king-large/IMG_4827-480w.webp 480w, /assets/hotel/king-large/IMG_4827-768w.webp 768w'
+          : undefined
+
   return (
     <div className="relative mx-auto flex w-full max-w-sm items-center justify-center lg:max-w-none lg:justify-end">
       <div
@@ -104,7 +113,10 @@ function BreadcrumbImage({ image, title }) {
       <div className="relative aspect-square w-56 overflow-hidden rounded-full border border-champagne/35 shadow-[0_0_0_1px_rgba(201,162,77,0.15),0_24px_60px_rgba(0,0,0,0.55)] sm:w-64 lg:w-72">
         <LazyImage
           src={image}
+          srcSet={responsiveWebpSet}
+          sizes={responsiveWebpSet ? '(min-width: 1024px) 288px, (min-width: 640px) 256px, 224px' : undefined}
           alt={title ? `${title}` : 'Page visual'}
+          priority
           className="h-full w-full"
           imgClassName="object-cover"
         />

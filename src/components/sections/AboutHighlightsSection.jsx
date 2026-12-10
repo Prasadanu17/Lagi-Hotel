@@ -11,6 +11,8 @@ const ABOUT_HIGHLIGHTS = [
     button: 'Build an itinerary',
     to: '/travel',
     image: '/assets/hotel/facade/IMG_6854.jpg',
+    srcSet:
+      '/assets/hotel/facade/IMG_6854-480w.webp 480w, /assets/hotel/facade/IMG_6854-768w.webp 768w, /assets/hotel/facade/IMG_6854-1024w.webp 1024w, /assets/hotel/facade/IMG_6854-1440w.webp 1440w',
   },
   {
     heading: 'In the Heart of M.G. Marg',
@@ -19,6 +21,8 @@ const ABOUT_HIGHLIGHTS = [
     button: 'Our Story & Location',
     to: '/about',
     image: '/assets/hotel/facade/IMG_6873.jpg',
+    srcSet:
+      '/assets/hotel/facade/IMG_6873-480w.webp 480w, /assets/hotel/facade/IMG_6873-768w.webp 768w, /assets/hotel/facade/IMG_6873-1024w.webp 1024w',
   },
   {
     heading: 'Serene Himalayan Suites',
@@ -27,6 +31,8 @@ const ABOUT_HIGHLIGHTS = [
     button: 'Explore Our Rooms',
     to: '/rooms',
     image: '/assets/hotel/king-large/IMG_4827.jpg',
+    srcSet:
+      '/assets/hotel/king-large/IMG_4827-480w.webp 480w, /assets/hotel/king-large/IMG_4827-768w.webp 768w, /assets/hotel/king-large/IMG_4827-1024w.webp 1024w, /assets/hotel/king-large/IMG_4827-1440w.webp 1440w',
   },
   {
     heading: 'Warm Sikkimese Hospitality',
@@ -35,6 +41,8 @@ const ABOUT_HIGHLIGHTS = [
     button: 'Contact Concierge',
     to: '/contact',
     image: '/assets/hotel/king/IMG_6992.jpg',
+    srcSet:
+      '/assets/hotel/king/IMG_6992-480w.webp 480w, /assets/hotel/king/IMG_6992-768w.webp 768w, /assets/hotel/king/IMG_6992-1024w.webp 1024w',
   },
 ]
 
@@ -45,8 +53,10 @@ export default function AboutHighlightsSection() {
   const aboutTrackRef = useRef(null)
 
   useEffect(() => {
+    const mq = window.matchMedia('(min-width: 1024px)')
+    if (!mq.matches) return
+
     const handleScroll = () => {
-      if (window.innerWidth < 1024) return
       const el = aboutTrackRef.current
       if (!el) return
       const rect = el.getBoundingClientRect()
@@ -126,18 +136,30 @@ export default function AboutHighlightsSection() {
           <div className="col-span-12 md:col-span-6 min-w-0">
             <div className="h-[240px] sm:h-[340px] lg:h-[520px] w-full overflow-hidden bg-charcoal shadow-[0_10px_30px_rgba(51,43,40,0.18)] relative rounded-3xl border border-ivory/10">
               <AnimatePresence mode="wait">
-                <motion.img
+                <motion.div
                   key={activeItem.image}
-                  src={activeItem.image}
-                  alt={activeItem.heading}
-                  loading="lazy"
-                  decoding="async"
-                  initial={{ opacity: 0, scale: 1.04 }}
+                  initial={activeIndex === 0 ? false : { opacity: 0, scale: 1.04 }}
                   animate={{ opacity: 1, scale: 1 }}
                   exit={{ opacity: 0 }}
                   transition={{ duration: 0.5, ease: [0.16, 1, 0.3, 1] }}
-                  className="h-full w-full object-cover"
-                />
+                  className="h-full w-full"
+                >
+                  <picture className="block h-full w-full">
+                    <source
+                      type="image/webp"
+                      srcSet={activeItem.srcSet}
+                      sizes="(min-width: 1024px) 50vw, 100vw"
+                    />
+                    <img
+                      src={activeItem.image}
+                      alt={activeItem.heading}
+                      loading={activeIndex === 0 ? 'eager' : 'lazy'}
+                      fetchPriority={activeIndex === 0 ? 'high' : 'auto'}
+                      decoding="async"
+                      className="h-full w-full object-cover"
+                    />
+                  </picture>
+                </motion.div>
               </AnimatePresence>
             </div>
 

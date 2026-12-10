@@ -1,0 +1,735 @@
+{
+  "routes": [
+    {
+      "route": "/",
+      "title": "Hotel Golden Pagoda — In the Heart of M.G. Marg, Gangtok",
+      "h1": "Hotel Golden Pagoda",
+      "bodyLen": 4491,
+      "ok": true
+    },
+    {
+      "route": "/about",
+      "title": "About — Hotel Golden Pagoda",
+      "h1": "About Us",
+      "bodyLen": 3999,
+      "ok": true
+    },
+    {
+      "route": "/rooms",
+      "title": "Hotel Golden Pagoda — Hotel on M.G. Marg, Gangtok, Sikkim",
+      "h1": "Rooms & Suites",
+      "bodyLen": 926,
+      "ok": true
+    },
+    {
+      "route": "/rooms/deluxe-coastal-room",
+      "title": "Deluxe Coastal Room — Hotel Golden Pagoda",
+      "h1": "Deluxe Coastal Room",
+      "bodyLen": 2373,
+      "ok": true
+    },
+    {
+      "route": "/rooms/ocean-view-room",
+      "title": "Ocean View Sanctuary — Hotel Golden Pagoda",
+      "h1": "Ocean View Sanctuary",
+      "bodyLen": 2372,
+      "ok": true
+    },
+    {
+      "route": "/rooms/heritage-suite",
+      "title": "Heritage Luxury Suite — Hotel Golden Pagoda",
+      "h1": "Heritage Luxury Suite",
+      "bodyLen": 2359,
+      "ok": true
+    },
+    {
+      "route": "/rooms/invalid-room-slug",
+      "title": "Page Not Found — Hotel Golden Pagoda",
+      "h1": "Page Not Found",
+      "bodyLen": 1004,
+      "ok": true
+    },
+    {
+      "route": "/travel",
+      "title": "Travel & Regional Discovery — Hotel Golden Pagoda",
+      "h1": "Explore Sikkim",
+      "bodyLen": 5904,
+      "ok": true
+    },
+    {
+      "route": "/travel/gangtok",
+      "title": "Gangtok — Hotel Golden Pagoda",
+      "h1": "Gangtok",
+      "bodyLen": 2798,
+      "ok": true
+    },
+    {
+      "route": "/travel/geyzng",
+      "title": "Geyzing — Hotel Golden Pagoda",
+      "h1": "Geyzing",
+      "bodyLen": 2647,
+      "ok": true
+    },
+    {
+      "route": "/travel/mnagan",
+      "title": "Mangan — Hotel Golden Pagoda",
+      "h1": "Mangan",
+      "bodyLen": 2581,
+      "ok": true
+    },
+    {
+      "route": "/travel/namchi",
+      "title": "Namchi — Hotel Golden Pagoda",
+      "h1": "Namchi",
+      "bodyLen": 2528,
+      "ok": true
+    },
+    {
+      "route": "/travel/pakyong",
+      "title": "Pakyong — Hotel Golden Pagoda",
+      "h1": "Pakyong",
+      "bodyLen": 2627,
+      "ok": true
+    },
+    {
+      "route": "/travel/soreng",
+      "title": "Soreng — Hotel Golden Pagoda",
+      "h1": "Soreng",
+      "bodyLen": 2557,
+      "ok": true
+    },
+    {
+      "route": "/gallery",
+      "title": "Photo Gallery — Hotel Golden Pagoda, M.G. Marg, Gangtok",
+      "h1": "Sanctuary Photo Gallery",
+      "bodyLen": 1640,
+      "ok": true
+    },
+    {
+      "route": "/contact",
+      "title": "Contact Concierge — Hotel Golden Pagoda",
+      "h1": "Contact Hotel Golden Pagoda",
+      "bodyLen": 2099,
+      "ok": true
+    },
+    {
+      "route": "/nonexistent-page",
+      "title": "Page Not Found — Hotel Golden Pagoda",
+      "h1": "Page Not Found",
+      "bodyLen": 1004,
+      "ok": true
+    }
+  ],
+  "interactions": [
+    {
+      "name": "Optional LiveConditions hidden & direct URL blocked",
+      "pass": true,
+      "count": 0,
+      "liveRedirectedToHome": true
+    },
+    {
+      "name": "Hero checkout <= checkin validation",
+      "pass": true,
+      "toastText": "Check-out date must be after check-in date."
+    },
+    {
+      "name": "Explore Sikkim 8 filters + empty search",
+      "pass": true,
+      "filterResults": [
+        {
+          "category": "Spiritual",
+          "clicked": true
+        },
+        {
+          "category": "Heritage",
+          "clicked": true
+        },
+        {
+          "category": "Wildlife",
+          "clicked": true
+        },
+        {
+          "category": "Nature",
+          "clicked": true
+        },
+        {
+          "category": "Alpine",
+          "clicked": true
+        },
+        {
+          "category": "Adventure",
+          "clicked": true
+        },
+        {
+          "category": "Village",
+          "clicked": true
+        },
+        {
+          "category": "Town",
+          "clicked": true
+        }
+      ],
+      "emptyHandled": false
+    },
+    {
+      "name": "Contact email validation & mocked Web3Forms submit",
+      "pass": true,
+      "isInvalidNative": true,
+      "mockedOrMissingKeyHandled": true
+    },
+    {
+      "name": "Hero carousel Next slide control",
+      "pass": true
+    },
+    {
+      "name": "FAQ accordion interaction",
+      "pass": true
+    },
+    {
+      "name": "Room card photo carousel control",
+      "pass": true
+    },
+    {
+      "name": "Nested route refresh (/rooms/deluxe-coastal-room)",
+      "pass": true
+    },
+    {
+      "name": "Mobile hamburger menu open/close",
+      "pass": true
+    },
+    {
+      "name": "Reduced-motion accessibility render",
+      "pass": true
+    }
+  ],
+  "animations": [
+    {
+      "page": "/",
+      "initialBelowFoldOpacity": [
+        {
+          "text": "Sikkim — A Land Beyond the Ordinary",
+          "opacity": "0"
+        },
+        {
+          "text": "Featured Suites & Villas",
+          "opacity": "0"
+        },
+        {
+          "text": "Why Stay With Us",
+          "opacity": "0"
+        },
+        {
+          "text": "Premium Amenities",
+          "opacity": "0"
+        },
+        {
+          "text": "Stories From Our Residents",
+          "opacity": "0"
+        },
+        {
+          "text": "Everything You Need to Know",
+          "opacity": "0"
+        },
+        {
+          "text": "Stories & Moments",
+          "opacity": "1"
+        }
+      ],
+      "afterScrollOpacity": [
+        {
+          "text": "Sikkim — A Land Beyond the Ordinary",
+          "opacity": "1"
+        },
+        {
+          "text": "Featured Suites & Villas",
+          "opacity": "1"
+        },
+        {
+          "text": "Why Stay With Us",
+          "opacity": "1"
+        },
+        {
+          "text": "Premium Amenities",
+          "opacity": "1"
+        },
+        {
+          "text": "Stories From Our Residents",
+          "opacity": "1"
+        },
+        {
+          "text": "Everything You Need to Know",
+          "opacity": "1"
+        },
+        {
+          "text": "Stories & Moments",
+          "opacity": "1"
+        }
+      ]
+    }
+  ],
+  "responsive": [
+    {
+      "width": 320,
+      "route": "/",
+      "hasOverflow": false,
+      "scrollWidth": 320,
+      "clientWidth": 320,
+      "brokenImgs": []
+    },
+    {
+      "width": 320,
+      "route": "/about",
+      "hasOverflow": false,
+      "scrollWidth": 320,
+      "clientWidth": 320,
+      "brokenImgs": []
+    },
+    {
+      "width": 320,
+      "route": "/rooms",
+      "hasOverflow": false,
+      "scrollWidth": 320,
+      "clientWidth": 320,
+      "brokenImgs": []
+    },
+    {
+      "width": 320,
+      "route": "/travel",
+      "hasOverflow": false,
+      "scrollWidth": 320,
+      "clientWidth": 320,
+      "brokenImgs": []
+    },
+    {
+      "width": 320,
+      "route": "/contact",
+      "hasOverflow": false,
+      "scrollWidth": 320,
+      "clientWidth": 320,
+      "brokenImgs": []
+    },
+    {
+      "width": 375,
+      "route": "/",
+      "hasOverflow": false,
+      "scrollWidth": 375,
+      "clientWidth": 375,
+      "brokenImgs": []
+    },
+    {
+      "width": 375,
+      "route": "/about",
+      "hasOverflow": false,
+      "scrollWidth": 375,
+      "clientWidth": 375,
+      "brokenImgs": []
+    },
+    {
+      "width": 375,
+      "route": "/rooms",
+      "hasOverflow": false,
+      "scrollWidth": 375,
+      "clientWidth": 375,
+      "brokenImgs": []
+    },
+    {
+      "width": 375,
+      "route": "/travel",
+      "hasOverflow": false,
+      "scrollWidth": 375,
+      "clientWidth": 375,
+      "brokenImgs": []
+    },
+    {
+      "width": 375,
+      "route": "/contact",
+      "hasOverflow": false,
+      "scrollWidth": 375,
+      "clientWidth": 375,
+      "brokenImgs": []
+    },
+    {
+      "width": 390,
+      "route": "/",
+      "hasOverflow": false,
+      "scrollWidth": 390,
+      "clientWidth": 390,
+      "brokenImgs": []
+    },
+    {
+      "width": 390,
+      "route": "/about",
+      "hasOverflow": false,
+      "scrollWidth": 390,
+      "clientWidth": 390,
+      "brokenImgs": []
+    },
+    {
+      "width": 390,
+      "route": "/rooms",
+      "hasOverflow": false,
+      "scrollWidth": 390,
+      "clientWidth": 390,
+      "brokenImgs": []
+    },
+    {
+      "width": 390,
+      "route": "/travel",
+      "hasOverflow": false,
+      "scrollWidth": 390,
+      "clientWidth": 390,
+      "brokenImgs": []
+    },
+    {
+      "width": 390,
+      "route": "/contact",
+      "hasOverflow": false,
+      "scrollWidth": 390,
+      "clientWidth": 390,
+      "brokenImgs": []
+    },
+    {
+      "width": 430,
+      "route": "/",
+      "hasOverflow": false,
+      "scrollWidth": 430,
+      "clientWidth": 430,
+      "brokenImgs": []
+    },
+    {
+      "width": 430,
+      "route": "/about",
+      "hasOverflow": false,
+      "scrollWidth": 430,
+      "clientWidth": 430,
+      "brokenImgs": []
+    },
+    {
+      "width": 430,
+      "route": "/rooms",
+      "hasOverflow": false,
+      "scrollWidth": 430,
+      "clientWidth": 430,
+      "brokenImgs": []
+    },
+    {
+      "width": 430,
+      "route": "/travel",
+      "hasOverflow": false,
+      "scrollWidth": 430,
+      "clientWidth": 430,
+      "brokenImgs": []
+    },
+    {
+      "width": 430,
+      "route": "/contact",
+      "hasOverflow": false,
+      "scrollWidth": 430,
+      "clientWidth": 430,
+      "brokenImgs": []
+    },
+    {
+      "width": 768,
+      "route": "/",
+      "hasOverflow": false,
+      "scrollWidth": 768,
+      "clientWidth": 768,
+      "brokenImgs": []
+    },
+    {
+      "width": 768,
+      "route": "/about",
+      "hasOverflow": false,
+      "scrollWidth": 768,
+      "clientWidth": 768,
+      "brokenImgs": []
+    },
+    {
+      "width": 768,
+      "route": "/rooms",
+      "hasOverflow": false,
+      "scrollWidth": 768,
+      "clientWidth": 768,
+      "brokenImgs": []
+    },
+    {
+      "width": 768,
+      "route": "/travel",
+      "hasOverflow": false,
+      "scrollWidth": 768,
+      "clientWidth": 768,
+      "brokenImgs": []
+    },
+    {
+      "width": 768,
+      "route": "/contact",
+      "hasOverflow": false,
+      "scrollWidth": 768,
+      "clientWidth": 768,
+      "brokenImgs": []
+    },
+    {
+      "width": 1024,
+      "route": "/",
+      "hasOverflow": false,
+      "scrollWidth": 1024,
+      "clientWidth": 1024,
+      "brokenImgs": []
+    },
+    {
+      "width": 1024,
+      "route": "/about",
+      "hasOverflow": false,
+      "scrollWidth": 1024,
+      "clientWidth": 1024,
+      "brokenImgs": []
+    },
+    {
+      "width": 1024,
+      "route": "/rooms",
+      "hasOverflow": false,
+      "scrollWidth": 1024,
+      "clientWidth": 1024,
+      "brokenImgs": []
+    },
+    {
+      "width": 1024,
+      "route": "/travel",
+      "hasOverflow": false,
+      "scrollWidth": 1024,
+      "clientWidth": 1024,
+      "brokenImgs": []
+    },
+    {
+      "width": 1024,
+      "route": "/contact",
+      "hasOverflow": false,
+      "scrollWidth": 1024,
+      "clientWidth": 1024,
+      "brokenImgs": []
+    },
+    {
+      "width": 1280,
+      "route": "/",
+      "hasOverflow": false,
+      "scrollWidth": 1280,
+      "clientWidth": 1280,
+      "brokenImgs": []
+    },
+    {
+      "width": 1280,
+      "route": "/about",
+      "hasOverflow": false,
+      "scrollWidth": 1280,
+      "clientWidth": 1280,
+      "brokenImgs": []
+    },
+    {
+      "width": 1280,
+      "route": "/rooms",
+      "hasOverflow": false,
+      "scrollWidth": 1280,
+      "clientWidth": 1280,
+      "brokenImgs": []
+    },
+    {
+      "width": 1280,
+      "route": "/travel",
+      "hasOverflow": false,
+      "scrollWidth": 1280,
+      "clientWidth": 1280,
+      "brokenImgs": []
+    },
+    {
+      "width": 1280,
+      "route": "/contact",
+      "hasOverflow": false,
+      "scrollWidth": 1280,
+      "clientWidth": 1280,
+      "brokenImgs": []
+    },
+    {
+      "width": 1440,
+      "route": "/",
+      "hasOverflow": false,
+      "scrollWidth": 1440,
+      "clientWidth": 1440,
+      "brokenImgs": []
+    },
+    {
+      "width": 1440,
+      "route": "/about",
+      "hasOverflow": false,
+      "scrollWidth": 1440,
+      "clientWidth": 1440,
+      "brokenImgs": []
+    },
+    {
+      "width": 1440,
+      "route": "/rooms",
+      "hasOverflow": false,
+      "scrollWidth": 1440,
+      "clientWidth": 1440,
+      "brokenImgs": []
+    },
+    {
+      "width": 1440,
+      "route": "/travel",
+      "hasOverflow": false,
+      "scrollWidth": 1440,
+      "clientWidth": 1440,
+      "brokenImgs": []
+    },
+    {
+      "width": 1440,
+      "route": "/contact",
+      "hasOverflow": false,
+      "scrollWidth": 1440,
+      "clientWidth": 1440,
+      "brokenImgs": []
+    },
+    {
+      "width": 1920,
+      "route": "/",
+      "hasOverflow": false,
+      "scrollWidth": 1920,
+      "clientWidth": 1920,
+      "brokenImgs": []
+    },
+    {
+      "width": 1920,
+      "route": "/about",
+      "hasOverflow": false,
+      "scrollWidth": 1920,
+      "clientWidth": 1920,
+      "brokenImgs": []
+    },
+    {
+      "width": 1920,
+      "route": "/rooms",
+      "hasOverflow": false,
+      "scrollWidth": 1920,
+      "clientWidth": 1920,
+      "brokenImgs": []
+    },
+    {
+      "width": 1920,
+      "route": "/travel",
+      "hasOverflow": false,
+      "scrollWidth": 1920,
+      "clientWidth": 1920,
+      "brokenImgs": []
+    },
+    {
+      "width": 1920,
+      "route": "/contact",
+      "hasOverflow": false,
+      "scrollWidth": 1920,
+      "clientWidth": 1920,
+      "brokenImgs": []
+    }
+  ],
+  "performance": {
+    "desktop": {
+      "domContentLoadedMs": 337,
+      "loadEventMs": 338,
+      "fcpMs": 780,
+      "resourceCount": 24,
+      "totalTransferKB": 456
+    },
+    "mobile": {
+      "domContentLoadedMs": 380,
+      "loadEventMs": 383,
+      "fcpMs": 664,
+      "resourceCount": 24,
+      "totalTransferKB": 249
+    }
+  },
+  "consoleErrors": [],
+  "failedRequests": [
+    {
+      "url": "http://127.0.0.1:4174/assets/content-B8UuWBQk.js",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://127.0.0.1:4174/assets/RoomRecommenderModal-DdJ0EWdH.js",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://127.0.0.1:4174/assets/GlobalSearchModal-B8ePvQ1d.js",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://127.0.0.1:4174/assets/utensils-DrOMSPx8.js",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/jost/v20/92zatBhPNqw73oTd4g.woff2",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/marcellus/v14/wEO_EBrOk8hQLDvIAF81VvoK.woff2",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/cormorantgaramond/v21/co3bmX5slCNuHLi8bLeY9MK7whWMhyjYqXtK.woff2",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://127.0.0.1:4174/favicon.svg",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://www.google.com/maps/vt?pb=!1m5!1m4!1i17!2i97799!3i55186!4i256!2m3!1e0!2sm!3i806573434!2m3!1e2!2sspotlit!5i1!3m13!2sen-US!3sUS!5e289!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!4e0!5m1!1e3!23i47083502!27m15!299174093m14!14m13!1m8!1m2!1y4172203614558482503!2y1781487830557283008!2s%2Fg%2F1tgfbsf9!4m2!1x273282491!2x886122624!15sgcid%3Ahotel!2b0!6b0!8b0!9b0&key=AIzaSyCmL18misQw9KdwqGaw3zHkitj8vG6QF2Y&token=78286",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://www.google.com/maps/vt?pb=!1m5!1m4!1i17!2i97798!3i55186!4i256!2m3!1e0!2sm!3i806573434!2m3!1e2!2sspotlit!5i1!3m13!2sen-US!3sUS!5e289!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!4e0!5m1!1e3!23i47083502!27m15!299174093m14!14m13!1m8!1m2!1y4172203614558482503!2y1781487830557283008!2s%2Fg%2F1tgfbsf9!4m2!1x273282491!2x886122624!15sgcid%3Ahotel!2b0!6b0!8b0!9b0&key=AIzaSyCmL18misQw9KdwqGaw3zHkitj8vG6QF2Y&token=49743",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://www.google.com/maps/vt?pb=!1m5!1m4!1i17!2i97798!3i55185!4i256!2m3!1e0!2sm!3i806573434!2m3!1e2!2sspotlit!5i1!3m13!2sen-US!3sUS!5e289!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!4e0!5m1!1e3!23i47083502!27m15!299174093m14!14m13!1m8!1m2!1y4172203614558482503!2y1781487830557283008!2s%2Fg%2F1tgfbsf9!4m2!1x273282491!2x886122624!15sgcid%3Ahotel!2b0!6b0!8b0!9b0&key=AIzaSyCmL18misQw9KdwqGaw3zHkitj8vG6QF2Y&token=90275",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://www.google.com/maps/vt?pb=!1m5!1m4!1i17!2i97799!3i55185!4i256!2m3!1e0!2sm!3i806573434!2m3!1e2!2sspotlit!5i1!3m13!2sen-US!3sUS!5e289!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!4e0!5m1!1e3!23i47083502!27m15!299174093m14!14m13!1m8!1m2!1y4172203614558482503!2y1781487830557283008!2s%2Fg%2F1tgfbsf9!4m2!1x273282491!2x886122624!15sgcid%3Ahotel!2b0!6b0!8b0!9b0&key=AIzaSyCmL18misQw9KdwqGaw3zHkitj8vG6QF2Y&token=118818",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://www.google.com/maps/vt?pb=!1m5!1m4!1i17!2i97800!3i55185!4i256!2m3!1e0!2sm!3i806573434!2m3!1e2!2sspotlit!5i1!3m13!2sen-US!3sUS!5e289!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!4e0!5m1!1e3!23i47083502!27m15!299174093m14!14m13!1m8!1m2!1y4172203614558482503!2y1781487830557283008!2s%2Fg%2F1tgfbsf9!4m2!1x273282491!2x886122624!15sgcid%3Ahotel!2b0!6b0!8b0!9b0&key=AIzaSyCmL18misQw9KdwqGaw3zHkitj8vG6QF2Y&token=35248",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://www.google.com/maps/vt?pb=!1m5!1m4!1i17!2i97800!3i55186!4i256!2m3!1e0!2sm!3i806573434!2m3!1e2!2sspotlit!5i1!3m13!2sen-US!3sUS!5e289!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!4e0!5m1!1e3!23i47083502!27m15!299174093m14!14m13!1m8!1m2!1y4172203614558482503!2y1781487830557283008!2s%2Fg%2F1tgfbsf9!4m2!1x273282491!2x886122624!15sgcid%3Ahotel!2b0!6b0!8b0!9b0&key=AIzaSyCmL18misQw9KdwqGaw3zHkitj8vG6QF2Y&token=125787",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://www.google.com/maps/vt?pb=!1m5!1m4!1i17!2i97797!3i55186!4i256!2m3!1e0!2sm!3i806573434!2m3!1e2!2sspotlit!5i1!3m13!2sen-US!3sUS!5e289!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!4e0!5m1!1e3!23i47083502!27m15!299174093m14!14m13!1m8!1m2!1y4172203614558482503!2y1781487830557283008!2s%2Fg%2F1tgfbsf9!4m2!1x273282491!2x886122624!15sgcid%3Ahotel!2b0!6b0!8b0!9b0&key=AIzaSyCmL18misQw9KdwqGaw3zHkitj8vG6QF2Y&token=21200",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://www.google.com/maps/vt?pb=!1m5!1m4!1i17!2i97797!3i55185!4i256!2m3!1e0!2sm!3i806573434!2m3!1e2!2sspotlit!5i1!3m13!2sen-US!3sUS!5e289!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!4e0!5m1!1e3!23i47083502!27m15!299174093m14!14m13!1m8!1m2!1y4172203614558482503!2y1781487830557283008!2s%2Fg%2F1tgfbsf9!4m2!1x273282491!2x886122624!15sgcid%3Ahotel!2b0!6b0!8b0!9b0&key=AIzaSyCmL18misQw9KdwqGaw3zHkitj8vG6QF2Y&token=61732",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://www.google.com/maps/vt?pb=!1m5!1m4!1i17!2i97801!3i55185!4i256!2m3!1e0!2sm!3i806573344!2m3!1e2!2sspotlit!5i1!3m13!2sen-US!3sUS!5e289!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!4e0!5m1!1e3!23i47083502!27m15!299174093m14!14m13!1m8!1m2!1y4172203614558482503!2y1781487830557283008!2s%2Fg%2F1tgfbsf9!4m2!1x273282491!2x886122624!15sgcid%3Ahotel!2b0!6b0!8b0!9b0&key=AIzaSyCmL18misQw9KdwqGaw3zHkitj8vG6QF2Y&token=16904",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://www.google.com/maps/vt?pb=!1m5!1m4!1i17!2i97801!3i55186!4i256!2m3!1e0!2sm!3i806573344!2m3!1e2!2sspotlit!5i1!3m13!2sen-US!3sUS!5e289!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!4e0!5m1!1e3!23i47083502!27m15!299174093m14!14m13!1m8!1m2!1y4172203614558482503!2y1781487830557283008!2s%2Fg%2F1tgfbsf9!4m2!1x273282491!2x886122624!15sgcid%3Ahotel!2b0!6b0!8b0!9b0&key=AIzaSyCmL18misQw9KdwqGaw3zHkitj8vG6QF2Y&token=107443",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://www.google.com/maps/vt?pb=!1m5!1m4!1i17!2i97796!3i55186!4i256!2m3!1e0!2sm!3i806573434!2m3!1e2!2sspotlit!5i1!3m13!2sen-US!3sUS!5e289!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!4e0!5m1!1e3!23i47083502!27m15!299174093m14!14m13!1m8!1m2!1y4172203614558482503!2y1781487830557283008!2s%2Fg%2F1tgfbsf9!4m2!1x273282491!2x886122624!15sgcid%3Ahotel!2b0!6b0!8b0!9b0&key=AIzaSyCmL18misQw9KdwqGaw3zHkitj8vG6QF2Y&token=123728",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://www.google.com/maps/vt?pb=!1m5!1m4!1i17!2i97796!3i55185!4i256!2m3!1e0!2sm!3i806573434!2m3!1e2!2sspotlit!5i1!3m13!2sen-US!3sUS!5e289!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!4e0!5m1!1e3!23i47083502!27m15!299174093m14!14m13!1m8!1m2!1y4172203614558482503!2y1781487830557283008!2s%2Fg%2F1tgfbsf9!4m2!1x273282491!2x886122624!15sgcid%3Ahotel!2b0!6b0!8b0!9b0&key=AIzaSyCmL18misQw9KdwqGaw3zHkitj8vG6QF2Y&token=33189",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://www.google.com/maps/vt?pb=!1m4!1m3!1i17!2i97796!3i55185!1m4!1m3!1i17!2i97797!3i55185!1m4!1m3!1i17!2i97796!3i55186!1m4!1m3!1i17!2i97797!3i55186!1m4!1m3!1i17!2i97798!3i55185!1m4!1m3!1i17!2i97799!3i55185!1m4!1m3!1i17!2i97798!3i55186!1m4!1m3!1i17!2i97799!3i55186!1m4!1m3!1i17!2i97800!3i55185!1m4!1m3!1i17!2i97801!3i55185!1m4!1m3!1i17!2i97800!3i55186!1m4!1m3!1i17!2i97801!3i55186!2m3!1e0!2sm!3i806573434!2m3!1e2!2sspotlit!5i1!3m13!2sen-US!3sUS!5e289!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!4e3!12m2!5b1!6b1!27m15!299174093m14!14m13!1m8!1m2!1y4172203614558482503!2y1781487830557283008!2s%2Fg%2F1tgfbsf9!4m2!1x273282491!2x886122624!15sgcid%3Ahotel!2b0!6b0!8b0!9b0&key=AIzaSyCmL18misQw9KdwqGaw3zHkitj8vG6QF2Y&token=29607",
+      "failure": "net::ERR_ABORTED"
+    }
+  ]
+}

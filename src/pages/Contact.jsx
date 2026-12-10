@@ -26,6 +26,18 @@ export default function Contact() {
 
   const handleSubmit = async (e) => {
     e.preventDefault()
+    if (!formData.name.trim() || !formData.email.trim() || !formData.message.trim()) {
+      toast.error('Please fill in your name, email, and message.')
+      return
+    }
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(formData.email.trim())) {
+      toast.error('Please enter a valid email address.')
+      return
+    }
+    if (formData.phone.trim() && !/^[+\d\s()-]{7,20}$/.test(formData.phone.trim())) {
+      toast.error('Please enter a valid phone number.')
+      return
+    }
     setLoading(true)
 
     const result = await submitToWeb3Forms(
@@ -73,7 +85,7 @@ export default function Contact() {
               <div className="flex items-start gap-3">
                 <MapPin size={18} className="text-champagne shrink-0 mt-0.5" />
                 <div>
-                  <span className="font-medium text-ivory">Resort Address</span>
+                  <span className="font-medium text-ivory">Hotel Address</span>
                   <p className="text-ivory/60 mt-0.5">{siteConfig.address}</p>
                 </div>
               </div>
@@ -175,9 +187,11 @@ export default function Contact() {
                   </div>
 
                   <div>
-                    <label className="text-xs text-ivory/70 mb-1 block">Subject</label>
+                    <label htmlFor="contact-subject" className="text-xs text-ivory/75 mb-1 block">Subject</label>
                     <select
+                      id="contact-subject"
                       name="subject"
+                      aria-label="Inquiry Subject"
                       value={formData.subject}
                       onChange={handleChange}
                       className="w-full rounded-xl border border-ivory/15 bg-obsidian px-3.5 py-3 text-xs text-ivory focus:border-champagne focus:outline-none"
@@ -232,7 +246,7 @@ export default function Contact() {
                 <span className="text-[11px] uppercase tracking-[0.22em] text-champagne">Google Maps</span>
                 <h3 className="font-display text-2xl text-ivory">M.G. Marg, Gangtok Location</h3>
               </div>
-              <span className="text-xs text-ivory/60">{siteConfig.address}</span>
+              <span className="text-xs text-ivory/75">{siteConfig.address}</span>
             </div>
             <div className="overflow-hidden rounded-2xl border border-ivory/10 h-72 sm:h-96">
               <iframe

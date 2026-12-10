@@ -3,8 +3,7 @@ import { createBrowserRouter, RouterProvider, Navigate } from 'react-router-dom'
 import { AnimatePresence } from 'framer-motion'
 import RootLayout from '../layouts/RootLayout'
 import Loader from '../components/ui/Loader'
-
-const Home = lazy(() => import('../pages/Home'))
+import Home from '../pages/Home'
 const About = lazy(() => import('../pages/About'))
 const Rooms = lazy(() => import('../pages/Rooms'))
 const RoomDetail = lazy(() => import('../pages/RoomDetail'))
@@ -28,13 +27,21 @@ const router = createBrowserRouter([
   {
     element: <RootLayout />,
     children: [
-      { path: '/', element: withSuspense(Home) },
+      { path: '/', element: <Home /> },
       { path: '/about', element: withSuspense(About) },
       { path: '/rooms', element: withSuspense(Rooms) },
       { path: '/rooms/:slug', element: withSuspense(RoomDetail) },
       { path: '/travel', element: withSuspense(Travel) },
       { path: '/travel/:slug', element: withSuspense(TravelDetail) },
-      { path: '/live-conditions', element: withSuspense(LiveConditions) },
+      {
+        path: '/live-conditions',
+        element:
+          import.meta.env.VITE_ENABLE_LIVE_CONDITIONS === 'true' ? (
+            withSuspense(LiveConditions)
+          ) : (
+            <Navigate to="/" replace />
+          ),
+      },
       { path: '/gallery', element: withSuspense(Gallery) },
       { path: '/contact', element: withSuspense(Contact) },
       { path: '/booking', element: withSuspense(Contact) },

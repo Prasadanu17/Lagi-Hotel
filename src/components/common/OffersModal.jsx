@@ -1,5 +1,5 @@
 import { motion, AnimatePresence } from 'framer-motion'
-import { X, Check, Calendar, ArrowRight } from 'lucide-react'
+import { X, Check, Calendar } from 'lucide-react'
 
 export default function OffersModal({ isOpen, onClose, offer, onBookOffer }) {
   if (!isOpen || !offer) return null

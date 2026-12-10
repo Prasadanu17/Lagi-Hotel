@@ -1,7 +1,7 @@
 export const EASE_OUT_LUX = [0.22, 1, 0.36, 1]
 
-export const VIEWPORT_ONCE = { once: true, amount: 0.22 }
-export const VIEWPORT_REPLAY = { once: false, amount: 0.22 }
+export const VIEWPORT_ONCE = { once: true, amount: 0.05 }
+export const VIEWPORT_REPLAY = { once: true, amount: 0.05 }
 
 export const fadeUp = {
   hidden: { opacity: 0, y: 40 },

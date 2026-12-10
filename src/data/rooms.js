@@ -1,3 +1,7 @@
+/**
+ * TEMPORARY PREVIEW CONTENT — Awaiting official Hotel Golden Pagoda
+ * room categories, descriptions, facilities, and photography from client.
+ */
 export const ROOMS = [
   {
     slug: 'deluxe-coastal-room',

@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import { Helmet } from 'react-helmet-async'
 import { motion } from 'framer-motion'
-import { Check, Calendar, Tag, ArrowRight } from 'lucide-react'
+import { Check, ArrowRight } from 'lucide-react'
 import PageTransition from '../components/layout/PageTransition'
 import LazyImage from '../components/ui/LazyImage'
 import BookingFormModal from '../components/booking/BookingFormModal'

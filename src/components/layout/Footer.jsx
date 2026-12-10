@@ -16,13 +16,13 @@ export default function Footer() {
               {siteConfig.description}
             </p>
             <div className="flex items-center gap-3 mt-2 text-[#F5EBDD]">
-              <a href={siteConfig.social.instagram} target="_blank" rel="noreferrer" className="hover:text-white">
+              <a href={siteConfig.social.instagram} target="_blank" rel="noreferrer" aria-label="Hotel Golden Pagoda on Instagram" className="hover:text-white">
                 <Instagram size={18} />
               </a>
-              <a href={siteConfig.social.facebook} target="_blank" rel="noreferrer" className="hover:text-white">
+              <a href={siteConfig.social.facebook} target="_blank" rel="noreferrer" aria-label="Hotel Golden Pagoda on Facebook" className="hover:text-white">
                 <Facebook size={18} />
               </a>
-              <a href={siteConfig.social.twitter} target="_blank" rel="noreferrer" className="hover:text-white">
+              <a href={siteConfig.social.twitter} target="_blank" rel="noreferrer" aria-label="Hotel Golden Pagoda on Twitter" className="hover:text-white">
                 <Twitter size={18} />
               </a>
             </div>
@@ -30,26 +30,31 @@ export default function Footer() {
 
           {/* Quick Links */}
           <div>
-            <h4 className="font-display text-base text-[#FAF7F2] uppercase tracking-wider mb-4">Quick Navigation</h4>
+            <h3 className="font-display text-base text-[#FAF7F2] uppercase tracking-wider mb-4">Quick Navigation</h3>
             <ul className="flex flex-col gap-2.5 text-xs text-[#FAF7F2]/80">
-              {['About Us', 'Accommodation', 'Facilities', 'Dining Venues', 'Offers & Packages', 'Travel Guide', 'Photo Gallery', 'FAQ'].map(
-                (item) => {
-                  const slug = item === 'About Us' ? '/about' : item === 'Dining Venues' ? '/dining' : item === 'Offers & Packages' ? '/offers' : item === 'Travel Guide' ? '/travel' : item === 'Photo Gallery' ? '/gallery' : `/${item.toLowerCase().replace(/ /g, '')}`
-                  return (
-                    <li key={item}>
-                      <Link to={slug} className="hover:text-[#F5EBDD] hover:underline transition-colors">
-                        {item}
-                      </Link>
-                    </li>
-                  )
-                }
-              )}
+              {[
+                { label: 'Home', to: '/' },
+                { label: 'About Us', to: '/about' },
+                { label: 'Rooms & Suites', to: '/rooms' },
+                { label: 'Explore Sikkim', to: '/travel' },
+                { label: 'Photo Gallery', to: '/gallery' },
+                ...(import.meta.env.VITE_ENABLE_LIVE_CONDITIONS === 'true'
+                  ? [{ label: 'Live Weather & Roads', to: '/live-conditions' }]
+                  : []),
+                { label: 'Contact & Privacy Policy', to: '/contact' },
+              ].map((item) => (
+                <li key={item.label}>
+                  <Link to={item.to} className="hover:text-[#F5EBDD] hover:underline transition-colors">
+                    {item.label}
+                  </Link>
+                </li>
+              ))}
             </ul>
           </div>
 
           {/* Suites & Experiences */}
           <div>
-            <h4 className="font-display text-base text-[#FAF7F2] uppercase tracking-wider mb-4">Luxury Suites</h4>
+            <h3 className="font-display text-base text-[#FAF7F2] uppercase tracking-wider mb-4">Luxury Suites</h3>
             <ul className="flex flex-col gap-2.5 text-xs text-[#FAF7F2]/80">
               <li>
                 <Link to="/rooms/deluxe-coastal-room" className="hover:text-[#F5EBDD] hover:underline transition-colors">
@@ -81,7 +86,7 @@ export default function Footer() {
 
           {/* Contact Details */}
           <div className="flex flex-col gap-3">
-            <h4 className="font-display text-base text-[#FAF7F2] uppercase tracking-wider mb-2">Concierge & Contact</h4>
+            <h3 className="font-display text-base text-[#FAF7F2] uppercase tracking-wider mb-2">Concierge &amp; Contact</h3>
             <p className="text-xs text-[#FAF7F2]/80 flex items-start gap-2">
               <MapPin size={16} className="text-[#F5EBDD] shrink-0 mt-0.5" />
               <span>{siteConfig.address}</span>
@@ -119,9 +124,10 @@ export default function Footer() {
             .
           </p>
           <div className="flex flex-wrap gap-6">
-            <Link to="/live-conditions" className="hover:text-white">Live Weather &amp; Roads</Link>
+            {import.meta.env.VITE_ENABLE_LIVE_CONDITIONS === 'true' && (
+              <Link to="/live-conditions" className="hover:text-white">Live Weather &amp; Roads</Link>
+            )}
             <Link to="/contact#privacy-policy" className="hover:text-white">Privacy Policy</Link>
-            <Link to="/faq" className="hover:text-white">Terms of Service</Link>
             <Link to="/contact" className="hover:text-white">Concierge Support</Link>
           </div>
         </div>

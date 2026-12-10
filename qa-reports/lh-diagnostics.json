@@ -1,0 +1,3640 @@
+{
+  "mobile:/": {
+    "first-contentful-paint": {
+      "score": 0.7,
+      "title": "First Contentful Paint",
+      "displayValue": "2.4 s",
+      "items": []
+    },
+    "largest-contentful-paint": {
+      "score": 0.08,
+      "title": "Largest Contentful Paint",
+      "displayValue": "6.6 s",
+      "items": []
+    },
+    "total-blocking-time": {
+      "score": 0.74,
+      "title": "Total Blocking Time",
+      "displayValue": "340 ms",
+      "items": []
+    },
+    "max-potential-fid": {
+      "score": 0.4,
+      "title": "Max Potential First Input Delay",
+      "displayValue": "280 ms",
+      "items": []
+    },
+    "interactive": {
+      "score": 0.55,
+      "title": "Time to Interactive",
+      "displayValue": "6.8 s",
+      "items": []
+    },
+    "mainthread-work-breakdown": {
+      "score": 0,
+      "title": "Minimize main-thread work",
+      "displayValue": "3.5 s",
+      "items": [
+        {
+          "group": "styleLayout",
+          "groupLabel": "Style & Layout",
+          "duration": 1315.2839999999997
+        },
+        {
+          "group": "other",
+          "groupLabel": "Other",
+          "duration": 984.8599999999998
+        },
+        {
+          "group": "scriptEvaluation",
+          "groupLabel": "Script Evaluation",
+          "duration": 907.8039999999966
+        },
+        {
+          "group": "paintCompositeRender",
+          "groupLabel": "Rendering",
+          "duration": 256.73599999999357
+        },
+        {
+          "group": "parseHTML",
+          "groupLabel": "Parse HTML & CSS",
+          "duration": 47.604
+        }
+      ]
+    },
+    "color-contrast": {
+      "score": 0,
+      "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+      "displayValue": "",
+      "items": [
+        {
+          "node": {
+            "type": "node",
+            "lhId": "2-0-SPAN",
+            "path": "1,HTML,1,BODY,0,DIV,0,DIV,3,MAIN,0,DIV,3,SECTION,1,DIV,0,ARTICLE,1,DIV,0,DIV,0,DIV,1,SPAN,2,SPAN",
+            "selector": "div > div.flex > span.text-xs > span.text-ivory/40",
+            "boundingRect": {
+              "top": 2546,
+              "bottom": 2562,
+              "left": 350,
+              "right": 371,
+              "width": 21,
+              "height": 16
+            },
+            "snippet": "<span class=\"text-ivory/40 font-normal\">",
+            "nodeLabel": "(34)",
+            "explanation": "Fix any of the following:\n  Element has insufficient color contrast of 2.23 (foreground color: #a9a198, background color: #f7efe3, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+          },
+          "subItems": {
+            "type": "subitems",
+            "items": [
+              {
+                "relatedNode": {
+                  "type": "node",
+                  "lhId": "2-1-ARTICLE",
+                  "path": "1,HTML,1,BODY,0,DIV,0,DIV,3,MAIN,0,DIV,3,SECTION,1,DIV,0,ARTICLE",
+                  "selector": "div > section.container-lux > div.grid > article.group",
+                  "boundingRect": {
+                    "top": 2233,
+                    "bottom": 2874,
+                    "left": 16,
+                    "right": 396,
+                    "width": 380,
+                    "height": 641
+                  },
+                  "snippet": "<article class=\"group relative flex flex-col overflow-hidden rounded-3xl border border-ivo…\">",
+                  "nodeLabel": "DELUXE\nBreakfast Included\n48 m²\n2 Adults\nKING BED\n★ 4.8\n(34)\nDeluxe Coastal Roo…"
+                }
+              },
+              {
+                "relatedNode": {
+                  "type": "node",
+                  "lhId": "2-2-DIV",
+                  "path": "1,HTML,1,BODY,0,DIV,0,DIV",
+                  "selector": "body > div#root > div.relative",
+                  "boundingRect": {
+                    "top": 0,
+                    "bottom": 11562,
+                    "left": 0,
+                    "right": 412,
+                    "width": 412,
+                    "height": 11562
+                  },
+                  "snippet": "<div class=\"relative flex min-h-screen flex-col bg-obsidian text-ivory\">",
+                  "nodeLabel": "Hotel Golden Pagoda\nM.G. MARG, GANGTOK · SIKKIM\nHotel Golden Pagoda\n\nExperience…"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "node": {
+            "type": "node",
+            "lhId": "2-3-P",
+            "path": "1,HTML,1,BODY,0,DIV,0,DIV,3,MAIN,0,DIV,3,SECTION,1,DIV,0,ARTICLE,1,DIV,0,DIV,2,P",
+            "selector": "article.group > div.flex > div > p.mt-3",
+            "boundingRect": {
+              "top": 2610,
+              "bottom": 2649,
+              "left": 41,
+              "right": 371,
+              "width": 330,
+              "height": 39
+            },
+            "snippet": "<p class=\"mt-3 text-xs sm:text-sm leading-relaxed text-ivory/65 line-clamp-2\">",
+            "nodeLabel": "Generous natural light, a private teak balcony overlooking the palms, and handc…",
+            "explanation": "Fix any of the following:\n  Element has insufficient color contrast of 4.26 (foreground color: #787069, background color: #f7efe3, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+          },
+          "subItems": {
+            "type": "subitems",
+            "items": [
+              {
+                "relatedNode": {
+                  "type": "node",
+                  "lhId": "2-1-ARTICLE",
+                  "path": "1,HTML,1,BODY,0,DIV,0,DIV,3,MAIN,0,DIV,3,SECTION,1,DIV,0,ARTICLE",
+                  "selector": "div > section.container-lux > div.grid > article.group",
+                  "boundingRect": {
+                    "top": 2233,
+                    "bottom": 2874,
+                    "left": 16,
+                    "right": 396,
+                    "width": 380,
+                    "height": 641
+                  },
+                  "snippet": "<article class=\"group relative flex flex-col overflow-hidden rounded-3xl border border-ivo…\">",
+                  "nodeLabel": "DELUXE\nBreakfast Included\n48 m²\n2 Adults\nKING BED\n★ 4.8\n(34)\nDeluxe Coastal Roo…"
+                }
+              },
+              {
+                "relatedNode": {
+                  "type": "node",
+                  "lhId": "2-2-DIV",
+                  "path": "1,HTML,1,BODY,0,DIV,0,DIV",
+                  "selector": "body > div#root > div.relative",
+                  "boundingRect": {
+                    "top": 0,
+                    "bottom": 11562,
+                    "left": 0,
+                    "right": 412,
+                    "width": 412,
+                    "height": 11562
+                  },
+                  "snippet": "<div class=\"relative flex min-h-screen flex-col bg-obsidian text-ivory\">",
+                  "nodeLabel": "Hotel Golden Pagoda\nM.G. MARG, GANGTOK · SIKKIM\nHotel Golden Pagoda\n\nExperience…"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "node": {
+            "type": "node",
+            "lhId": "2-4-SPAN",
+            "path": "1,HTML,1,BODY,0,DIV,0,DIV,3,MAIN,0,DIV,3,SECTION,1,DIV,0,ARTICLE,1,DIV,1,DIV,0,DIV,0,SPAN",
+            "selector": "div.flex > div.mt-6 > div > span.text-[10px]",
+            "boundingRect": {
+              "top": 2767,
+              "bottom": 2782,
+              "left": 41,
+              "right": 121,
+              "width": 80,
+              "height": 15
+            },
+            "snippet": "<span class=\"text-[10px] uppercase tracking-wider text-ivory/50\">",
+            "nodeLabel": "STARTING FROM",
+            "explanation": "Fix any of the following:\n  Element has insufficient color contrast of 2.86 (foreground color: #958d85, background color: #f7efe3, font size: 7.5pt (10px), font weight: normal). Expected contrast ratio of 4.5:1"
+          },
+          "subItems": {
+            "type": "subitems",
+            "items": [
+              {
+                "relatedNode": {
+                  "type": "node",
+                  "lhId": "2-1-ARTICLE",
+                  "path": "1,HTML,1,BODY,0,DIV,0,DIV,3,MAIN,0,DIV,3,SECTION,1,DIV,0,ARTICLE",
+                  "selector": "div > section.container-lux > div.grid > article.group",
+                  "boundingRect": {
+                    "top": 2233,
+                    "bottom": 2874,
+                    "left": 16,
+                    "right": 396,
+                    "width": 380,
+                    "height": 641
+                  },
+                  "snippet": "<article class=\"group relative flex flex-col overflow-hidden rounded-3xl border border-ivo…\">",
+                  "nodeLabel": "DELUXE\nBreakfast Included\n48 m²\n2 Adults\nKING BED\n★ 4.8\n(34)\nDeluxe Coastal Roo…"
+                }
+              },
+              {
+                "relatedNode": {
+                  "type": "node",
+                  "lhId": "2-2-DIV",
+                  "path": "1,HTML,1,BODY,0,DIV,0,DIV",
+                  "selector": "body > div#root > div.relative",
+                  "boundingRect": {
+                    "top": 0,
+                    "bottom": 11562,
+                    "left": 0,
+                    "right": 412,
+                    "width": 412,
+                    "height": 11562
+                  },
+                  "snippet": "<div class=\"relative flex min-h-screen flex-col bg-obsidian text-ivory\">",
+                  "nodeLabel": "Hotel Golden Pagoda\nM.G. MARG, GANGTOK · SIKKIM\nHotel Golden Pagoda\n\nExperience…"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "node": {
+            "type": "node",
+            "lhId": "2-5-SPAN",
+            "path": "1,HTML,1,BODY,0,DIV,0,DIV,3,MAIN,0,DIV,3,SECTION,1,DIV,0,ARTICLE,1,DIV,1,DIV,0,DIV,1,DIV,1,SPAN",
+            "selector": "div.mt-6 > div > div.font-display > span.text-xs",
+            "boundingRect": {
+              "top": 2796,
+              "bottom": 2846,
+              "left": 41,
+              "right": 142,
+              "width": 101,
+              "height": 50
+            },
+            "snippet": "<span class=\"text-xs font-sans text-ivory/50 font-normal\">",
+            "nodeLabel": "/ night",
+            "explanation": "Fix any of the following:\n  Element has insufficient color contrast of 2.86 (foreground color: #958d85, background color: #f7efe3, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+          },
+          "subItems": {
+            "type": "subitems",
+            "items": [
+              {
+                "relatedNode": {
+                  "type": "node",
+                  "lhId": "2-1-ARTICLE",
+                  "path": "1,HTML,1,BODY,0,DIV,0,DIV,3,MAIN,0,DIV,3,SECTION,1,DIV,0,ARTICLE",
+                  "selector": "div > section.container-lux > div.grid > article.group",
+                  "boundingRect": {
+                    "top": 2233,
+                    "bottom": 2874,
+                    "left": 16,
+                    "right": 396,
+                    "width": 380,
+                    "height": 641
+                  },
+                  "snippet": "<article class=\"group relative flex flex-col overflow-hidden rounded-3xl border border-ivo…\">",
+                  "nodeLabel": "DELUXE\nBreakfast Included\n48 m²\n2 Adults\nKING BED\n★ 4.8\n(34)\nDeluxe Coastal Roo…"
+                }
+              },
+              {
+                "relatedNode": {
+                  "type": "node",
+                  "lhId": "2-2-DIV",
+                  "path": "1,HTML,1,BODY,0,DIV,0,DIV",
+                  "selector": "body > div#root > div.relative",
+                  "boundingRect": {
+                    "top": 0,
+                    "bottom": 11562,
+                    "left": 0,
+                    "right": 412,
+                    "width": 412,
+                    "height": 11562
+                  },
+                  "snippet": "<div class=\"relative flex min-h-screen flex-col bg-obsidian text-ivory\">",
+                  "nodeLabel": "Hotel Golden Pagoda\nM.G. MARG, GANGTOK · SIKKIM\nHotel Golden Pagoda\n\nExperience…"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "node": {
+            "type": "node",
+            "lhId": "2-6-SPAN",
+            "path": "1,HTML,1,BODY,0,DIV,0,DIV,3,MAIN,0,DIV,3,SECTION,1,DIV,1,ARTICLE,1,DIV,0,DIV,0,DIV,1,SPAN,2,SPAN",
+            "selector": "div > div.flex > span.text-xs > span.text-ivory/40",
+            "boundingRect": {
+              "top": 3219,
+              "bottom": 3235,
+              "left": 350,
+              "right": 371,
+              "width": 21,
+              "height": 16
+            },
+            "snippet": "<span class=\"text-ivory/40 font-normal\">",
+            "nodeLabel": "(52)",
+            "explanation": "Fix any of the following:\n  Element has insufficient color contrast of 2.23 (foreground color: #a9a198, background color: #f7efe3, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+          },
+          "subItems": {
+            "type": "subitems",
+            "items": [
+              {
+                "relatedNode": {
+                  "type": "node",
+                  "lhId": "2-7-ARTICLE",
+                  "path": "1,HTML,1,BODY,0,DIV,0,DIV,3,MAIN,0,DIV,3,SECTION,1,DIV,1,ARTICLE",
+                  "selector": "div > section.container-lux > div.grid > article.group",
+                  "boundingRect": {
+                    "top": 2906,
+                    "bottom": 3547,
+                    "left": 16,
+                    "right": 396,
+                    "width": 380,
+                    "height": 641
+                  },
+                  "snippet": "<article class=\"group relative flex flex-col overflow-hidden rounded-3xl border border-ivo…\">",
+                  "nodeLabel": "PREMIUM\nBreakfast Included\n54 m²\n2 Adults\nKING BED\n★ 4.9\n(52)\nOcean View Sanctu…"
+                }
+              },
+              {
+                "relatedNode": {
+                  "type": "node",
+                  "lhId": "2-2-DIV",
+                  "path": "1,HTML,1,BODY,0,DIV,0,DIV",
+                  "selector": "body > div#root > div.relative",
+                  "boundingRect": {
+                    "top": 0,
+                    "bottom": 11562,
+                    "left": 0,
+                    "right": 412,
+                    "width": 412,
+                    "height": 11562
+                  },
+                  "snippet": "<div class=\"relative flex min-h-screen flex-col bg-obsidian text-ivory\">",
+                  "nodeLabel": "Hotel Golden Pagoda\nM.G. MARG, GANGTOK · SIKKIM\nHotel Golden Pagoda\n\nExperience…"
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "document-title": {
+      "score": 0,
+      "title": "Document doesn't have a `<title>` element",
+      "displayValue": "",
+      "items": [
+        {
+          "node": {
+            "type": "node",
+            "lhId": "2-24-HTML",
+            "path": "1,HTML",
+            "selector": "html.lenis",
+            "boundingRect": {
+              "top": 0,
+              "bottom": 11562,
+              "left": 0,
+              "right": 412,
+              "width": 412,
+              "height": 11562
+            },
+            "snippet": "<html lang=\"en\" class=\"lenis\">",
+            "nodeLabel": "html.lenis",
+            "explanation": "Fix any of the following:\n  Document does not have a non-empty <title> element"
+          }
+        }
+      ]
+    },
+    "heading-order": {
+      "score": 0,
+      "title": "Heading elements are not in a sequentially-descending order",
+      "displayValue": "",
+      "items": [
+        {
+          "node": {
+            "type": "node",
+            "lhId": "2-25-H4",
+            "path": "1,HTML,1,BODY,0,DIV,0,DIV,3,MAIN,0,DIV,7,SECTION,1,DIV,0,DIV,1,DIV,1,DIV,0,H4",
+            "selector": "div.flex > div.mt-6 > div > h4.font-display",
+            "boundingRect": {
+              "top": 8600,
+              "bottom": 8620,
+              "left": 93,
+              "right": 156,
+              "width": 63,
+              "height": 20
+            },
+            "snippet": "<h4 class=\"font-display text-sm text-ivory\">",
+            "nodeLabel": "Ananya R.",
+            "explanation": "Fix any of the following:\n  Heading order invalid"
+          },
+          "subItems": {
+            "type": "subitems",
+            "items": [
+              {
+                "relatedNode": {
+                  "type": "node",
+                  "lhId": "2-26-H2",
+                  "path": "1,HTML,1,BODY,0,DIV,0,DIV,3,MAIN,0,DIV,7,SECTION,0,DIV,1,DIV,1,H2",
+                  "selector": "section.container-lux > div.flex > div.flex > h2.text-3xl",
+                  "boundingRect": {
+                    "top": 8310,
+                    "bottom": 8342,
+                    "left": 20,
+                    "right": 392,
+                    "width": 373,
+                    "height": 32
+                  },
+                  "snippet": "<h2 class=\"text-3xl sm:text-5xl lg:text-6xl font-normal leading-[1.08]\" style=\"opacity: 0; transform: translateY(40px);\">",
+                  "nodeLabel": "Stories From Our Residents"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "node": {
+            "type": "node",
+            "lhId": "2-27-H4",
+            "path": "1,HTML,1,BODY,0,DIV,0,DIV,4,FOOTER,0,DIV,0,DIV,1,DIV,0,H4",
+            "selector": "div.container-lux > div.grid > div > h4.font-display",
+            "boundingRect": {
+              "top": 10685,
+              "bottom": 10709,
+              "left": 16,
+              "right": 396,
+              "width": 380,
+              "height": 24
+            },
+            "snippet": "<h4 class=\"font-display text-base text-[#FAF7F2] uppercase tracking-wider mb-4\">",
+            "nodeLabel": "QUICK NAVIGATION",
+            "explanation": "Fix any of the following:\n  Heading order invalid"
+          },
+          "subItems": {
+            "type": "subitems",
+            "items": [
+              {
+                "relatedNode": {
+                  "type": "node",
+                  "lhId": "2-28-H2",
+                  "path": "1,HTML,1,BODY,0,DIV,0,DIV,3,MAIN,0,DIV,9,SECTION,1,DIV,0,DIV,0,DIV,1,H2",
+                  "selector": "div.mx-auto > div.flex > div > h2.mt-1",
+                  "boundingRect": {
+                    "top": 10160,
+                    "bottom": 10192,
+                    "left": 41,
+                    "right": 371,
+                    "width": 330,
+                    "height": 32
+                  },
+                  "snippet": "<h2 class=\"mt-1 font-display text-2xl sm:text-3xl text-ivory\">",
+                  "nodeLabel": "Stories & Moments"
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "link-name": {
+      "score": 0,
+      "title": "Links do not have a discernible name",
+      "displayValue": "",
+      "items": [
+        {
+          "node": {
+            "type": "node",
+            "lhId": "2-29-A",
+            "path": "1,HTML,1,BODY,0,DIV,0,DIV,4,FOOTER,0,DIV,0,DIV,0,DIV,2,DIV,0,A",
+            "selector": "div.grid > div.flex > div.flex > a.hover:text-white",
+            "boundingRect": {
+              "top": 10619,
+              "bottom": 10637,
+              "left": 16,
+              "right": 34,
+              "width": 18,
+              "height": 18
+            },
+            "snippet": "<a href=\"https://instagram.com\" target=\"_blank\" rel=\"noreferrer\" class=\"hover:text-white\">",
+            "nodeLabel": "div.grid > div.flex > div.flex > a.hover:text-white",
+            "explanation": "Fix all of the following:\n  Element is in tab order and does not have accessible text\n\nFix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+          }
+        },
+        {
+          "node": {
+            "type": "node",
+            "lhId": "2-30-A",
+            "path": "1,HTML,1,BODY,0,DIV,0,DIV,4,FOOTER,0,DIV,0,DIV,0,DIV,2,DIV,1,A",
+            "selector": "div.grid > div.flex > div.flex > a.hover:text-white",
+            "boundingRect": {
+              "top": 10619,
+              "bottom": 10637,
+              "left": 46,
+              "right": 64,
+              "width": 18,
+              "height": 18
+            },
+            "snippet": "<a href=\"https://facebook.com\" target=\"_blank\" rel=\"noreferrer\" class=\"hover:text-white\">",
+            "nodeLabel": "div.grid > div.flex > div.flex > a.hover:text-white",
+            "explanation": "Fix all of the following:\n  Element is in tab order and does not have accessible text\n\nFix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+          }
+        },
+        {
+          "node": {
+            "type": "node",
+            "lhId": "2-31-A",
+            "path": "1,HTML,1,BODY,0,DIV,0,DIV,4,FOOTER,0,DIV,0,DIV,0,DIV,2,DIV,2,A",
+            "selector": "div.grid > div.flex > div.flex > a.hover:text-white",
+            "boundingRect": {
+              "top": 10619,
+              "bottom": 10637,
+              "left": 76,
+              "right": 94,
+              "width": 18,
+              "height": 18
+            },
+            "snippet": "<a href=\"https://twitter.com\" target=\"_blank\" rel=\"noreferrer\" class=\"hover:text-white\">",
+            "nodeLabel": "div.grid > div.flex > div.flex > a.hover:text-white",
+            "explanation": "Fix all of the following:\n  Element is in tab order and does not have accessible text\n\nFix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+          }
+        }
+      ]
+    },
+    "target-size": {
+      "score": 0,
+      "title": "Touch targets do not have sufficient size or spacing.",
+      "displayValue": "",
+      "items": [
+        {
+          "node": {
+            "type": "node",
+            "lhId": "2-32-BUTTON",
+            "path": "1,HTML,1,BODY,0,DIV,0,DIV,3,MAIN,0,DIV,0,SECTION,4,DIV,2,DIV,1,DIV,1,BUTTON",
+            "selector": "div.relative > div.mt-5 > div.flex > button.h-1.5",
+            "boundingRect": {
+              "top": 717,
+              "bottom": 723,
+              "left": 204,
+              "right": 212,
+              "width": 8,
+              "height": 6
+            },
+            "snippet": "<button type=\"button\" aria-label=\"Go to slide 2\" class=\"h-1.5 rounded-full transition-all duration-300 w-2 bg-white/40 hover:bg-wh…\">",
+            "nodeLabel": "Go to slide 2",
+            "explanation": "Fix any of the following:\n  Target has insufficient size (8px by 6px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 8px instead of at least 24px."
+          },
+          "subItems": {
+            "type": "subitems",
+            "items": [
+              {
+                "relatedNode": {
+                  "type": "node",
+                  "lhId": "2-33-BUTTON",
+                  "path": "1,HTML,1,BODY,0,DIV,0,DIV,3,MAIN,0,DIV,0,SECTION,4,DIV,2,DIV,1,DIV,2,BUTTON",
+                  "selector": "div.relative > div.mt-5 > div.flex > button.h-1.5",
+                  "boundingRect": {
+                    "top": 717,
+                    "bottom": 723,
+                    "left": 220,
+                    "right": 228,
+                    "width": 8,
+                    "height": 6
+                  },
+                  "snippet": "<button type=\"button\" aria-label=\"Go to slide 3\" class=\"h-1.5 rounded-full transition-all duration-300 w-2 bg-white/40 hover:bg-wh…\">",
+                  "nodeLabel": "Go to slide 3"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "node": {
+            "type": "node",
+            "lhId": "2-33-BUTTON",
+            "path": "1,HTML,1,BODY,0,DIV,0,DIV,3,MAIN,0,DIV,0,SECTION,4,DIV,2,DIV,1,DIV,2,BUTTON",
+            "selector": "div.relative > div.mt-5 > div.flex > button.h-1.5",
+            "boundingRect": {
+              "top": 717,
+              "bottom": 723,
+              "left": 220,
+              "right": 228,
+              "width": 8,
+              "height": 6
+            },
+            "snippet": "<button type=\"button\" aria-label=\"Go to slide 3\" class=\"h-1.5 rounded-full transition-all duration-300 w-2 bg-white/40 hover:bg-wh…\">",
+            "nodeLabel": "Go to slide 3",
+            "explanation": "Fix any of the following:\n  Target has insufficient size (8px by 6px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 8px instead of at least 24px."
+          },
+          "subItems": {
+            "type": "subitems",
+            "items": [
+              {
+                "relatedNode": {
+                  "type": "node",
+                  "lhId": "2-32-BUTTON",
+                  "path": "1,HTML,1,BODY,0,DIV,0,DIV,3,MAIN,0,DIV,0,SECTION,4,DIV,2,DIV,1,DIV,1,BUTTON",
+                  "selector": "div.relative > div.mt-5 > div.flex > button.h-1.5",
+                  "boundingRect": {
+                    "top": 717,
+                    "bottom": 723,
+                    "left": 204,
+                    "right": 212,
+                    "width": 8,
+                    "height": 6
+                  },
+                  "snippet": "<button type=\"button\" aria-label=\"Go to slide 2\" class=\"h-1.5 rounded-full transition-all duration-300 w-2 bg-white/40 hover:bg-wh…\">",
+                  "nodeLabel": "Go to slide 2"
+                }
+              },
+              {
+                "relatedNode": {
+                  "type": "node",
+                  "lhId": "2-34-BUTTON",
+                  "path": "1,HTML,1,BODY,0,DIV,0,DIV,3,MAIN,0,DIV,0,SECTION,4,DIV,2,DIV,1,DIV,3,BUTTON",
+                  "selector": "div.relative > div.mt-5 > div.flex > button.h-1.5",
+                  "boundingRect": {
+                    "top": 717,
+                    "bottom": 723,
+                    "left": 236,
+                    "right": 244,
+                    "width": 8,
+                    "height": 6
+                  },
+                  "snippet": "<button type=\"button\" aria-label=\"Go to slide 4\" class=\"h-1.5 rounded-full transition-all duration-300 w-2 bg-white/40 hover:bg-wh…\">",
+                  "nodeLabel": "Go to slide 4"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "node": {
+            "type": "node",
+            "lhId": "2-34-BUTTON",
+            "path": "1,HTML,1,BODY,0,DIV,0,DIV,3,MAIN,0,DIV,0,SECTION,4,DIV,2,DIV,1,DIV,3,BUTTON",
+            "selector": "div.relative > div.mt-5 > div.flex > button.h-1.5",
+            "boundingRect": {
+              "top": 717,
+              "bottom": 723,
+              "left": 236,
+              "right": 244,
+              "width": 8,
+              "height": 6
+            },
+            "snippet": "<button type=\"button\" aria-label=\"Go to slide 4\" class=\"h-1.5 rounded-full transition-all duration-300 w-2 bg-white/40 hover:bg-wh…\">",
+            "nodeLabel": "Go to slide 4",
+            "explanation": "Fix any of the following:\n  Target has insufficient size (8px by 6px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 8px instead of at least 24px."
+          },
+          "subItems": {
+            "type": "subitems",
+            "items": [
+              {
+                "relatedNode": {
+                  "type": "node",
+                  "lhId": "2-33-BUTTON",
+                  "path": "1,HTML,1,BODY,0,DIV,0,DIV,3,MAIN,0,DIV,0,SECTION,4,DIV,2,DIV,1,DIV,2,BUTTON",
+                  "selector": "div.relative > div.mt-5 > div.flex > button.h-1.5",
+                  "boundingRect": {
+                    "top": 717,
+                    "bottom": 723,
+                    "left": 220,
+                    "right": 228,
+                    "width": 8,
+                    "height": 6
+                  },
+                  "snippet": "<button type=\"button\" aria-label=\"Go to slide 3\" class=\"h-1.5 rounded-full transition-all duration-300 w-2 bg-white/40 hover:bg-wh…\">",
+                  "nodeLabel": "Go to slide 3"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "node": {
+            "type": "node",
+            "lhId": "2-35-BUTTON",
+            "path": "1,HTML,1,BODY,0,DIV,0,DIV,3,MAIN,0,DIV,1,SECTION,0,DIV,0,DIV,1,DIV,1,DIV,0,DIV,1,BUTTON",
+            "selector": "div.col-span-12 > div.mt-4 > div.flex > button.h-2",
+            "boundingRect": {
+              "top": 1352,
+              "bottom": 1360,
+              "left": 52,
+              "right": 60,
+              "width": 8,
+              "height": 8
+            },
+            "snippet": "<button type=\"button\" aria-label=\"View highlight 2\" class=\"h-2 rounded-full transition-all duration-300 w-2 bg-ivory/25 hover:bg-ivor…\">",
+            "nodeLabel": "View highlight 2",
+            "explanation": "Fix any of the following:\n  Target has insufficient size (8px by 8px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 8px instead of at least 24px."
+          },
+          "subItems": {
+            "type": "subitems",
+            "items": [
+              {
+                "relatedNode": {
+                  "type": "node",
+                  "lhId": "2-36-BUTTON",
+                  "path": "1,HTML,1,BODY,0,DIV,0,DIV,3,MAIN,0,DIV,1,SECTION,0,DIV,0,DIV,1,DIV,1,DIV,0,DIV,2,BUTTON",
+                  "selector": "div.col-span-12 > div.mt-4 > div.flex > button.h-2",
+                  "boundingRect": {
+                    "top": 1352,
+                    "bottom": 1360,
+                    "left": 68,
+                    "right": 76,
+                    "width": 8,
+                    "height": 8
+                  },
+                  "snippet": "<button type=\"button\" aria-label=\"View highlight 3\" class=\"h-2 rounded-full transition-all duration-300 w-2 bg-ivory/25 hover:bg-ivor…\">",
+                  "nodeLabel": "View highlight 3"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "node": {
+            "type": "node",
+            "lhId": "2-36-BUTTON",
+            "path": "1,HTML,1,BODY,0,DIV,0,DIV,3,MAIN,0,DIV,1,SECTION,0,DIV,0,DIV,1,DIV,1,DIV,0,DIV,2,BUTTON",
+            "selector": "div.col-span-12 > div.mt-4 > div.flex > button.h-2",
+            "boundingRect": {
+              "top": 1352,
+              "bottom": 1360,
+              "left": 68,
+              "right": 76,
+              "width": 8,
+              "height": 8
+            },
+            "snippet": "<button type=\"button\" aria-label=\"View highlight 3\" class=\"h-2 rounded-full transition-all duration-300 w-2 bg-ivory/25 hover:bg-ivor…\">",
+            "nodeLabel": "View highlight 3",
+            "explanation": "Fix any of the following:\n  Target has insufficient size (8px by 8px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 8px instead of at least 24px."
+          },
+          "subItems": {
+            "type": "subitems",
+            "items": [
+              {
+                "relatedNode": {
+                  "type": "node",
+                  "lhId": "2-35-BUTTON",
+                  "path": "1,HTML,1,BODY,0,DIV,0,DIV,3,MAIN,0,DIV,1,SECTION,0,DIV,0,DIV,1,DIV,1,DIV,0,DIV,1,BUTTON",
+                  "selector": "div.col-span-12 > div.mt-4 > div.flex > button.h-2",
+                  "boundingRect": {
+                    "top": 1352,
+                    "bottom": 1360,
+                    "left": 52,
+                    "right": 60,
+                    "width": 8,
+                    "height": 8
+                  },
+                  "snippet": "<button type=\"button\" aria-label=\"View highlight 2\" class=\"h-2 rounded-full transition-all duration-300 w-2 bg-ivory/25 hover:bg-ivor…\">",
+                  "nodeLabel": "View highlight 2"
+                }
+              },
+              {
+                "relatedNode": {
+                  "type": "node",
+                  "lhId": "2-37-BUTTON",
+                  "path": "1,HTML,1,BODY,0,DIV,0,DIV,3,MAIN,0,DIV,1,SECTION,0,DIV,0,DIV,1,DIV,1,DIV,0,DIV,3,BUTTON",
+                  "selector": "div.col-span-12 > div.mt-4 > div.flex > button.h-2",
+                  "boundingRect": {
+                    "top": 1352,
+                    "bottom": 1360,
+                    "left": 84,
+                    "right": 92,
+                    "width": 8,
+                    "height": 8
+                  },
+                  "snippet": "<button type=\"button\" aria-label=\"View highlight 4\" class=\"h-2 rounded-full transition-all duration-300 w-2 bg-ivory/25 hover:bg-ivor…\">",
+                  "nodeLabel": "View highlight 4"
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "unused-javascript": {
+      "score": 0,
+      "title": "Reduce unused JavaScript",
+      "displayValue": "Est savings of 72 KiB",
+      "items": [
+        {
+          "url": "http://127.0.0.1:4175/assets/vendor-_7rr2CWs.js",
+          "totalBytes": 101428,
+          "wastedBytes": 50816,
+          "wastedPercent": 50.100069627228926
+        },
+        {
+          "url": "http://127.0.0.1:4175/assets/motion-BEq1et2G.js",
+          "totalBytes": 43456,
+          "wastedBytes": 22768,
+          "wastedPercent": 52.392659124534845
+        }
+      ]
+    },
+    "agent-accessibility-tree": {
+      "score": 0,
+      "title": "Accessibility tree is not well-formed",
+      "displayValue": "",
+      "items": [
+        {
+          "type": "list-section",
+          "title": "Failed Audits",
+          "value": {
+            "type": "table",
+            "headings": [
+              {
+                "key": "description",
+                "valueType": "text",
+                "label": "Description"
+              },
+              {
+                "key": "node",
+                "valueType": "node",
+                "label": "Failing Element"
+              }
+            ],
+            "items": [
+              {
+                "description": "Documents must have <title> element to aid in navigation",
+                "node": {
+                  "type": "node",
+                  "lhId": "2-24-HTML",
+                  "path": "1,HTML",
+                  "selector": "html.lenis",
+                  "boundingRect": {
+                    "top": 0,
+                    "bottom": 11562,
+                    "left": 0,
+                    "right": 412,
+                    "width": 412,
+                    "height": 11562
+                  },
+                  "snippet": "<html lang=\"en\" class=\"lenis\">",
+                  "nodeLabel": "html.lenis"
+                }
+              },
+              {
+                "description": "Links must have discernible text",
+                "node": {
+                  "type": "node",
+                  "lhId": "2-29-A",
+                  "path": "1,HTML,1,BODY,0,DIV,0,DIV,4,FOOTER,0,DIV,0,DIV,0,DIV,2,DIV,0,A",
+                  "selector": "div.grid > div.flex > div.flex > a.hover:text-white",
+                  "boundingRect": {
+                    "top": 10619,
+                    "bottom": 10637,
+                    "left": 16,
+                    "right": 34,
+                    "width": 18,
+                    "height": 18
+                  },
+                  "snippet": "<a href=\"https://instagram.com\" target=\"_blank\" rel=\"noreferrer\" class=\"hover:text-white\">",
+                  "nodeLabel": "div.grid > div.flex > div.flex > a.hover:text-white"
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "llms-txt": {
+      "score": 0,
+      "title": "llms.txt does not follow recommendations",
+      "displayValue": "",
+      "items": []
+    },
+    "ard-schema": {
+      "score": 0,
+      "title": "ARD manifest is invalid",
+      "displayValue": "",
+      "items": [
+        {
+          "element": "Root",
+          "issue": "Malformed JSON in manifest: SyntaxError: Unexpected token '<', \"<!doctype \"... is not valid JSON",
+          "severity": "Error"
+        }
+      ]
+    },
+    "image-delivery-insight": {
+      "score": 0,
+      "title": "Improve image delivery",
+      "displayValue": "Est savings of 826 KiB",
+      "items": [
+        {
+          "node": {
+            "type": "node",
+            "lhId": "page-0-IMG",
+            "path": "0,IMG",
+            "selector": "div.absolute > img.h-full",
+            "boundingRect": {
+              "top": 0,
+              "bottom": 0,
+              "left": 0,
+              "right": 0,
+              "width": 0,
+              "height": 0
+            },
+            "snippet": "<img alt=\"Hotel Golden Pagoda · M.G. Marg, Gangtok\" loading=\"eager\" decoding=\"async\" class=\"h-full w-full object-cover\" src=\"/assets/hotel/facade/IMG_6854.jpg\">",
+            "nodeLabel": "Hotel Golden Pagoda · M.G. Marg, Gangtok"
+          },
+          "url": "http://127.0.0.1:4175/assets/hotel/facade/IMG_6854.jpg",
+          "totalBytes": 468392,
+          "wastedBytes": 348319,
+          "subItems": {
+            "type": "subitems",
+            "items": [
+              {
+                "reason": "Using a modern image format (WebP, AVIF) or increasing the image compression could improve this image’s download size",
+                "wastedBytes": 348319
+              }
+            ]
+          }
+        },
+        {
+          "node": {
+            "type": "node",
+            "lhId": "page-1-IMG",
+            "path": "1,HTML,1,BODY,0,DIV,0,DIV,3,MAIN,0,DIV,3,SECTION,1,DIV,0,ARTICLE,0,DIV,0,DIV,0,IMG",
+            "selector": "article.group > div.relative > div.relative > img.h-full",
+            "boundingRect": {
+              "top": 2234,
+              "bottom": 2522,
+              "left": 17,
+              "right": 395,
+              "width": 378,
+              "height": 288
+            },
+            "snippet": "<img alt=\"Deluxe Coastal Room — photo 1\" loading=\"lazy\" decoding=\"async\" class=\"h-full w-full object-cover transition-all duration-700 ease-out scale-100 …\" src=\"/assets/hotel/king-large/IMG_4827.jpg\">",
+            "nodeLabel": "Deluxe Coastal Room — photo 1"
+          },
+          "url": "http://127.0.0.1:4175/assets/hotel/king-large/IMG_4827.jpg",
+          "totalBytes": 272171,
+          "wastedBytes": 223398,
+          "subItems": {
+            "type": "subitems",
+            "items": [
+              {
+                "reason": "This image file is larger than it needs to be (1575x1200) for its displayed dimensions (672x504). Use responsive images to reduce the image download size.",
+                "wastedBytes": 223398
+              }
+            ]
+          }
+        },
+        {
+          "node": {
+            "type": "node",
+            "lhId": "page-2-IMG",
+            "path": "1,HTML,1,BODY,0,DIV,0,DIV,3,MAIN,0,DIV,3,SECTION,1,DIV,2,ARTICLE,0,DIV,0,DIV,0,IMG",
+            "selector": "article.group > div.relative > div.relative > img.h-full",
+            "boundingRect": {
+              "top": 3580,
+              "bottom": 3868,
+              "left": 17,
+              "right": 395,
+              "width": 378,
+              "height": 288
+            },
+            "snippet": "<img alt=\"Heritage Luxury Suite — photo 1\" loading=\"lazy\" decoding=\"async\" class=\"h-full w-full object-cover transition-all duration-700 ease-out scale-100 …\" src=\"/assets/hotel/queen/IMG_7029.jpg\">",
+            "nodeLabel": "Heritage Luxury Suite — photo 1"
+          },
+          "url": "http://127.0.0.1:4175/assets/hotel/queen/IMG_7029.jpg",
+          "totalBytes": 221699,
+          "wastedBytes": 181971,
+          "subItems": {
+            "type": "subitems",
+            "items": [
+              {
+                "reason": "This image file is larger than it needs to be (1575x1200) for its displayed dimensions (672x504). Use responsive images to reduce the image download size.",
+                "wastedBytes": 181971
+              }
+            ]
+          }
+        },
+        {
+          "node": {
+            "type": "node",
+            "lhId": "page-3-IMG",
+            "path": "1,HTML,1,BODY,0,DIV,0,DIV,3,MAIN,0,DIV,3,SECTION,1,DIV,1,ARTICLE,0,DIV,0,DIV,0,IMG",
+            "selector": "article.group > div.relative > div.relative > img.h-full",
+            "boundingRect": {
+              "top": 2907,
+              "bottom": 3195,
+              "left": 17,
+              "right": 395,
+              "width": 378,
+              "height": 288
+            },
+            "snippet": "<img alt=\"Ocean View Sanctuary — photo 1\" loading=\"lazy\" decoding=\"async\" class=\"h-full w-full object-cover transition-all duration-700 ease-out scale-100 …\" src=\"/assets/hotel/king/IMG_6992.jpg\">",
+            "nodeLabel": "Ocean View Sanctuary — photo 1"
+          },
+          "url": "http://127.0.0.1:4175/assets/hotel/king/IMG_6992.jpg",
+          "totalBytes": 189257,
+          "wastedBytes": 92017,
+          "subItems": {
+            "type": "subitems",
+            "items": [
+              {
+                "reason": "Using a modern image format (WebP, AVIF) or increasing the image compression could improve this image’s download size",
+                "wastedBytes": 6400
+              },
+              {
+                "reason": "This image file is larger than it needs to be (1200x914) for its displayed dimensions (662x882). Use responsive images to reduce the image download size.",
+                "wastedBytes": 88613
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "lcp-discovery-insight": {
+      "score": 0,
+      "title": "LCP request discovery",
+      "displayValue": "",
+      "items": [
+        {
+          "type": "checklist",
+          "items": {
+            "priorityHinted": {
+              "label": "fetchpriority=high should be applied",
+              "value": false
+            },
+            "requestDiscoverable": {
+              "label": "Request is discoverable in initial document",
+              "value": false
+            },
+            "eagerlyLoaded": {
+              "label": "LCP resources shouldn’t use loading=lazy",
+              "value": true
+            }
+          }
+        },
+        {
+          "type": "node",
+          "lhId": "page-0-IMG",
+          "path": "0,IMG",
+          "selector": "div.absolute > img.h-full",
+          "boundingRect": {
+            "top": 0,
+            "bottom": 0,
+            "left": 0,
+            "right": 0,
+            "width": 0,
+            "height": 0
+          },
+          "snippet": "<img alt=\"Hotel Golden Pagoda · M.G. Marg, Gangtok\" loading=\"eager\" decoding=\"async\" class=\"h-full w-full object-cover\" src=\"/assets/hotel/facade/IMG_6854.jpg\">",
+          "nodeLabel": "Hotel Golden Pagoda · M.G. Marg, Gangtok"
+        }
+      ]
+    },
+    "network-dependency-tree-insight": {
+      "score": 0,
+      "title": "Network dependency tree",
+      "displayValue": "",
+      "items": [
+        {
+          "type": "list-section",
+          "value": {
+            "type": "network-tree",
+            "chains": {
+              "AD5C1EA23C3A71B372AF94E37CC9A2E6": {
+                "url": "http://127.0.0.1:4175/",
+                "navStartToEndTime": 36,
+                "transferSize": 1308,
+                "isLongest": true,
+                "children": {
+                  "25924.8": {
+                    "url": "http://127.0.0.1:4175/assets/index-Bh1PiplV.css",
+                    "navStartToEndTime": 106,
+                    "transferSize": 14026,
+                    "isLongest": true,
+                    "children": {
+                      "25924.16": {
+                        "url": "https://fonts.googleapis.com/css2?family=Allura&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Marcellus&family=Jost:wght@300;400;500;600&display=swap",
+                        "navStartToEndTime": 376,
+                        "transferSize": 1504,
+                        "isLongest": true,
+                        "children": {
+                          "25924.29": {
+                            "url": "https://fonts.gstatic.com/s/cormorantgaramond/v21/co3bmX5slCNuHLi8bLeY9MK7whWMhyjYqXtKky2F7g.woff2",
+                            "navStartToEndTime": 886,
+                            "transferSize": 37911,
+                            "isLongest": true,
+                            "children": {}
+                          },
+                          "25924.57": {
+                            "url": "https://fonts.gstatic.com/s/marcellus/v14/wEO_EBrOk8hQLDvIAF81WPoK_kgXiYvO.woff2",
+                            "navStartToEndTime": 876,
+                            "transferSize": 8776,
+                            "children": {}
+                          },
+                          "25924.58": {
+                            "url": "https://fonts.gstatic.com/s/marcellus/v14/wEO_EBrOk8hQLDvIAF81VvoK_kgXiQ.woff2",
+                            "navStartToEndTime": 822,
+                            "transferSize": 14389,
+                            "children": {}
+                          },
+                          "25924.47": {
+                            "url": "https://fonts.gstatic.com/s/jost/v20/92zatBhPNqw73oTd4jQmfxI.woff2",
+                            "navStartToEndTime": 821,
+                            "transferSize": 27130,
+                            "children": {}
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "25924.2": {
+                    "url": "http://127.0.0.1:4175/assets/index-wdYwpAqA.js",
+                    "navStartToEndTime": 113,
+                    "transferSize": 40478,
+                    "children": {}
+                  }
+                }
+              }
+            },
+            "longestChain": {
+              "duration": 886
+            }
+          }
+        },
+        {
+          "type": "list-section",
+          "title": "Preconnected origins",
+          "description": "[preconnect](https://developer.chrome.com/docs/lighthouse/performance/uses-rel-preconnect/) hints help the browser establish a connection earlier in the page load, saving time when the first request for that origin is made. The following are the origins that the page preconnected to.",
+          "value": {
+            "type": "table",
+            "headings": [
+              {
+                "key": "origin",
+                "valueType": "text",
+                "subItemsHeading": {
+                  "key": "warning"
+                },
+                "label": "Origin"
+              },
+              {
+                "key": "source",
+                "valueType": "node",
+                "label": "Source"
+              }
+            ],
+            "items": [
+              {
+                "origin": "https://fonts.googleapis.com/",
+                "source": {
+                  "type": "node",
+                  "lhId": "page-13-LINK",
+                  "path": "1,HTML,0,HEAD,12,LINK",
+                  "selector": "head > link",
+                  "boundingRect": {
+                    "top": 0,
+                    "bottom": 0,
+                    "left": 0,
+                    "right": 0,
+                    "width": 0,
+                    "height": 0
+                  },
+                  "snippet": "<link rel=\"preconnect\" href=\"https://fonts.googleapis.com\">",
+                  "nodeLabel": "head > link"
+                },
+                "subItems": {
+                  "type": "subitems",
+                  "items": [
+                    {
+                      "warning": "Unused preconnect. Check that the crossorigin attribute is used properly."
+                    }
+                  ]
+                }
+              },
+              {
+                "origin": "https://fonts.gstatic.com/",
+                "source": {
+                  "type": "node",
+                  "lhId": "page-14-LINK",
+                  "path": "1,HTML,0,HEAD,13,LINK",
+                  "selector": "head > link",
+                  "boundingRect": {
+                    "top": 0,
+                    "bottom": 0,
+                    "left": 0,
+                    "right": 0,
+                    "width": 0,
+                    "height": 0
+                  },
+                  "snippet": "<link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin=\"\">",
+                  "nodeLabel": "head > link"
+                },
+                "subItems": {
+                  "type": "subitems",
+                  "items": []
+                }
+              }
+            ]
+          }
+        },
+        {
+          "type": "list-section",
+          "title": "Preconnect candidates",
+          "description": "Add [preconnect](https://developer.chrome.com/docs/lighthouse/performance/uses-rel-preconnect/) hints to your most important origins, but try to use no more than 4",
+          "value": {
+            "type": "table",
+            "headings": [
+              {
+                "key": "origin",
+                "valueType": "text",
+                "label": "Origin"
+              },
+              {
+                "key": "wastedMs",
+                "valueType": "ms",
+                "label": "Est LCP savings"
+              }
+            ],
+            "items": [
+              {
+                "origin": "https://fonts.googleapis.com",
+                "wastedMs": 215.838
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "render-blocking-insight": {
+      "score": 0,
+      "title": "Render-blocking requests",
+      "displayValue": "Est savings of 590 ms",
+      "items": [
+        {
+          "url": "https://fonts.googleapis.com/css2?family=Allura&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Marcellus&family=Jost:wght@300;400;500;600&display=swap",
+          "totalBytes": 1504,
+          "wastedMs": 960
+        },
+        {
+          "url": "http://127.0.0.1:4175/assets/index-Bh1PiplV.css",
+          "totalBytes": 14026,
+          "wastedMs": 162
+        }
+      ]
+    }
+  },
+  "desktop:/rooms": {
+    "cumulative-layout-shift": {
+      "score": 0.26,
+      "title": "Cumulative Layout Shift",
+      "displayValue": "0.392",
+      "items": [
+        {
+          "cumulativeLayoutShiftMainFrame": 0.391888787821234,
+          "newEngineResult": {
+            "cumulativeLayoutShift": 0.391888787821234,
+            "cumulativeLayoutShiftMainFrame": 0.391888787821234
+          },
+          "newEngineResultDiffered": false
+        }
+      ]
+    },
+    "layout-shifts": {
+      "score": 0,
+      "title": "Avoid large layout shifts",
+      "displayValue": "3 layout shifts found",
+      "items": [
+        {
+          "node": {
+            "type": "node",
+            "lhId": "page-2-FOOTER",
+            "path": "1,HTML,1,BODY,0,DIV,0,DIV,4,FOOTER",
+            "selector": "body > div#root > div.relative > footer.border-t",
+            "boundingRect": {
+              "top": 3985,
+              "bottom": 4454,
+              "left": 0,
+              "right": 1342,
+              "width": 1342,
+              "height": 470
+            },
+            "snippet": "<footer class=\"border-t border-[#800020]/30 bg-[#5C1025] text-[#FAF7F2]/85 pt-20 pb-24 sm…\">",
+            "nodeLabel": "Hotel Golden Pagoda\n\nLocated on iconic M.G. Marg, Gangtok, Sikkim (East) - 7371…"
+          },
+          "score": 0.3904255319148936
+        },
+        {
+          "node": {
+            "type": "node",
+            "lhId": "page-3-H1",
+            "path": "1,HTML,1,BODY,0,DIV,0,DIV,3,MAIN,0,SECTION,2,DIV,0,DIV,0,DIV,1,H1",
+            "selector": "div.container-lux > div.grid > div.max-w-lg > h1.font-display",
+            "boundingRect": {
+              "top": 252,
+              "bottom": 317,
+              "left": 80,
+              "right": 639,
+              "width": 559,
+              "height": 65
+            },
+            "snippet": "<h1 class=\"font-display text-ivory leading-tight mt-3 text-4xl sm:text-5xl lg:text-[3…\">",
+            "nodeLabel": "Rooms & Suites"
+          },
+          "score": 0.001378724345536081,
+          "subItems": {
+            "type": "subitems",
+            "items": [
+              {
+                "extra": {
+                  "type": "url",
+                  "value": "https://fonts.gstatic.com/s/marcellus/v14/wEO_EBrOk8hQLDvIAF81VvoK_kgXiQ.woff2"
+                },
+                "cause": "Web font loaded"
+              },
+              {
+                "extra": {
+                  "type": "url",
+                  "value": "https://fonts.gstatic.com/s/jost/v20/92zatBhPNqw73oTd4jQmfxI.woff2"
+                },
+                "cause": "Web font loaded"
+              },
+              {
+                "extra": {
+                  "type": "url",
+                  "value": "https://fonts.gstatic.com/s/cormorantgaramond/v21/co3bmX5slCNuHLi8bLeY9MK7whWMhyjYqXtKky2F7g.woff2"
+                },
+                "cause": "Web font loaded"
+              }
+            ]
+          }
+        },
+        {
+          "node": {
+            "type": "node",
+            "lhId": "page-1-P",
+            "path": "1,HTML,1,BODY,0,DIV,0,DIV,3,MAIN,0,SECTION,2,DIV,0,DIV,0,DIV,0,P",
+            "selector": "div.container-lux > div.grid > div.max-w-lg > p.font-script",
+            "boundingRect": {
+              "top": 192,
+              "bottom": 240,
+              "left": 80,
+              "right": 639,
+              "width": 559,
+              "height": 48
+            },
+            "snippet": "<p class=\"font-script text-champagne leading-none text-4xl sm:text-5xl\">",
+            "nodeLabel": "Accommodations"
+          },
+          "score": 0.00008453156080429173,
+          "subItems": {
+            "type": "subitems",
+            "items": [
+              {
+                "extra": {
+                  "type": "url",
+                  "value": "https://fonts.gstatic.com/s/allura/v23/9oRPNYsQpS4zjuA_iwgWHNn7GQ.woff2"
+                },
+                "cause": "Web font loaded"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "color-contrast": {
+      "score": 0,
+      "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+      "displayValue": "",
+      "items": [
+        {
+          "node": {
+            "type": "node",
+            "lhId": "2-0-SPAN",
+            "path": "1,HTML,1,BODY,0,DIV,0,DIV,3,MAIN,1,DIV,0,SECTION,1,DIV,0,ARTICLE,1,DIV,0,DIV,0,DIV,1,SPAN,2,SPAN",
+            "selector": "div > div.flex > span.text-xs > span.text-ivory/40",
+            "boundingRect": {
+              "top": 1298,
+              "bottom": 1314,
+              "left": 403,
+              "right": 424,
+              "width": 21,
+              "height": 16
+            },
+            "snippet": "<span class=\"text-ivory/40 font-normal\">",
+            "nodeLabel": "(34)",
+            "explanation": "Fix any of the following:\n  Element has insufficient color contrast of 2.23 (foreground color: #a9a198, background color: #f7efe3, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+          },
+          "subItems": {
+            "type": "subitems",
+            "items": [
+              {
+                "relatedNode": {
+                  "type": "node",
+                  "lhId": "2-1-ARTICLE",
+                  "path": "1,HTML,1,BODY,0,DIV,0,DIV,3,MAIN,1,DIV,0,SECTION,1,DIV,0,ARTICLE",
+                  "selector": "div > section.container-lux > div.grid > article.group",
+                  "boundingRect": {
+                    "top": 949,
+                    "bottom": 1637,
+                    "left": 80,
+                    "right": 453,
+                    "width": 373,
+                    "height": 688
+                  },
+                  "snippet": "<article class=\"group relative flex flex-col overflow-hidden rounded-3xl border border-ivo…\">",
+                  "nodeLabel": "DELUXE\nBreakfast Included\n48 m²\n2 Adults\nKING BED\n★ 4.8\n(34)\nDeluxe Coastal Roo…"
+                }
+              },
+              {
+                "relatedNode": {
+                  "type": "node",
+                  "lhId": "2-2-DIV",
+                  "path": "1,HTML,1,BODY,0,DIV,0,DIV",
+                  "selector": "body > div#root > div.relative",
+                  "boundingRect": {
+                    "top": 0,
+                    "bottom": 4454,
+                    "left": 0,
+                    "right": 1342,
+                    "width": 1342,
+                    "height": 4454
+                  },
+                  "snippet": "<div class=\"relative flex min-h-screen flex-col bg-obsidian text-ivory\">",
+                  "nodeLabel": "Hotel Golden Pagoda\nHOME\nABOUT\nROOMS\nTRAVEL\nGALLERY\nCONTACT\nBOOK NOW\n\nAccommoda…"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "node": {
+            "type": "node",
+            "lhId": "2-3-P",
+            "path": "1,HTML,1,BODY,0,DIV,0,DIV,3,MAIN,1,DIV,0,SECTION,1,DIV,0,ARTICLE,1,DIV,0,DIV,2,P",
+            "selector": "article.group > div.flex > div > p.mt-3",
+            "boundingRect": {
+              "top": 1362,
+              "bottom": 1408,
+              "left": 109,
+              "right": 424,
+              "width": 315,
+              "height": 46
+            },
+            "snippet": "<p class=\"mt-3 text-xs sm:text-sm leading-relaxed text-ivory/65 line-clamp-2\">",
+            "nodeLabel": "Generous natural light, a private teak balcony overlooking the palms, and handc…",
+            "explanation": "Fix any of the following:\n  Element has insufficient color contrast of 4.26 (foreground color: #787069, background color: #f7efe3, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+          },
+          "subItems": {
+            "type": "subitems",
+            "items": [
+              {
+                "relatedNode": {
+                  "type": "node",
+                  "lhId": "2-1-ARTICLE",
+                  "path": "1,HTML,1,BODY,0,DIV,0,DIV,3,MAIN,1,DIV,0,SECTION,1,DIV,0,ARTICLE",
+                  "selector": "div > section.container-lux > div.grid > article.group",
+                  "boundingRect": {
+                    "top": 949,
+                    "bottom": 1637,
+                    "left": 80,
+                    "right": 453,
+                    "width": 373,
+                    "height": 688
+                  },
+                  "snippet": "<article class=\"group relative flex flex-col overflow-hidden rounded-3xl border border-ivo…\">",
+                  "nodeLabel": "DELUXE\nBreakfast Included\n48 m²\n2 Adults\nKING BED\n★ 4.8\n(34)\nDeluxe Coastal Roo…"
+                }
+              },
+              {
+                "relatedNode": {
+                  "type": "node",
+                  "lhId": "2-2-DIV",
+                  "path": "1,HTML,1,BODY,0,DIV,0,DIV",
+                  "selector": "body > div#root > div.relative",
+                  "boundingRect": {
+                    "top": 0,
+                    "bottom": 4454,
+                    "left": 0,
+                    "right": 1342,
+                    "width": 1342,
+                    "height": 4454
+                  },
+                  "snippet": "<div class=\"relative flex min-h-screen flex-col bg-obsidian text-ivory\">",
+                  "nodeLabel": "Hotel Golden Pagoda\nHOME\nABOUT\nROOMS\nTRAVEL\nGALLERY\nCONTACT\nBOOK NOW\n\nAccommoda…"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "node": {
+            "type": "node",
+            "lhId": "2-4-SPAN",
+            "path": "1,HTML,1,BODY,0,DIV,0,DIV,3,MAIN,1,DIV,0,SECTION,1,DIV,0,ARTICLE,1,DIV,1,DIV,0,DIV,0,SPAN",
+            "selector": "div.flex > div.mt-6 > div > span.text-[10px]",
+            "boundingRect": {
+              "top": 1526,
+              "bottom": 1541,
+              "left": 109,
+              "right": 189,
+              "width": 80,
+              "height": 15
+            },
+            "snippet": "<span class=\"text-[10px] uppercase tracking-wider text-ivory/50\">",
+            "nodeLabel": "STARTING FROM",
+            "explanation": "Fix any of the following:\n  Element has insufficient color contrast of 2.86 (foreground color: #958d85, background color: #f7efe3, font size: 7.5pt (10px), font weight: normal). Expected contrast ratio of 4.5:1"
+          },
+          "subItems": {
+            "type": "subitems",
+            "items": [
+              {
+                "relatedNode": {
+                  "type": "node",
+                  "lhId": "2-1-ARTICLE",
+                  "path": "1,HTML,1,BODY,0,DIV,0,DIV,3,MAIN,1,DIV,0,SECTION,1,DIV,0,ARTICLE",
+                  "selector": "div > section.container-lux > div.grid > article.group",
+                  "boundingRect": {
+                    "top": 949,
+                    "bottom": 1637,
+                    "left": 80,
+                    "right": 453,
+                    "width": 373,
+                    "height": 688
+                  },
+                  "snippet": "<article class=\"group relative flex flex-col overflow-hidden rounded-3xl border border-ivo…\">",
+                  "nodeLabel": "DELUXE\nBreakfast Included\n48 m²\n2 Adults\nKING BED\n★ 4.8\n(34)\nDeluxe Coastal Roo…"
+                }
+              },
+              {
+                "relatedNode": {
+                  "type": "node",
+                  "lhId": "2-2-DIV",
+                  "path": "1,HTML,1,BODY,0,DIV,0,DIV",
+                  "selector": "body > div#root > div.relative",
+                  "boundingRect": {
+                    "top": 0,
+                    "bottom": 4454,
+                    "left": 0,
+                    "right": 1342,
+                    "width": 1342,
+                    "height": 4454
+                  },
+                  "snippet": "<div class=\"relative flex min-h-screen flex-col bg-obsidian text-ivory\">",
+                  "nodeLabel": "Hotel Golden Pagoda\nHOME\nABOUT\nROOMS\nTRAVEL\nGALLERY\nCONTACT\nBOOK NOW\n\nAccommoda…"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "node": {
+            "type": "node",
+            "lhId": "2-5-SPAN",
+            "path": "1,HTML,1,BODY,0,DIV,0,DIV,3,MAIN,1,DIV,0,SECTION,1,DIV,0,ARTICLE,1,DIV,1,DIV,0,DIV,1,DIV,1,SPAN",
+            "selector": "div.mt-6 > div > div.font-display > span.text-xs",
+            "boundingRect": {
+              "top": 1555,
+              "bottom": 1605,
+              "left": 109,
+              "right": 210,
+              "width": 101,
+              "height": 50
+            },
+            "snippet": "<span class=\"text-xs font-sans text-ivory/50 font-normal\">",
+            "nodeLabel": "/ night",
+            "explanation": "Fix any of the following:\n  Element has insufficient color contrast of 2.86 (foreground color: #958d85, background color: #f7efe3, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+          },
+          "subItems": {
+            "type": "subitems",
+            "items": [
+              {
+                "relatedNode": {
+                  "type": "node",
+                  "lhId": "2-1-ARTICLE",
+                  "path": "1,HTML,1,BODY,0,DIV,0,DIV,3,MAIN,1,DIV,0,SECTION,1,DIV,0,ARTICLE",
+                  "selector": "div > section.container-lux > div.grid > article.group",
+                  "boundingRect": {
+                    "top": 949,
+                    "bottom": 1637,
+                    "left": 80,
+                    "right": 453,
+                    "width": 373,
+                    "height": 688
+                  },
+                  "snippet": "<article class=\"group relative flex flex-col overflow-hidden rounded-3xl border border-ivo…\">",
+                  "nodeLabel": "DELUXE\nBreakfast Included\n48 m²\n2 Adults\nKING BED\n★ 4.8\n(34)\nDeluxe Coastal Roo…"
+                }
+              },
+              {
+                "relatedNode": {
+                  "type": "node",
+                  "lhId": "2-2-DIV",
+                  "path": "1,HTML,1,BODY,0,DIV,0,DIV",
+                  "selector": "body > div#root > div.relative",
+                  "boundingRect": {
+                    "top": 0,
+                    "bottom": 4454,
+                    "left": 0,
+                    "right": 1342,
+                    "width": 1342,
+                    "height": 4454
+                  },
+                  "snippet": "<div class=\"relative flex min-h-screen flex-col bg-obsidian text-ivory\">",
+                  "nodeLabel": "Hotel Golden Pagoda\nHOME\nABOUT\nROOMS\nTRAVEL\nGALLERY\nCONTACT\nBOOK NOW\n\nAccommoda…"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "node": {
+            "type": "node",
+            "lhId": "2-6-SPAN",
+            "path": "1,HTML,1,BODY,0,DIV,0,DIV,3,MAIN,1,DIV,0,SECTION,1,DIV,1,ARTICLE,1,DIV,0,DIV,0,DIV,1,SPAN,2,SPAN",
+            "selector": "div > div.flex > span.text-xs > span.text-ivory/40",
+            "boundingRect": {
+              "top": 1298,
+              "bottom": 1314,
+              "left": 807,
+              "right": 828,
+              "width": 21,
+              "height": 16
+            },
+            "snippet": "<span class=\"text-ivory/40 font-normal\">",
+            "nodeLabel": "(52)",
+            "explanation": "Fix any of the following:\n  Element has insufficient color contrast of 2.23 (foreground color: #a9a198, background color: #f7efe3, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+          },
+          "subItems": {
+            "type": "subitems",
+            "items": [
+              {
+                "relatedNode": {
+                  "type": "node",
+                  "lhId": "2-7-ARTICLE",
+                  "path": "1,HTML,1,BODY,0,DIV,0,DIV,3,MAIN,1,DIV,0,SECTION,1,DIV,1,ARTICLE",
+                  "selector": "div > section.container-lux > div.grid > article.group",
+                  "boundingRect": {
+                    "top": 949,
+                    "bottom": 1637,
+                    "left": 485,
+                    "right": 857,
+                    "width": 373,
+                    "height": 688
+                  },
+                  "snippet": "<article class=\"group relative flex flex-col overflow-hidden rounded-3xl border border-ivo…\">",
+                  "nodeLabel": "PREMIUM\nBreakfast Included\n54 m²\n2 Adults\nKING BED\n★ 4.9\n(52)\nOcean View Sanctu…"
+                }
+              },
+              {
+                "relatedNode": {
+                  "type": "node",
+                  "lhId": "2-2-DIV",
+                  "path": "1,HTML,1,BODY,0,DIV,0,DIV",
+                  "selector": "body > div#root > div.relative",
+                  "boundingRect": {
+                    "top": 0,
+                    "bottom": 4454,
+                    "left": 0,
+                    "right": 1342,
+                    "width": 1342,
+                    "height": 4454
+                  },
+                  "snippet": "<div class=\"relative flex min-h-screen flex-col bg-obsidian text-ivory\">",
+                  "nodeLabel": "Hotel Golden Pagoda\nHOME\nABOUT\nROOMS\nTRAVEL\nGALLERY\nCONTACT\nBOOK NOW\n\nAccommoda…"
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "link-name": {
+      "score": 0,
+      "title": "Links do not have a discernible name",
+      "displayValue": "",
+      "items": [
+        {
+          "node": {
+            "type": "node",
+            "lhId": "2-23-A",
+            "path": "1,HTML,1,BODY,0,DIV,0,DIV,4,FOOTER,0,DIV,0,DIV,0,DIV,2,DIV,0,A",
+            "selector": "div.grid > div.flex > div.flex > a.hover:text-white",
+            "boundingRect": {
+              "top": 4275,
+              "bottom": 4293,
+              "left": 80,
+              "right": 98,
+              "width": 18,
+              "height": 18
+            },
+            "snippet": "<a href=\"https://instagram.com\" target=\"_blank\" rel=\"noreferrer\" class=\"hover:text-white\">",
+            "nodeLabel": "div.grid > div.flex > div.flex > a.hover:text-white",
+            "explanation": "Fix all of the following:\n  Element is in tab order and does not have accessible text\n\nFix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+          }
+        },
+        {
+          "node": {
+            "type": "node",
+            "lhId": "2-24-A",
+            "path": "1,HTML,1,BODY,0,DIV,0,DIV,4,FOOTER,0,DIV,0,DIV,0,DIV,2,DIV,1,A",
+            "selector": "div.grid > div.flex > div.flex > a.hover:text-white",
+            "boundingRect": {
+              "top": 4275,
+              "bottom": 4293,
+              "left": 110,
+              "right": 128,
+              "width": 18,
+              "height": 18
+            },
+            "snippet": "<a href=\"https://facebook.com\" target=\"_blank\" rel=\"noreferrer\" class=\"hover:text-white\">",
+            "nodeLabel": "div.grid > div.flex > div.flex > a.hover:text-white",
+            "explanation": "Fix all of the following:\n  Element is in tab order and does not have accessible text\n\nFix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+          }
+        },
+        {
+          "node": {
+            "type": "node",
+            "lhId": "2-25-A",
+            "path": "1,HTML,1,BODY,0,DIV,0,DIV,4,FOOTER,0,DIV,0,DIV,0,DIV,2,DIV,2,A",
+            "selector": "div.grid > div.flex > div.flex > a.hover:text-white",
+            "boundingRect": {
+              "top": 4275,
+              "bottom": 4293,
+              "left": 140,
+              "right": 158,
+              "width": 18,
+              "height": 18
+            },
+            "snippet": "<a href=\"https://twitter.com\" target=\"_blank\" rel=\"noreferrer\" class=\"hover:text-white\">",
+            "nodeLabel": "div.grid > div.flex > div.flex > a.hover:text-white",
+            "explanation": "Fix all of the following:\n  Element is in tab order and does not have accessible text\n\nFix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+          }
+        }
+      ]
+    },
+    "target-size": {
+      "score": 0,
+      "title": "Touch targets do not have sufficient size or spacing.",
+      "displayValue": "",
+      "items": [
+        {
+          "node": {
+            "type": "node",
+            "lhId": "2-26-BUTTON",
+            "path": "1,HTML,1,BODY,0,DIV,0,DIV,3,MAIN,1,DIV,0,SECTION,1,DIV,0,ARTICLE,0,DIV,4,DIV,0,BUTTON",
+            "selector": "article.group > div.relative > div.absolute > button.h-1.5",
+            "boundingRect": {
+              "top": 1208,
+              "bottom": 1214,
+              "left": 238,
+              "right": 258,
+              "width": 20,
+              "height": 6
+            },
+            "snippet": "<button type=\"button\" aria-label=\"View photo 1\" class=\"h-1.5 rounded-full transition-all w-5 bg-champagne\">",
+            "nodeLabel": "View photo 1",
+            "explanation": "Fix any of the following:\n  Target has insufficient size (20px by 6px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 14px instead of at least 24px."
+          },
+          "subItems": {
+            "type": "subitems",
+            "items": [
+              {
+                "relatedNode": {
+                  "type": "node",
+                  "lhId": "2-27-BUTTON",
+                  "path": "1,HTML,1,BODY,0,DIV,0,DIV,3,MAIN,1,DIV,0,SECTION,1,DIV,0,ARTICLE,0,DIV,4,DIV,1,BUTTON",
+                  "selector": "article.group > div.relative > div.absolute > button.h-1.5",
+                  "boundingRect": {
+                    "top": 1208,
+                    "bottom": 1214,
+                    "left": 264,
+                    "right": 270,
+                    "width": 6,
+                    "height": 6
+                  },
+                  "snippet": "<button type=\"button\" aria-label=\"View photo 2\" class=\"h-1.5 rounded-full transition-all w-1.5 bg-ivory/40 hover:bg-ivory/70\">",
+                  "nodeLabel": "View photo 2"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "node": {
+            "type": "node",
+            "lhId": "2-27-BUTTON",
+            "path": "1,HTML,1,BODY,0,DIV,0,DIV,3,MAIN,1,DIV,0,SECTION,1,DIV,0,ARTICLE,0,DIV,4,DIV,1,BUTTON",
+            "selector": "article.group > div.relative > div.absolute > button.h-1.5",
+            "boundingRect": {
+              "top": 1208,
+              "bottom": 1214,
+              "left": 264,
+              "right": 270,
+              "width": 6,
+              "height": 6
+            },
+            "snippet": "<button type=\"button\" aria-label=\"View photo 2\" class=\"h-1.5 rounded-full transition-all w-1.5 bg-ivory/40 hover:bg-ivory/70\">",
+            "nodeLabel": "View photo 2",
+            "explanation": "Fix any of the following:\n  Target has insufficient size (6px by 6px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 0px instead of at least 24px."
+          },
+          "subItems": {
+            "type": "subitems",
+            "items": [
+              {
+                "relatedNode": {
+                  "type": "node",
+                  "lhId": "2-26-BUTTON",
+                  "path": "1,HTML,1,BODY,0,DIV,0,DIV,3,MAIN,1,DIV,0,SECTION,1,DIV,0,ARTICLE,0,DIV,4,DIV,0,BUTTON",
+                  "selector": "article.group > div.relative > div.absolute > button.h-1.5",
+                  "boundingRect": {
+                    "top": 1208,
+                    "bottom": 1214,
+                    "left": 238,
+                    "right": 258,
+                    "width": 20,
+                    "height": 6
+                  },
+                  "snippet": "<button type=\"button\" aria-label=\"View photo 1\" class=\"h-1.5 rounded-full transition-all w-5 bg-champagne\">",
+                  "nodeLabel": "View photo 1"
+                }
+              },
+              {
+                "relatedNode": {
+                  "type": "node",
+                  "lhId": "2-28-BUTTON",
+                  "path": "1,HTML,1,BODY,0,DIV,0,DIV,3,MAIN,1,DIV,0,SECTION,1,DIV,0,ARTICLE,0,DIV,4,DIV,2,BUTTON",
+                  "selector": "article.group > div.relative > div.absolute > button.h-1.5",
+                  "boundingRect": {
+                    "top": 1208,
+                    "bottom": 1214,
+                    "left": 276,
+                    "right": 282,
+                    "width": 6,
+                    "height": 6
+                  },
+                  "snippet": "<button type=\"button\" aria-label=\"View photo 3\" class=\"h-1.5 rounded-full transition-all w-1.5 bg-ivory/40 hover:bg-ivory/70\">",
+                  "nodeLabel": "View photo 3"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "node": {
+            "type": "node",
+            "lhId": "2-28-BUTTON",
+            "path": "1,HTML,1,BODY,0,DIV,0,DIV,3,MAIN,1,DIV,0,SECTION,1,DIV,0,ARTICLE,0,DIV,4,DIV,2,BUTTON",
+            "selector": "article.group > div.relative > div.absolute > button.h-1.5",
+            "boundingRect": {
+              "top": 1208,
+              "bottom": 1214,
+              "left": 276,
+              "right": 282,
+              "width": 6,
+              "height": 6
+            },
+            "snippet": "<button type=\"button\" aria-label=\"View photo 3\" class=\"h-1.5 rounded-full transition-all w-1.5 bg-ivory/40 hover:bg-ivory/70\">",
+            "nodeLabel": "View photo 3",
+            "explanation": "Fix any of the following:\n  Target has insufficient size (6px by 6px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 0px instead of at least 24px."
+          },
+          "subItems": {
+            "type": "subitems",
+            "items": [
+              {
+                "relatedNode": {
+                  "type": "node",
+                  "lhId": "2-27-BUTTON",
+                  "path": "1,HTML,1,BODY,0,DIV,0,DIV,3,MAIN,1,DIV,0,SECTION,1,DIV,0,ARTICLE,0,DIV,4,DIV,1,BUTTON",
+                  "selector": "article.group > div.relative > div.absolute > button.h-1.5",
+                  "boundingRect": {
+                    "top": 1208,
+                    "bottom": 1214,
+                    "left": 264,
+                    "right": 270,
+                    "width": 6,
+                    "height": 6
+                  },
+                  "snippet": "<button type=\"button\" aria-label=\"View photo 2\" class=\"h-1.5 rounded-full transition-all w-1.5 bg-ivory/40 hover:bg-ivory/70\">",
+                  "nodeLabel": "View photo 2"
+                }
+              },
+              {
+                "relatedNode": {
+                  "type": "node",
+                  "lhId": "2-29-BUTTON",
+                  "path": "1,HTML,1,BODY,0,DIV,0,DIV,3,MAIN,1,DIV,0,SECTION,1,DIV,0,ARTICLE,0,DIV,4,DIV,3,BUTTON",
+                  "selector": "article.group > div.relative > div.absolute > button.h-1.5",
+                  "boundingRect": {
+                    "top": 1208,
+                    "bottom": 1214,
+                    "left": 288,
+                    "right": 294,
+                    "width": 6,
+                    "height": 6
+                  },
+                  "snippet": "<button type=\"button\" aria-label=\"View photo 4\" class=\"h-1.5 rounded-full transition-all w-1.5 bg-ivory/40 hover:bg-ivory/70\">",
+                  "nodeLabel": "View photo 4"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "node": {
+            "type": "node",
+            "lhId": "2-29-BUTTON",
+            "path": "1,HTML,1,BODY,0,DIV,0,DIV,3,MAIN,1,DIV,0,SECTION,1,DIV,0,ARTICLE,0,DIV,4,DIV,3,BUTTON",
+            "selector": "article.group > div.relative > div.absolute > button.h-1.5",
+            "boundingRect": {
+              "top": 1208,
+              "bottom": 1214,
+              "left": 288,
+              "right": 294,
+              "width": 6,
+              "height": 6
+            },
+            "snippet": "<button type=\"button\" aria-label=\"View photo 4\" class=\"h-1.5 rounded-full transition-all w-1.5 bg-ivory/40 hover:bg-ivory/70\">",
+            "nodeLabel": "View photo 4",
+            "explanation": "Fix any of the following:\n  Target has insufficient size (6px by 6px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 0px instead of at least 24px."
+          },
+          "subItems": {
+            "type": "subitems",
+            "items": [
+              {
+                "relatedNode": {
+                  "type": "node",
+                  "lhId": "2-28-BUTTON",
+                  "path": "1,HTML,1,BODY,0,DIV,0,DIV,3,MAIN,1,DIV,0,SECTION,1,DIV,0,ARTICLE,0,DIV,4,DIV,2,BUTTON",
+                  "selector": "article.group > div.relative > div.absolute > button.h-1.5",
+                  "boundingRect": {
+                    "top": 1208,
+                    "bottom": 1214,
+                    "left": 276,
+                    "right": 282,
+                    "width": 6,
+                    "height": 6
+                  },
+                  "snippet": "<button type=\"button\" aria-label=\"View photo 3\" class=\"h-1.5 rounded-full transition-all w-1.5 bg-ivory/40 hover:bg-ivory/70\">",
+                  "nodeLabel": "View photo 3"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "node": {
+            "type": "node",
+            "lhId": "2-30-BUTTON",
+            "path": "1,HTML,1,BODY,0,DIV,0,DIV,3,MAIN,1,DIV,0,SECTION,1,DIV,1,ARTICLE,0,DIV,4,DIV,0,BUTTON",
+            "selector": "article.group > div.relative > div.absolute > button.h-1.5",
+            "boundingRect": {
+              "top": 1208,
+              "bottom": 1214,
+              "left": 643,
+              "right": 663,
+              "width": 20,
+              "height": 6
+            },
+            "snippet": "<button type=\"button\" aria-label=\"View photo 1\" class=\"h-1.5 rounded-full transition-all w-5 bg-champagne\">",
+            "nodeLabel": "View photo 1",
+            "explanation": "Fix any of the following:\n  Target has insufficient size (20px by 6px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 14px instead of at least 24px."
+          },
+          "subItems": {
+            "type": "subitems",
+            "items": [
+              {
+                "relatedNode": {
+                  "type": "node",
+                  "lhId": "2-31-BUTTON",
+                  "path": "1,HTML,1,BODY,0,DIV,0,DIV,3,MAIN,1,DIV,0,SECTION,1,DIV,1,ARTICLE,0,DIV,4,DIV,1,BUTTON",
+                  "selector": "article.group > div.relative > div.absolute > button.h-1.5",
+                  "boundingRect": {
+                    "top": 1208,
+                    "bottom": 1214,
+                    "left": 669,
+                    "right": 675,
+                    "width": 6,
+                    "height": 6
+                  },
+                  "snippet": "<button type=\"button\" aria-label=\"View photo 2\" class=\"h-1.5 rounded-full transition-all w-1.5 bg-ivory/40 hover:bg-ivory/70\">",
+                  "nodeLabel": "View photo 2"
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "unused-javascript": {
+      "score": 0,
+      "title": "Reduce unused JavaScript",
+      "displayValue": "Est savings of 73 KiB",
+      "items": [
+        {
+          "url": "http://127.0.0.1:4175/assets/vendor-_7rr2CWs.js",
+          "totalBytes": 101428,
+          "wastedBytes": 51134,
+          "wastedPercent": 50.4141727317291
+        },
+        {
+          "url": "http://127.0.0.1:4175/assets/motion-BEq1et2G.js",
+          "totalBytes": 43456,
+          "wastedBytes": 23165,
+          "wastedPercent": 53.30727960187108
+        }
+      ]
+    },
+    "agent-accessibility-tree": {
+      "score": 0,
+      "title": "Accessibility tree is not well-formed",
+      "displayValue": "",
+      "items": [
+        {
+          "type": "list-section",
+          "title": "Failed Audits",
+          "value": {
+            "type": "table",
+            "headings": [
+              {
+                "key": "description",
+                "valueType": "text",
+                "label": "Description"
+              },
+              {
+                "key": "node",
+                "valueType": "node",
+                "label": "Failing Element"
+              }
+            ],
+            "items": [
+              {
+                "description": "Links must have discernible text",
+                "node": {
+                  "type": "node",
+                  "lhId": "2-23-A",
+                  "path": "1,HTML,1,BODY,0,DIV,0,DIV,4,FOOTER,0,DIV,0,DIV,0,DIV,2,DIV,0,A",
+                  "selector": "div.grid > div.flex > div.flex > a.hover:text-white",
+                  "boundingRect": {
+                    "top": 4275,
+                    "bottom": 4293,
+                    "left": 80,
+                    "right": 98,
+                    "width": 18,
+                    "height": 18
+                  },
+                  "snippet": "<a href=\"https://instagram.com\" target=\"_blank\" rel=\"noreferrer\" class=\"hover:text-white\">",
+                  "nodeLabel": "div.grid > div.flex > div.flex > a.hover:text-white"
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "llms-txt": {
+      "score": 0,
+      "title": "llms.txt does not follow recommendations",
+      "displayValue": "",
+      "items": []
+    },
+    "ard-schema": {
+      "score": 0,
+      "title": "ARD manifest is invalid",
+      "displayValue": "",
+      "items": [
+        {
+          "element": "Root",
+          "issue": "Malformed JSON in manifest: SyntaxError: Unexpected token '<', \"<!doctype \"... is not valid JSON",
+          "severity": "Error"
+        }
+      ]
+    },
+    "cls-culprits-insight": {
+      "score": 0,
+      "title": "Layout shift culprits",
+      "displayValue": "",
+      "items": [
+        {
+          "type": "table",
+          "headings": [
+            {
+              "key": "node",
+              "valueType": "node",
+              "subItemsHeading": {
+                "key": "extra"
+              },
+              "label": "Element"
+            },
+            {
+              "key": "score",
+              "valueType": "numeric",
+              "subItemsHeading": {
+                "key": "cause",
+                "valueType": "text"
+              },
+              "granularity": 0.001,
+              "label": "Layout shift score"
+            }
+          ],
+          "items": [
+            {
+              "node": {
+                "type": "text",
+                "value": "Total"
+              },
+              "score": 0.391888787821234
+            },
+            {
+              "node": {
+                "type": "node",
+                "lhId": "page-2-FOOTER",
+                "path": "1,HTML,1,BODY,0,DIV,0,DIV,4,FOOTER",
+                "selector": "body > div#root > div.relative > footer.border-t",
+                "boundingRect": {
+                  "top": 3985,
+                  "bottom": 4454,
+                  "left": 0,
+                  "right": 1342,
+                  "width": 1342,
+                  "height": 470
+                },
+                "snippet": "<footer class=\"border-t border-[#800020]/30 bg-[#5C1025] text-[#FAF7F2]/85 pt-20 pb-24 sm…\">",
+                "nodeLabel": "Hotel Golden Pagoda\n\nLocated on iconic M.G. Marg, Gangtok, Sikkim (East) - 7371…"
+              },
+              "score": 0.3904255319148936
+            },
+            {
+              "node": {
+                "type": "node",
+                "lhId": "page-3-H1",
+                "path": "1,HTML,1,BODY,0,DIV,0,DIV,3,MAIN,0,SECTION,2,DIV,0,DIV,0,DIV,1,H1",
+                "selector": "div.container-lux > div.grid > div.max-w-lg > h1.font-display",
+                "boundingRect": {
+                  "top": 252,
+                  "bottom": 317,
+                  "left": 80,
+                  "right": 639,
+                  "width": 559,
+                  "height": 65
+                },
+                "snippet": "<h1 class=\"font-display text-ivory leading-tight mt-3 text-4xl sm:text-5xl lg:text-[3…\">",
+                "nodeLabel": "Rooms & Suites"
+              },
+              "score": 0.001378724345536081,
+              "subItems": {
+                "type": "subitems",
+                "items": [
+                  {
+                    "extra": {
+                      "type": "url",
+                      "value": "https://fonts.gstatic.com/s/marcellus/v14/wEO_EBrOk8hQLDvIAF81VvoK_kgXiQ.woff2"
+                    },
+                    "cause": "Web font"
+                  },
+                  {
+                    "extra": {
+                      "type": "url",
+                      "value": "https://fonts.gstatic.com/s/jost/v20/92zatBhPNqw73oTd4jQmfxI.woff2"
+                    },
+                    "cause": "Web font"
+                  },
+                  {
+                    "extra": {
+                      "type": "url",
+                      "value": "https://fonts.gstatic.com/s/cormorantgaramond/v21/co3bmX5slCNuHLi8bLeY9MK7whWMhyjYqXtKky2F7g.woff2"
+                    },
+                    "cause": "Web font"
+                  }
+                ]
+              }
+            },
+            {
+              "node": {
+                "type": "node",
+                "lhId": "page-1-P",
+                "path": "1,HTML,1,BODY,0,DIV,0,DIV,3,MAIN,0,SECTION,2,DIV,0,DIV,0,DIV,0,P",
+                "selector": "div.container-lux > div.grid > div.max-w-lg > p.font-script",
+                "boundingRect": {
+                  "top": 192,
+                  "bottom": 240,
+                  "left": 80,
+                  "right": 639,
+                  "width": 559,
+                  "height": 48
+                },
+                "snippet": "<p class=\"font-script text-champagne leading-none text-4xl sm:text-5xl\">",
+                "nodeLabel": "Accommodations"
+              },
+              "score": 0.00008453156080429173,
+              "subItems": {
+                "type": "subitems",
+                "items": [
+                  {
+                    "extra": {
+                      "type": "url",
+                      "value": "https://fonts.gstatic.com/s/allura/v23/9oRPNYsQpS4zjuA_iwgWHNn7GQ.woff2"
+                    },
+                    "cause": "Web font"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "image-delivery-insight": {
+      "score": 0.5,
+      "title": "Improve image delivery",
+      "displayValue": "Est savings of 600 KiB",
+      "items": [
+        {
+          "node": {
+            "type": "node",
+            "lhId": "page-10-IMG",
+            "path": "1,HTML,1,BODY,0,DIV,0,DIV,3,MAIN,1,DIV,0,SECTION,1,DIV,0,ARTICLE,0,DIV,0,DIV,0,IMG",
+            "selector": "article.group > div.relative > div.relative > img.h-full",
+            "boundingRect": {
+              "top": 950,
+              "bottom": 1270,
+              "left": 81,
+              "right": 452,
+              "width": 371,
+              "height": 320
+            },
+            "snippet": "<img alt=\"Deluxe Coastal Room — photo 1\" loading=\"lazy\" decoding=\"async\" class=\"h-full w-full object-cover transition-all duration-700 ease-out scale-100 …\" src=\"/assets/hotel/king-large/IMG_4827.jpg\">",
+            "nodeLabel": "Deluxe Coastal Room — photo 1"
+          },
+          "url": "http://127.0.0.1:4175/assets/hotel/king-large/IMG_4827.jpg",
+          "totalBytes": 272171,
+          "wastedBytes": 249896,
+          "subItems": {
+            "type": "subitems",
+            "items": [
+              {
+                "reason": "This image file is larger than it needs to be (1390x1200) for its displayed dimensions (427x320). Use responsive images to reduce the image download size.",
+                "wastedBytes": 249896
+              }
+            ]
+          }
+        },
+        {
+          "node": {
+            "type": "node",
+            "lhId": "page-11-IMG",
+            "path": "1,HTML,1,BODY,0,DIV,0,DIV,3,MAIN,1,DIV,0,SECTION,1,DIV,2,ARTICLE,0,DIV,0,DIV,0,IMG",
+            "selector": "article.group > div.relative > div.relative > img.h-full",
+            "boundingRect": {
+              "top": 950,
+              "bottom": 1270,
+              "left": 890,
+              "right": 1261,
+              "width": 371,
+              "height": 320
+            },
+            "snippet": "<img alt=\"Heritage Luxury Suite — photo 1\" loading=\"lazy\" decoding=\"async\" class=\"h-full w-full object-cover transition-all duration-700 ease-out scale-100 …\" src=\"/assets/hotel/queen/IMG_7029.jpg\">",
+            "nodeLabel": "Heritage Luxury Suite — photo 1"
+          },
+          "url": "http://127.0.0.1:4175/assets/hotel/queen/IMG_7029.jpg",
+          "totalBytes": 221699,
+          "wastedBytes": 203555,
+          "subItems": {
+            "type": "subitems",
+            "items": [
+              {
+                "reason": "This image file is larger than it needs to be (1390x1200) for its displayed dimensions (427x320). Use responsive images to reduce the image download size.",
+                "wastedBytes": 203555
+              }
+            ]
+          }
+        },
+        {
+          "node": {
+            "type": "node",
+            "lhId": "page-12-IMG",
+            "path": "1,HTML,1,BODY,0,DIV,0,DIV,3,MAIN,1,DIV,0,SECTION,1,DIV,1,ARTICLE,0,DIV,0,DIV,0,IMG",
+            "selector": "article.group > div.relative > div.relative > img.h-full",
+            "boundingRect": {
+              "top": 950,
+              "bottom": 1270,
+              "left": 486,
+              "right": 856,
+              "width": 371,
+              "height": 320
+            },
+            "snippet": "<img alt=\"Ocean View Sanctuary — photo 1\" loading=\"lazy\" decoding=\"async\" class=\"h-full w-full object-cover transition-all duration-700 ease-out scale-100 …\" src=\"/assets/hotel/king/IMG_6992.jpg\">",
+            "nodeLabel": "Ocean View Sanctuary — photo 1"
+          },
+          "url": "http://127.0.0.1:4175/assets/hotel/king/IMG_6992.jpg",
+          "totalBytes": 189257,
+          "wastedBytes": 161381,
+          "subItems": {
+            "type": "subitems",
+            "items": [
+              {
+                "reason": "This image file is larger than it needs to be (1200x1036) for its displayed dimensions (371x494). Use responsive images to reduce the image download size.",
+                "wastedBytes": 161381
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "lcp-discovery-insight": {
+      "score": 0,
+      "title": "LCP request discovery",
+      "displayValue": "",
+      "items": [
+        {
+          "type": "checklist",
+          "items": {
+            "priorityHinted": {
+              "label": "fetchpriority=high should be applied",
+              "value": false
+            },
+            "requestDiscoverable": {
+              "label": "Request is discoverable in initial document",
+              "value": false
+            },
+            "eagerlyLoaded": {
+              "label": "LCP resources shouldn’t use loading=lazy",
+              "value": false
+            }
+          }
+        },
+        {
+          "type": "node",
+          "lhId": "page-0-IMG",
+          "path": "1,HTML,1,BODY,0,DIV,0,DIV,3,MAIN,0,SECTION,2,DIV,0,DIV,1,DIV,2,DIV,0,DIV,0,IMG",
+          "selector": "div.relative > div.relative > div.relative > img.h-full",
+          "boundingRect": {
+            "top": 207,
+            "bottom": 493,
+            "left": 975,
+            "right": 1261,
+            "width": 286,
+            "height": 286
+          },
+          "snippet": "<img alt=\"Rooms &amp; Suites\" loading=\"lazy\" decoding=\"async\" class=\"h-full w-full object-cover transition-all duration-700 ease-out scale-100 …\" src=\"/assets/hotel/king-large/IMG_4827.jpg\">",
+          "nodeLabel": "Rooms & Suites"
+        }
+      ]
+    },
+    "network-dependency-tree-insight": {
+      "score": 0,
+      "title": "Network dependency tree",
+      "displayValue": "",
+      "items": [
+        {
+          "type": "list-section",
+          "value": {
+            "type": "network-tree",
+            "chains": {
+              "3B85B96768A5D54BE27DFD656D45ACB8": {
+                "url": "http://127.0.0.1:4175/rooms",
+                "navStartToEndTime": 47,
+                "transferSize": 1308,
+                "isLongest": true,
+                "children": {
+                  "24404.8": {
+                    "url": "http://127.0.0.1:4175/assets/index-Bh1PiplV.css",
+                    "navStartToEndTime": 100,
+                    "transferSize": 14026,
+                    "isLongest": true,
+                    "children": {
+                      "24404.16": {
+                        "url": "https://fonts.googleapis.com/css2?family=Allura&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Marcellus&family=Jost:wght@300;400;500;600&display=swap",
+                        "navStartToEndTime": 480,
+                        "transferSize": 1508,
+                        "isLongest": true,
+                        "children": {
+                          "24404.46": {
+                            "url": "https://fonts.gstatic.com/s/jost/v20/92zatBhPNqw73ord4jQmfxIC7w.woff2",
+                            "navStartToEndTime": 1173,
+                            "transferSize": 17331,
+                            "isLongest": true,
+                            "children": {}
+                          },
+                          "24404.57": {
+                            "url": "https://fonts.gstatic.com/s/marcellus/v14/wEO_EBrOk8hQLDvIAF81WPoK_kgXiYvO.woff2",
+                            "navStartToEndTime": 1140,
+                            "transferSize": 8776,
+                            "children": {}
+                          },
+                          "24404.29": {
+                            "url": "https://fonts.gstatic.com/s/cormorantgaramond/v21/co3bmX5slCNuHLi8bLeY9MK7whWMhyjYqXtKky2F7g.woff2",
+                            "navStartToEndTime": 1072,
+                            "transferSize": 37911,
+                            "children": {}
+                          },
+                          "24404.58": {
+                            "url": "https://fonts.gstatic.com/s/marcellus/v14/wEO_EBrOk8hQLDvIAF81VvoK_kgXiQ.woff2",
+                            "navStartToEndTime": 1064,
+                            "transferSize": 14389,
+                            "children": {}
+                          },
+                          "24404.47": {
+                            "url": "https://fonts.gstatic.com/s/jost/v20/92zatBhPNqw73oTd4jQmfxI.woff2",
+                            "navStartToEndTime": 1062,
+                            "transferSize": 26715,
+                            "children": {}
+                          },
+                          "24404.19": {
+                            "url": "https://fonts.gstatic.com/s/allura/v23/9oRPNYsQpS4zjuA_iwgWHNn7GQ.woff2",
+                            "navStartToEndTime": 803,
+                            "transferSize": 27006,
+                            "children": {}
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "24404.2": {
+                    "url": "http://127.0.0.1:4175/assets/index-wdYwpAqA.js",
+                    "navStartToEndTime": 106,
+                    "transferSize": 40478,
+                    "children": {}
+                  }
+                }
+              }
+            },
+            "longestChain": {
+              "duration": 1173
+            }
+          }
+        },
+        {
+          "type": "list-section",
+          "title": "Preconnected origins",
+          "description": "[preconnect](https://developer.chrome.com/docs/lighthouse/performance/uses-rel-preconnect/) hints help the browser establish a connection earlier in the page load, saving time when the first request for that origin is made. The following are the origins that the page preconnected to.",
+          "value": {
+            "type": "table",
+            "headings": [
+              {
+                "key": "origin",
+                "valueType": "text",
+                "subItemsHeading": {
+                  "key": "warning"
+                },
+                "label": "Origin"
+              },
+              {
+                "key": "source",
+                "valueType": "node",
+                "label": "Source"
+              }
+            ],
+            "items": [
+              {
+                "origin": "https://fonts.googleapis.com/",
+                "source": {
+                  "type": "node",
+                  "lhId": "page-8-LINK",
+                  "path": "1,HTML,0,HEAD,12,LINK",
+                  "selector": "head > link",
+                  "boundingRect": {
+                    "top": 0,
+                    "bottom": 0,
+                    "left": 0,
+                    "right": 0,
+                    "width": 0,
+                    "height": 0
+                  },
+                  "snippet": "<link rel=\"preconnect\" href=\"https://fonts.googleapis.com\">",
+                  "nodeLabel": "head > link"
+                },
+                "subItems": {
+                  "type": "subitems",
+                  "items": [
+                    {
+                      "warning": "Unused preconnect. Check that the crossorigin attribute is used properly."
+                    }
+                  ]
+                }
+              },
+              {
+                "origin": "https://fonts.gstatic.com/",
+                "source": {
+                  "type": "node",
+                  "lhId": "page-9-LINK",
+                  "path": "1,HTML,0,HEAD,13,LINK",
+                  "selector": "head > link",
+                  "boundingRect": {
+                    "top": 0,
+                    "bottom": 0,
+                    "left": 0,
+                    "right": 0,
+                    "width": 0,
+                    "height": 0
+                  },
+                  "snippet": "<link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin=\"\">",
+                  "nodeLabel": "head > link"
+                },
+                "subItems": {
+                  "type": "subitems",
+                  "items": []
+                }
+              }
+            ]
+          }
+        },
+        {
+          "type": "list-section",
+          "title": "Preconnect candidates",
+          "description": "Add [preconnect](https://developer.chrome.com/docs/lighthouse/performance/uses-rel-preconnect/) hints to your most important origins, but try to use no more than 4",
+          "value": {
+            "type": "table",
+            "headings": [
+              {
+                "key": "origin",
+                "valueType": "text",
+                "label": "Origin"
+              },
+              {
+                "key": "wastedMs",
+                "valueType": "ms",
+                "label": "Est LCP savings"
+              }
+            ],
+            "items": [
+              {
+                "origin": "https://fonts.googleapis.com",
+                "wastedMs": 238.9728
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "render-blocking-insight": {
+      "score": 0,
+      "title": "Render-blocking requests",
+      "displayValue": "Est savings of 560 ms",
+      "items": [
+        {
+          "url": "https://fonts.googleapis.com/css2?family=Allura&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Marcellus&family=Jost:wght@300;400;500;600&display=swap",
+          "totalBytes": 1508,
+          "wastedMs": 513
+        },
+        {
+          "url": "http://127.0.0.1:4175/assets/index-Bh1PiplV.css",
+          "totalBytes": 14026,
+          "wastedMs": 53
+        }
+      ]
+    }
+  },
+  "desktop:/contact": {
+    "cumulative-layout-shift": {
+      "score": 0.35,
+      "title": "Cumulative Layout Shift",
+      "displayValue": "0.324",
+      "items": [
+        {
+          "cumulativeLayoutShiftMainFrame": 0.32418077863770967,
+          "newEngineResult": {
+            "cumulativeLayoutShift": 0.32418077863770967,
+            "cumulativeLayoutShiftMainFrame": 0.32418077863770967
+          },
+          "newEngineResultDiffered": false
+        }
+      ]
+    },
+    "layout-shifts": {
+      "score": 0,
+      "title": "Avoid large layout shifts",
+      "displayValue": "4 layout shifts found",
+      "items": [
+        {
+          "node": {
+            "type": "node",
+            "lhId": "page-7-FOOTER",
+            "path": "1,HTML,1,BODY,0,DIV,0,DIV,4,FOOTER",
+            "selector": "body > div#root > div.relative > footer.border-t",
+            "boundingRect": {
+              "top": 2194,
+              "bottom": 2663,
+              "left": 0,
+              "right": 1342,
+              "width": 1342,
+              "height": 470
+            },
+            "snippet": "<footer class=\"border-t border-[#800020]/30 bg-[#5C1025] text-[#FAF7F2]/85 pt-20 pb-24 sm…\">",
+            "nodeLabel": "Hotel Golden Pagoda\n\nLocated on iconic M.G. Marg, Gangtok, Sikkim (East) - 7371…"
+          },
+          "score": 0.3212765957446809
+        },
+        {
+          "node": {
+            "type": "node",
+            "lhId": "page-1-H1",
+            "path": "1,HTML,1,BODY,0,DIV,0,DIV,3,MAIN,0,SECTION,2,DIV,0,DIV,0,DIV,1,H1",
+            "selector": "div.container-lux > div.grid > div.max-w-lg > h1.font-display",
+            "boundingRect": {
+              "top": 252,
+              "bottom": 382,
+              "left": 80,
+              "right": 639,
+              "width": 559,
+              "height": 130
+            },
+            "snippet": "<h1 class=\"font-display text-ivory leading-tight mt-3 text-4xl sm:text-5xl lg:text-[3…\">",
+            "nodeLabel": "Contact Hotel Golden Pagoda"
+          },
+          "score": 0.002726114482329015,
+          "subItems": {
+            "type": "subitems",
+            "items": [
+              {
+                "extra": {
+                  "type": "url",
+                  "value": "https://fonts.gstatic.com/s/marcellus/v14/wEO_EBrOk8hQLDvIAF81VvoK_kgXiQ.woff2"
+                },
+                "cause": "Web font loaded"
+              }
+            ]
+          }
+        },
+        {
+          "node": {
+            "type": "node",
+            "lhId": "page-3-UL",
+            "path": "1,HTML,1,BODY,0,DIV,0,DIV,2,HEADER,0,NAV,1,UL",
+            "selector": "div.relative > header.fixed > nav.container-lux > ul.hidden",
+            "boundingRect": {
+              "top": 26,
+              "bottom": 50,
+              "left": 532,
+              "right": 1024,
+              "width": 492,
+              "height": 24
+            },
+            "snippet": "<ul class=\"hidden lg:flex items-center gap-7 text-xs uppercase tracking-[0.2em]\">",
+            "nodeLabel": "HOME\nABOUT\nROOMS\nTRAVEL\nGALLERY\nCONTACT"
+          },
+          "score": 0.00009353684989544843,
+          "subItems": {
+            "type": "subitems",
+            "items": [
+              {
+                "extra": {
+                  "type": "url",
+                  "value": "https://fonts.gstatic.com/s/jost/v20/92zatBhPNqw73oTd4jQmfxI.woff2"
+                },
+                "cause": "Web font loaded"
+              }
+            ]
+          }
+        },
+        {
+          "node": {
+            "type": "node",
+            "lhId": "page-6-P",
+            "path": "1,HTML,1,BODY,0,DIV,0,DIV,3,MAIN,0,SECTION,2,DIV,0,DIV,0,DIV,0,P",
+            "selector": "div.container-lux > div.grid > div.max-w-lg > p.font-script",
+            "boundingRect": {
+              "top": 192,
+              "bottom": 240,
+              "left": 80,
+              "right": 639,
+              "width": 559,
+              "height": 48
+            },
+            "snippet": "<p class=\"font-script text-champagne leading-none text-4xl sm:text-5xl\">",
+            "nodeLabel": "24/7 Concierge Support"
+          },
+          "score": 0.00008453156080429173,
+          "subItems": {
+            "type": "subitems",
+            "items": [
+              {
+                "extra": {
+                  "type": "url",
+                  "value": "https://fonts.gstatic.com/s/allura/v23/9oRPNYsQpS4zjuA_iwgWHNn7GQ.woff2"
+                },
+                "cause": "Web font loaded"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "color-contrast": {
+      "score": 0,
+      "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+      "displayValue": "",
+      "items": [
+        {
+          "node": {
+            "type": "node",
+            "lhId": "2-0-P",
+            "path": "1,HTML,1,BODY,0,DIV,0,DIV,3,MAIN,1,DIV,0,SECTION,0,DIV,0,DIV,2,DIV,0,DIV,1,DIV,1,P",
+            "selector": "div.mt-4 > div.flex > div > p.text-ivory/60",
+            "boundingRect": {
+              "top": 865,
+              "bottom": 881,
+              "left": 143,
+              "right": 367,
+              "width": 224,
+              "height": 16
+            },
+            "snippet": "<p class=\"text-ivory/60 mt-0.5\">",
+            "nodeLabel": "M.G. Marg, Gangtok, Sikkim (East) - 737101",
+            "explanation": "Fix any of the following:\n  Element has insufficient color contrast of 3.66 (foreground color: #817870, background color: #f5ebdd, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+          },
+          "subItems": {
+            "type": "subitems",
+            "items": [
+              {
+                "relatedNode": {
+                  "type": "node",
+                  "lhId": "2-1-DIV",
+                  "path": "1,HTML,1,BODY,0,DIV,0,DIV,3,MAIN,1,DIV,0,SECTION,0,DIV,0,DIV",
+                  "selector": "div > section.container-lux > div.grid > div.flex",
+                  "boundingRect": {
+                    "top": 654,
+                    "bottom": 1137,
+                    "left": 80,
+                    "right": 442,
+                    "width": 362,
+                    "height": 483
+                  },
+                  "snippet": "<div class=\"flex flex-col gap-6 rounded-3xl border border-ivory/10 bg-charcoal p-8\" style=\"opacity: 1; transform: none;\">",
+                  "nodeLabel": "Concierge Desk\n\nOur hospitality team is available round-the-clock to assist wit…"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "node": {
+            "type": "node",
+            "lhId": "2-2-P",
+            "path": "1,HTML,1,BODY,0,DIV,0,DIV,3,MAIN,1,DIV,0,SECTION,0,DIV,0,DIV,2,DIV,1,DIV,1,DIV,1,P",
+            "selector": "div.mt-4 > div.flex > div > p.text-ivory/60",
+            "boundingRect": {
+              "top": 919,
+              "bottom": 935,
+              "left": 143,
+              "right": 237,
+              "width": 94,
+              "height": 16
+            },
+            "snippet": "<p class=\"text-ivory/60 mt-0.5\">",
+            "nodeLabel": "+91 95472 50772",
+            "explanation": "Fix any of the following:\n  Element has insufficient color contrast of 3.66 (foreground color: #817870, background color: #f5ebdd, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+          },
+          "subItems": {
+            "type": "subitems",
+            "items": [
+              {
+                "relatedNode": {
+                  "type": "node",
+                  "lhId": "2-1-DIV",
+                  "path": "1,HTML,1,BODY,0,DIV,0,DIV,3,MAIN,1,DIV,0,SECTION,0,DIV,0,DIV",
+                  "selector": "div > section.container-lux > div.grid > div.flex",
+                  "boundingRect": {
+                    "top": 654,
+                    "bottom": 1137,
+                    "left": 80,
+                    "right": 442,
+                    "width": 362,
+                    "height": 483
+                  },
+                  "snippet": "<div class=\"flex flex-col gap-6 rounded-3xl border border-ivory/10 bg-charcoal p-8\" style=\"opacity: 1; transform: none;\">",
+                  "nodeLabel": "Concierge Desk\n\nOur hospitality team is available round-the-clock to assist wit…"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "node": {
+            "type": "node",
+            "lhId": "2-3-P",
+            "path": "1,HTML,1,BODY,0,DIV,0,DIV,3,MAIN,1,DIV,0,SECTION,0,DIV,0,DIV,2,DIV,2,DIV,1,DIV,1,P",
+            "selector": "div.mt-4 > div.flex > div > p.text-ivory/60",
+            "boundingRect": {
+              "top": 973,
+              "bottom": 989,
+              "left": 143,
+              "right": 249,
+              "width": 106,
+              "height": 16
+            },
+            "snippet": "<p class=\"text-ivory/60 mt-0.5\">",
+            "nodeLabel": "ceo@sh1eldtech.com",
+            "explanation": "Fix any of the following:\n  Element has insufficient color contrast of 3.66 (foreground color: #817870, background color: #f5ebdd, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+          },
+          "subItems": {
+            "type": "subitems",
+            "items": [
+              {
+                "relatedNode": {
+                  "type": "node",
+                  "lhId": "2-1-DIV",
+                  "path": "1,HTML,1,BODY,0,DIV,0,DIV,3,MAIN,1,DIV,0,SECTION,0,DIV,0,DIV",
+                  "selector": "div > section.container-lux > div.grid > div.flex",
+                  "boundingRect": {
+                    "top": 654,
+                    "bottom": 1137,
+                    "left": 80,
+                    "right": 442,
+                    "width": 362,
+                    "height": 483
+                  },
+                  "snippet": "<div class=\"flex flex-col gap-6 rounded-3xl border border-ivory/10 bg-charcoal p-8\" style=\"opacity: 1; transform: none;\">",
+                  "nodeLabel": "Concierge Desk\n\nOur hospitality team is available round-the-clock to assist wit…"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "node": {
+            "type": "node",
+            "lhId": "2-4-A",
+            "path": "1,HTML,1,BODY,0,DIV,0,DIV,3,MAIN,1,DIV,0,SECTION,0,DIV,0,DIV,3,DIV,0,A",
+            "selector": "div.grid > div.flex > div.mt-6 > a.flex",
+            "boundingRect": {
+              "top": 1062,
+              "bottom": 1104,
+              "left": 113,
+              "right": 409,
+              "width": 296,
+              "height": 42
+            },
+            "snippet": "<a href=\"https://wa.me/+919547250772?text=Hello%20Hotel%20Golden%20Pagoda%20Concier…\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"flex items-center justify-center gap-2 rounded-xl border border-emerald-50…\">",
+            "nodeLabel": "Chat Directly on WhatsApp",
+            "explanation": "Fix any of the following:\n  Element has insufficient color contrast of 1.42 (foreground color: #00d492, background color: #939f92, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+          },
+          "subItems": {
+            "type": "subitems",
+            "items": [
+              {
+                "relatedNode": {
+                  "type": "node",
+                  "lhId": "2-1-DIV",
+                  "path": "1,HTML,1,BODY,0,DIV,0,DIV,3,MAIN,1,DIV,0,SECTION,0,DIV,0,DIV",
+                  "selector": "div > section.container-lux > div.grid > div.flex",
+                  "boundingRect": {
+                    "top": 654,
+                    "bottom": 1137,
+                    "left": 80,
+                    "right": 442,
+                    "width": 362,
+                    "height": 483
+                  },
+                  "snippet": "<div class=\"flex flex-col gap-6 rounded-3xl border border-ivory/10 bg-charcoal p-8\" style=\"opacity: 1; transform: none;\">",
+                  "nodeLabel": "Concierge Desk\n\nOur hospitality team is available round-the-clock to assist wit…"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "node": {
+            "type": "node",
+            "lhId": "2-5-SPAN",
+            "path": "1,HTML,1,BODY,0,DIV,0,DIV,3,MAIN,1,DIV,0,SECTION,1,DIV,0,DIV,0,DIV,1,SPAN",
+            "selector": "div.mt-16 > div.overflow-hidden > div.mb-4 > span.text-xs",
+            "boundingRect": {
+              "top": 1311,
+              "bottom": 1327,
+              "left": 1013,
+              "right": 1237,
+              "width": 224,
+              "height": 16
+            },
+            "snippet": "<span class=\"text-xs text-ivory/60\">",
+            "nodeLabel": "M.G. Marg, Gangtok, Sikkim (East) - 737101",
+            "explanation": "Fix any of the following:\n  Element has insufficient color contrast of 3.66 (foreground color: #817870, background color: #f5ebdd, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+          },
+          "subItems": {
+            "type": "subitems",
+            "items": [
+              {
+                "relatedNode": {
+                  "type": "node",
+                  "lhId": "2-6-DIV",
+                  "path": "1,HTML,1,BODY,0,DIV,0,DIV,3,MAIN,1,DIV,0,SECTION,1,DIV,0,DIV",
+                  "selector": "div > section.container-lux > div.mt-16 > div.overflow-hidden",
+                  "boundingRect": {
+                    "top": 1266,
+                    "bottom": 1772,
+                    "left": 80,
+                    "right": 1262,
+                    "width": 1182,
+                    "height": 506
+                  },
+                  "snippet": "<div class=\"overflow-hidden rounded-3xl border border-champagne/30 bg-charcoal p-4 sm:…\">",
+                  "nodeLabel": "GOOGLE MAPS\nM.G. Marg, Gangtok Location\nM.G. Marg, Gangtok, Sikkim (East) - 737…"
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "heading-order": {
+      "score": 0,
+      "title": "Heading elements are not in a sequentially-descending order",
+      "displayValue": "",
+      "items": [
+        {
+          "node": {
+            "type": "node",
+            "lhId": "2-7-H3",
+            "path": "1,HTML,1,BODY,0,DIV,0,DIV,3,MAIN,1,DIV,0,SECTION,0,DIV,0,DIV,0,H3",
+            "selector": "section.container-lux > div.grid > div.flex > h3.font-display",
+            "boundingRect": {
+              "top": 687,
+              "bottom": 719,
+              "left": 113,
+              "right": 409,
+              "width": 296,
+              "height": 32
+            },
+            "snippet": "<h3 class=\"font-display text-2xl text-ivory\">",
+            "nodeLabel": "Concierge Desk",
+            "explanation": "Fix any of the following:\n  Heading order invalid"
+          },
+          "subItems": {
+            "type": "subitems",
+            "items": [
+              {
+                "relatedNode": {
+                  "type": "node",
+                  "lhId": "2-8-H1",
+                  "path": "1,HTML,1,BODY,0,DIV,0,DIV,3,MAIN,0,SECTION,2,DIV,0,DIV,0,DIV,1,H1",
+                  "selector": "div.container-lux > div.grid > div.max-w-lg > h1.font-display",
+                  "boundingRect": {
+                    "top": 252,
+                    "bottom": 382,
+                    "left": 80,
+                    "right": 639,
+                    "width": 559,
+                    "height": 130
+                  },
+                  "snippet": "<h1 class=\"font-display text-ivory leading-tight mt-3 text-4xl sm:text-5xl lg:text-[3…\">",
+                  "nodeLabel": "Contact Hotel Golden Pagoda"
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "link-name": {
+      "score": 0,
+      "title": "Links do not have a discernible name",
+      "displayValue": "",
+      "items": [
+        {
+          "node": {
+            "type": "node",
+            "lhId": "2-11-A",
+            "path": "1,HTML,1,BODY,0,DIV,0,DIV,4,FOOTER,0,DIV,0,DIV,0,DIV,2,DIV,0,A",
+            "selector": "div.grid > div.flex > div.flex > a.hover:text-white",
+            "boundingRect": {
+              "top": 2484,
+              "bottom": 2502,
+              "left": 80,
+              "right": 98,
+              "width": 18,
+              "height": 18
+            },
+            "snippet": "<a href=\"https://instagram.com\" target=\"_blank\" rel=\"noreferrer\" class=\"hover:text-white\">",
+            "nodeLabel": "div.grid > div.flex > div.flex > a.hover:text-white",
+            "explanation": "Fix all of the following:\n  Element is in tab order and does not have accessible text\n\nFix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+          }
+        },
+        {
+          "node": {
+            "type": "node",
+            "lhId": "2-12-A",
+            "path": "1,HTML,1,BODY,0,DIV,0,DIV,4,FOOTER,0,DIV,0,DIV,0,DIV,2,DIV,1,A",
+            "selector": "div.grid > div.flex > div.flex > a.hover:text-white",
+            "boundingRect": {
+              "top": 2484,
+              "bottom": 2502,
+              "left": 110,
+              "right": 128,
+              "width": 18,
+              "height": 18
+            },
+            "snippet": "<a href=\"https://facebook.com\" target=\"_blank\" rel=\"noreferrer\" class=\"hover:text-white\">",
+            "nodeLabel": "div.grid > div.flex > div.flex > a.hover:text-white",
+            "explanation": "Fix all of the following:\n  Element is in tab order and does not have accessible text\n\nFix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+          }
+        },
+        {
+          "node": {
+            "type": "node",
+            "lhId": "2-13-A",
+            "path": "1,HTML,1,BODY,0,DIV,0,DIV,4,FOOTER,0,DIV,0,DIV,0,DIV,2,DIV,2,A",
+            "selector": "div.grid > div.flex > div.flex > a.hover:text-white",
+            "boundingRect": {
+              "top": 2484,
+              "bottom": 2502,
+              "left": 140,
+              "right": 158,
+              "width": 18,
+              "height": 18
+            },
+            "snippet": "<a href=\"https://twitter.com\" target=\"_blank\" rel=\"noreferrer\" class=\"hover:text-white\">",
+            "nodeLabel": "div.grid > div.flex > div.flex > a.hover:text-white",
+            "explanation": "Fix all of the following:\n  Element is in tab order and does not have accessible text\n\nFix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+          }
+        }
+      ]
+    },
+    "link-in-text-block": {
+      "score": 0,
+      "title": "Links rely on color to be distinguishable.",
+      "displayValue": "",
+      "items": [
+        {
+          "node": {
+            "type": "node",
+            "lhId": "2-9-A",
+            "path": "1,HTML,1,BODY,0,DIV,0,DIV,3,MAIN,1,DIV,0,SECTION,2,DIV,2,DIV,2,DIV,1,P,1,A",
+            "selector": "div.mt-4 > div > p > a.text-champagne",
+            "boundingRect": {
+              "top": 2002,
+              "bottom": 2020,
+              "left": 995,
+              "right": 1101,
+              "width": 106,
+              "height": 18
+            },
+            "snippet": "<a href=\"mailto:ceo@sh1eldtech.com\" class=\"text-champagne hover:underline\">",
+            "nodeLabel": "ceo@sh1eldtech.com",
+            "explanation": "Fix any of the following:\n  The link has insufficient color contrast of 1.92:1 with the surrounding text. (Minimum contrast is 3:1, link text: #800020, surrounding text: #6e6661)\n  The link has no styling (such as underline) to distinguish it from the surrounding text"
+          },
+          "subItems": {
+            "type": "subitems",
+            "items": [
+              {
+                "relatedNode": {
+                  "type": "node",
+                  "lhId": "2-10-P",
+                  "path": "1,HTML,1,BODY,0,DIV,0,DIV,3,MAIN,1,DIV,0,SECTION,2,DIV,2,DIV,2,DIV,1,P",
+                  "selector": "div#privacy-policy > div.mt-4 > div > p",
+                  "boundingRect": {
+                    "top": 1982,
+                    "bottom": 2041,
+                    "left": 870,
+                    "right": 1221,
+                    "width": 351,
+                    "height": 59
+                  },
+                  "snippet": "<p>",
+                  "nodeLabel": "We never sell or rent guest data. For data access, correction, or deletion requ…"
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "select-name": {
+      "score": 0,
+      "title": "Select elements do not have associated label elements.",
+      "displayValue": "",
+      "items": [
+        {
+          "node": {
+            "type": "node",
+            "lhId": "2-14-SELECT",
+            "path": "1,HTML,1,BODY,0,DIV,0,DIV,3,MAIN,1,DIV,0,SECTION,0,DIV,1,DIV,0,FORM,2,DIV,1,DIV,1,SELECT",
+            "selector": "form.flex > div.grid > div > select.w-full",
+            "boundingRect": {
+              "top": 849,
+              "bottom": 895,
+              "left": 884,
+              "right": 1229,
+              "width": 345,
+              "height": 46
+            },
+            "snippet": "<select name=\"subject\" class=\"w-full rounded-xl border border-ivory/15 bg-obsidian px-3.5 py-3 text-xs t…\">",
+            "nodeLabel": "General Inquiry\nSuite Booking Request\nAirport & Private Transfer\nSpa & Fine Din…",
+            "explanation": "Fix any of the following:\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+          }
+        }
+      ]
+    },
+    "unused-javascript": {
+      "score": 0,
+      "title": "Reduce unused JavaScript",
+      "displayValue": "Est savings of 72 KiB",
+      "items": [
+        {
+          "url": "http://127.0.0.1:4175/assets/vendor-_7rr2CWs.js",
+          "totalBytes": 101428,
+          "wastedBytes": 50570,
+          "wastedPercent": 49.85746713001558
+        },
+        {
+          "url": "http://127.0.0.1:4175/assets/motion-BEq1et2G.js",
+          "totalBytes": 43456,
+          "wastedBytes": 23504,
+          "wastedPercent": 54.085902589930214
+        }
+      ]
+    },
+    "agent-accessibility-tree": {
+      "score": 0,
+      "title": "Accessibility tree is not well-formed",
+      "displayValue": "",
+      "items": [
+        {
+          "type": "list-section",
+          "title": "Failed Audits",
+          "value": {
+            "type": "table",
+            "headings": [
+              {
+                "key": "description",
+                "valueType": "text",
+                "label": "Description"
+              },
+              {
+                "key": "node",
+                "valueType": "node",
+                "label": "Failing Element"
+              }
+            ],
+            "items": [
+              {
+                "description": "Links must have discernible text",
+                "node": {
+                  "type": "node",
+                  "lhId": "2-11-A",
+                  "path": "1,HTML,1,BODY,0,DIV,0,DIV,4,FOOTER,0,DIV,0,DIV,0,DIV,2,DIV,0,A",
+                  "selector": "div.grid > div.flex > div.flex > a.hover:text-white",
+                  "boundingRect": {
+                    "top": 2484,
+                    "bottom": 2502,
+                    "left": 80,
+                    "right": 98,
+                    "width": 18,
+                    "height": 18
+                  },
+                  "snippet": "<a href=\"https://instagram.com\" target=\"_blank\" rel=\"noreferrer\" class=\"hover:text-white\">",
+                  "nodeLabel": "div.grid > div.flex > div.flex > a.hover:text-white"
+                }
+              },
+              {
+                "description": "Select element must have an accessible name",
+                "node": {
+                  "type": "node",
+                  "lhId": "2-14-SELECT",
+                  "path": "1,HTML,1,BODY,0,DIV,0,DIV,3,MAIN,1,DIV,0,SECTION,0,DIV,1,DIV,0,FORM,2,DIV,1,DIV,1,SELECT",
+                  "selector": "form.flex > div.grid > div > select.w-full",
+                  "boundingRect": {
+                    "top": 849,
+                    "bottom": 895,
+                    "left": 884,
+                    "right": 1229,
+                    "width": 345,
+                    "height": 46
+                  },
+                  "snippet": "<select name=\"subject\" class=\"w-full rounded-xl border border-ivory/15 bg-obsidian px-3.5 py-3 text-xs t…\">",
+                  "nodeLabel": "General Inquiry\nSuite Booking Request\nAirport & Private Transfer\nSpa & Fine Din…"
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "llms-txt": {
+      "score": 0,
+      "title": "llms.txt does not follow recommendations",
+      "displayValue": "",
+      "items": []
+    },
+    "ard-schema": {
+      "score": 0,
+      "title": "ARD manifest is invalid",
+      "displayValue": "",
+      "items": [
+        {
+          "element": "Root",
+          "issue": "Malformed JSON in manifest: SyntaxError: Unexpected token '<', \"<!doctype \"... is not valid JSON",
+          "severity": "Error"
+        }
+      ]
+    },
+    "cls-culprits-insight": {
+      "score": 0,
+      "title": "Layout shift culprits",
+      "displayValue": "",
+      "items": [
+        {
+          "type": "table",
+          "headings": [
+            {
+              "key": "node",
+              "valueType": "node",
+              "subItemsHeading": {
+                "key": "extra"
+              },
+              "label": "Element"
+            },
+            {
+              "key": "score",
+              "valueType": "numeric",
+              "subItemsHeading": {
+                "key": "cause",
+                "valueType": "text"
+              },
+              "granularity": 0.001,
+              "label": "Layout shift score"
+            }
+          ],
+          "items": [
+            {
+              "node": {
+                "type": "text",
+                "value": "Total"
+              },
+              "score": 0.32418077863770967
+            },
+            {
+              "node": {
+                "type": "node",
+                "lhId": "page-7-FOOTER",
+                "path": "1,HTML,1,BODY,0,DIV,0,DIV,4,FOOTER",
+                "selector": "body > div#root > div.relative > footer.border-t",
+                "boundingRect": {
+                  "top": 2194,
+                  "bottom": 2663,
+                  "left": 0,
+                  "right": 1342,
+                  "width": 1342,
+                  "height": 470
+                },
+                "snippet": "<footer class=\"border-t border-[#800020]/30 bg-[#5C1025] text-[#FAF7F2]/85 pt-20 pb-24 sm…\">",
+                "nodeLabel": "Hotel Golden Pagoda\n\nLocated on iconic M.G. Marg, Gangtok, Sikkim (East) - 7371…"
+              },
+              "score": 0.3212765957446809
+            },
+            {
+              "node": {
+                "type": "node",
+                "lhId": "page-1-H1",
+                "path": "1,HTML,1,BODY,0,DIV,0,DIV,3,MAIN,0,SECTION,2,DIV,0,DIV,0,DIV,1,H1",
+                "selector": "div.container-lux > div.grid > div.max-w-lg > h1.font-display",
+                "boundingRect": {
+                  "top": 252,
+                  "bottom": 382,
+                  "left": 80,
+                  "right": 639,
+                  "width": 559,
+                  "height": 130
+                },
+                "snippet": "<h1 class=\"font-display text-ivory leading-tight mt-3 text-4xl sm:text-5xl lg:text-[3…\">",
+                "nodeLabel": "Contact Hotel Golden Pagoda"
+              },
+              "score": 0.002726114482329015,
+              "subItems": {
+                "type": "subitems",
+                "items": [
+                  {
+                    "extra": {
+                      "type": "url",
+                      "value": "https://fonts.gstatic.com/s/marcellus/v14/wEO_EBrOk8hQLDvIAF81VvoK_kgXiQ.woff2"
+                    },
+                    "cause": "Web font"
+                  }
+                ]
+              }
+            },
+            {
+              "node": {
+                "type": "node",
+                "lhId": "page-3-UL",
+                "path": "1,HTML,1,BODY,0,DIV,0,DIV,2,HEADER,0,NAV,1,UL",
+                "selector": "div.relative > header.fixed > nav.container-lux > ul.hidden",
+                "boundingRect": {
+                  "top": 26,
+                  "bottom": 50,
+                  "left": 532,
+                  "right": 1024,
+                  "width": 492,
+                  "height": 24
+                },
+                "snippet": "<ul class=\"hidden lg:flex items-center gap-7 text-xs uppercase tracking-[0.2em]\">",
+                "nodeLabel": "HOME\nABOUT\nROOMS\nTRAVEL\nGALLERY\nCONTACT"
+              },
+              "score": 0.00009353684989544843,
+              "subItems": {
+                "type": "subitems",
+                "items": [
+                  {
+                    "extra": {
+                      "type": "url",
+                      "value": "https://fonts.gstatic.com/s/jost/v20/92zatBhPNqw73oTd4jQmfxI.woff2"
+                    },
+                    "cause": "Web font"
+                  }
+                ]
+              }
+            },
+            {
+              "node": {
+                "type": "node",
+                "lhId": "page-6-P",
+                "path": "1,HTML,1,BODY,0,DIV,0,DIV,3,MAIN,0,SECTION,2,DIV,0,DIV,0,DIV,0,P",
+                "selector": "div.container-lux > div.grid > div.max-w-lg > p.font-script",
+                "boundingRect": {
+                  "top": 192,
+                  "bottom": 240,
+                  "left": 80,
+                  "right": 639,
+                  "width": 559,
+                  "height": 48
+                },
+                "snippet": "<p class=\"font-script text-champagne leading-none text-4xl sm:text-5xl\">",
+                "nodeLabel": "24/7 Concierge Support"
+              },
+              "score": 0.00008453156080429173,
+              "subItems": {
+                "type": "subitems",
+                "items": [
+                  {
+                    "extra": {
+                      "type": "url",
+                      "value": "https://fonts.gstatic.com/s/allura/v23/9oRPNYsQpS4zjuA_iwgWHNn7GQ.woff2"
+                    },
+                    "cause": "Web font"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "image-delivery-insight": {
+      "score": 0,
+      "title": "Improve image delivery",
+      "displayValue": "Est savings of 351 KiB",
+      "items": [
+        {
+          "node": {
+            "type": "node",
+            "lhId": "page-0-IMG",
+            "path": "1,HTML,1,BODY,0,DIV,0,DIV,3,MAIN,0,SECTION,2,DIV,0,DIV,1,DIV,2,DIV,0,DIV,0,IMG",
+            "selector": "div.relative > div.relative > div.relative > img.h-full",
+            "boundingRect": {
+              "top": 239,
+              "bottom": 525,
+              "left": 975,
+              "right": 1261,
+              "width": 286,
+              "height": 286
+            },
+            "snippet": "<img alt=\"Contact Hotel Golden Pagoda\" loading=\"lazy\" decoding=\"async\" class=\"h-full w-full object-cover transition-all duration-700 ease-out scale-100 …\" src=\"/assets/hotel/facade/IMG_6873.jpg\">",
+            "nodeLabel": "Contact Hotel Golden Pagoda"
+          },
+          "url": "http://127.0.0.1:4175/assets/hotel/facade/IMG_6873.jpg",
+          "totalBytes": 377637,
+          "wastedBytes": 359460,
+          "subItems": {
+            "type": "subitems",
+            "items": [
+              {
+                "reason": "Using a modern image format (WebP, AVIF) or increasing the image compression could improve this image’s download size",
+                "wastedBytes": 137427
+              },
+              {
+                "reason": "This image file is larger than it needs to be (1200x1201) for its displayed dimensions (286x381). Use responsive images to reduce the image download size.",
+                "wastedBytes": 349061
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "lcp-discovery-insight": {
+      "score": 0,
+      "title": "LCP request discovery",
+      "displayValue": "",
+      "items": [
+        {
+          "type": "checklist",
+          "items": {
+            "priorityHinted": {
+              "label": "fetchpriority=high should be applied",
+              "value": false
+            },
+            "requestDiscoverable": {
+              "label": "Request is discoverable in initial document",
+              "value": false
+            },
+            "eagerlyLoaded": {
+              "label": "LCP resources shouldn’t use loading=lazy",
+              "value": false
+            }
+          }
+        },
+        {
+          "type": "node",
+          "lhId": "page-0-IMG",
+          "path": "1,HTML,1,BODY,0,DIV,0,DIV,3,MAIN,0,SECTION,2,DIV,0,DIV,1,DIV,2,DIV,0,DIV,0,IMG",
+          "selector": "div.relative > div.relative > div.relative > img.h-full",
+          "boundingRect": {
+            "top": 239,
+            "bottom": 525,
+            "left": 975,
+            "right": 1261,
+            "width": 286,
+            "height": 286
+          },
+          "snippet": "<img alt=\"Contact Hotel Golden Pagoda\" loading=\"lazy\" decoding=\"async\" class=\"h-full w-full object-cover transition-all duration-700 ease-out scale-100 …\" src=\"/assets/hotel/facade/IMG_6873.jpg\">",
+          "nodeLabel": "Contact Hotel Golden Pagoda"
+        }
+      ]
+    },
+    "network-dependency-tree-insight": {
+      "score": 0,
+      "title": "Network dependency tree",
+      "displayValue": "",
+      "items": [
+        {
+          "type": "list-section",
+          "value": {
+            "type": "network-tree",
+            "chains": {
+              "E748AC3FDCA775AA04AB9C92F9E383C4": {
+                "url": "http://127.0.0.1:4175/contact",
+                "navStartToEndTime": 54,
+                "transferSize": 1308,
+                "isLongest": true,
+                "children": {
+                  "17356.8": {
+                    "url": "http://127.0.0.1:4175/assets/index-Bh1PiplV.css",
+                    "navStartToEndTime": 94,
+                    "transferSize": 14026,
+                    "isLongest": true,
+                    "children": {
+                      "17356.16": {
+                        "url": "https://fonts.googleapis.com/css2?family=Allura&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Marcellus&family=Jost:wght@300;400;500;600&display=swap",
+                        "navStartToEndTime": 417,
+                        "transferSize": 1508,
+                        "isLongest": true,
+                        "children": {
+                          "17356.29": {
+                            "url": "https://fonts.gstatic.com/s/cormorantgaramond/v21/co3bmX5slCNuHLi8bLeY9MK7whWMhyjYqXtKky2F7g.woff2",
+                            "navStartToEndTime": 881,
+                            "transferSize": 37911,
+                            "isLongest": true,
+                            "children": {}
+                          },
+                          "17356.47": {
+                            "url": "https://fonts.gstatic.com/s/jost/v20/92zatBhPNqw73oTd4jQmfxI.woff2",
+                            "navStartToEndTime": 848,
+                            "transferSize": 26715,
+                            "children": {}
+                          },
+                          "17356.19": {
+                            "url": "https://fonts.gstatic.com/s/allura/v23/9oRPNYsQpS4zjuA_iwgWHNn7GQ.woff2",
+                            "navStartToEndTime": 728,
+                            "transferSize": 26591,
+                            "children": {}
+                          },
+                          "17356.58": {
+                            "url": "https://fonts.gstatic.com/s/marcellus/v14/wEO_EBrOk8hQLDvIAF81VvoK_kgXiQ.woff2",
+                            "navStartToEndTime": 648,
+                            "transferSize": 14804,
+                            "children": {}
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "17356.2": {
+                    "url": "http://127.0.0.1:4175/assets/index-wdYwpAqA.js",
+                    "navStartToEndTime": 100,
+                    "transferSize": 40478,
+                    "children": {}
+                  }
+                }
+              }
+            },
+            "longestChain": {
+              "duration": 881
+            }
+          }
+        },
+        {
+          "type": "list-section",
+          "title": "Preconnected origins",
+          "description": "[preconnect](https://developer.chrome.com/docs/lighthouse/performance/uses-rel-preconnect/) hints help the browser establish a connection earlier in the page load, saving time when the first request for that origin is made. The following are the origins that the page preconnected to.",
+          "value": {
+            "type": "table",
+            "headings": [
+              {
+                "key": "origin",
+                "valueType": "text",
+                "subItemsHeading": {
+                  "key": "warning"
+                },
+                "label": "Origin"
+              },
+              {
+                "key": "source",
+                "valueType": "node",
+                "label": "Source"
+              }
+            ],
+            "items": [
+              {
+                "origin": "https://fonts.googleapis.com/",
+                "source": {
+                  "type": "node",
+                  "lhId": "page-9-LINK",
+                  "path": "1,HTML,0,HEAD,12,LINK",
+                  "selector": "head > link",
+                  "boundingRect": {
+                    "top": 0,
+                    "bottom": 0,
+                    "left": 0,
+                    "right": 0,
+                    "width": 0,
+                    "height": 0
+                  },
+                  "snippet": "<link rel=\"preconnect\" href=\"https://fonts.googleapis.com\">",
+                  "nodeLabel": "head > link"
+                },
+                "subItems": {
+                  "type": "subitems",
+                  "items": [
+                    {
+                      "warning": "Unused preconnect. Check that the crossorigin attribute is used properly."
+                    }
+                  ]
+                }
+              },
+              {
+                "origin": "https://fonts.gstatic.com/",
+                "source": {
+                  "type": "node",
+                  "lhId": "page-10-LINK",
+                  "path": "1,HTML,0,HEAD,13,LINK",
+                  "selector": "head > link",
+                  "boundingRect": {
+                    "top": 0,
+                    "bottom": 0,
+                    "left": 0,
+                    "right": 0,
+                    "width": 0,
+                    "height": 0
+                  },
+                  "snippet": "<link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin=\"\">",
+                  "nodeLabel": "head > link"
+                },
+                "subItems": {
+                  "type": "subitems",
+                  "items": []
+                }
+              }
+            ]
+          }
+        },
+        {
+          "type": "list-section",
+          "title": "Preconnect candidates",
+          "description": "Add [preconnect](https://developer.chrome.com/docs/lighthouse/performance/uses-rel-preconnect/) hints to your most important origins, but try to use no more than 4",
+          "value": {
+            "type": "table",
+            "headings": [
+              {
+                "key": "origin",
+                "valueType": "text",
+                "label": "Origin"
+              },
+              {
+                "key": "wastedMs",
+                "valueType": "ms",
+                "label": "Est LCP savings"
+              }
+            ],
+            "items": [
+              {
+                "origin": "https://fonts.googleapis.com",
+                "wastedMs": 244.019
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "render-blocking-insight": {
+      "score": 0,
+      "title": "Render-blocking requests",
+      "displayValue": "Est savings of 560 ms",
+      "items": [
+        {
+          "url": "https://fonts.googleapis.com/css2?family=Allura&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Marcellus&family=Jost:wght@300;400;500;600&display=swap",
+          "totalBytes": 1508,
+          "wastedMs": 509
+        },
+        {
+          "url": "http://127.0.0.1:4175/assets/index-Bh1PiplV.css",
+          "totalBytes": 14026,
+          "wastedMs": 51
+        }
+      ]
+    }
+  }
+}

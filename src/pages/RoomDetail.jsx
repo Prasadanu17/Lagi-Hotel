@@ -1,8 +1,7 @@
 import { useState, useEffect } from 'react'
-import { useParams, Link, useNavigate } from 'react-router-dom'
+import { useParams, Link } from 'react-router-dom'
 import { Helmet } from 'react-helmet-async'
-import { motion } from 'framer-motion'
-import { Heart, Scale, Check, Maximize, Users, ShieldCheck, Eye, ArrowLeft, Star, Calendar } from 'lucide-react'
+import { Heart, Scale, Check, Maximize, Users, ShieldCheck, ArrowLeft, Star, Calendar } from 'lucide-react'
 import PageTransition from '../components/layout/PageTransition'
 import SectionHeading from '../components/ui/SectionHeading'
 import LazyImage from '../components/ui/LazyImage'
@@ -10,17 +9,15 @@ import LightboxModal from '../components/common/LightboxModal'
 import VirtualTourViewer from '../components/rooms/VirtualTourViewer'
 import BookingFormModal from '../components/booking/BookingFormModal'
 import RoomCard from '../components/rooms/RoomCard'
+import NotFound from './NotFound'
 import { ROOMS } from '../data/rooms'
-import { GUEST_REVIEWS } from '../data/reviews'
 import { useWishlist } from '../context/WishlistContext'
 import { useCompare } from '../context/CompareContext'
 import { useRecentlyViewed } from '../context/RecentlyViewedContext'
-import { fadeUp } from '../animations/variants'
 
 export default function RoomDetail() {
   const { slug } = useParams()
-  const navigate = useNavigate()
-  const room = ROOMS.find((r) => r.slug === slug) || ROOMS[0]
+  const room = ROOMS.find((r) => r.slug === slug)
 
   const [activeTab, setActiveTab] = useState('overview') // overview, virtual-tour, reviews, policies
   const [lightboxOpen, setLightboxOpen] = useState(false)
@@ -31,14 +28,18 @@ export default function RoomDetail() {
   const { toggleCompare, isCompared } = useCompare()
   const { addRecentlyViewed } = useRecentlyViewed()
 
-  const saved = isWishlisted(room.slug)
-  const compared = isCompared(room.slug)
-
   useEffect(() => {
     if (room?.slug) {
       addRecentlyViewed(room.slug)
     }
-  }, [room?.slug])
+  }, [room?.slug, addRecentlyViewed])
+
+  if (!room) {
+    return <NotFound />
+  }
+
+  const saved = isWishlisted(room.slug)
+  const compared = isCompared(room.slug)
 
   const openLightbox = (index) => {
     setLightboxIndex(index)
@@ -50,7 +51,7 @@ export default function RoomDetail() {
   return (
     <PageTransition>
       <Helmet>
-        <title>{room.name} — Hotel Golden Pagoda Luxury Sanctuary</title>
+        <title>{`${room.name} — Hotel Golden Pagoda`}</title>
         <meta name="description" content={room.description} />
       </Helmet>
 

@@ -3,10 +3,9 @@ import { Helmet } from 'react-helmet-async'
 import { motion, AnimatePresence } from 'framer-motion'
 import { Check, Sparkles, X } from 'lucide-react'
 import PageTransition from '../components/layout/PageTransition'
-import SectionHeading from '../components/ui/SectionHeading'
 import LazyImage from '../components/ui/LazyImage'
 import { HOTEL_FACILITIES, FACILITY_CATEGORIES } from '../data/facilities'
-import { staggerContainer, fadeUp } from '../animations/variants'
+import { staggerContainer } from '../animations/variants'
 
 export default function Facilities() {
   const [selectedCategory, setSelectedCategory] = useState('All')

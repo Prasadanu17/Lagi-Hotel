@@ -83,15 +83,51 @@ export const OFFERS = [
 ]
 
 export const GALLERY_IMAGES = [
-  { src: '/assets/hotel/facade/IMG_6854.jpg', category: 'Facade' },
-  { src: '/assets/hotel/king-large/IMG_4827.jpg', category: 'Rooms' },
-  { src: '/assets/hotel/king/IMG_6992.jpg', category: 'Suites' },
-  { src: '/assets/hotel/facade/IMG_6873.jpg', category: 'Lounge' },
-  { src: '/assets/hotel/queen/IMG_7029.jpg', category: 'Rooms' },
-  { src: '/assets/hotel/standard/IMG_7154.jpg', category: 'Rooms' },
-  { src: '/assets/hotel/facade/IMG_6882.jpg', category: 'Facade' },
-  { src: '/assets/hotel/king-large/IMG_4841.jpg', category: 'Suites' },
-  { src: '/assets/hotel/facade/IMG_6894.jpg', category: 'Dining' },
+  // 01_King Large
+  { src: '/assets/hotel/king-large/IMG_4827.jpg', category: 'King Large', title: 'King Large Room' },
+  { src: '/assets/hotel/king-large/IMG_4832.jpg', category: 'King Large', title: 'King Large Interior' },
+  { src: '/assets/hotel/king-large/IMG_4840.jpg', category: 'King Large', title: 'King Large Seating' },
+  { src: '/assets/hotel/king-large/IMG_4841.jpg', category: 'King Large', title: 'King Large Suite View' },
+  { src: '/assets/hotel/king-large/IMG_7044.jpg', category: 'King Large', title: 'King Large Bedroom' },
+  { src: '/assets/hotel/king-large/IMG_7208.jpg', category: 'King Large', title: 'King Large Washroom' },
+
+  // 02_King
+  { src: '/assets/hotel/king/IMG_6992.jpg', category: 'King', title: 'King Room' },
+  { src: '/assets/hotel/king/IMG_6995.jpg', category: 'King', title: 'King Room Bed' },
+  { src: '/assets/hotel/king/IMG_7059.jpg', category: 'King', title: 'King Room View' },
+  { src: '/assets/hotel/king/IMG_7067.jpg', category: 'King', title: 'King Room Interior' },
+  { src: '/assets/hotel/king/IMG_7078.jpg', category: 'King', title: 'King Room Amenities' },
+  { src: '/assets/hotel/king/IMG_7087.jpg', category: 'King', title: 'King Room Washroom' },
+
+  // 03_Queen
+  { src: '/assets/hotel/queen/IMG_7029.jpg', category: 'Queen', title: 'Queen Room' },
+  { src: '/assets/hotel/queen/IMG_7208.jpg', category: 'Queen', title: 'Queen Room Washroom' },
+  { src: '/assets/hotel/queen/IMG_7215.jpg', category: 'Queen', title: 'Queen Room Interior' },
+  { src: '/assets/hotel/queen/IMG_7222.jpg', category: 'Queen', title: 'Queen Room Comfort' },
+  { src: '/assets/hotel/queen/IMG_7224.jpg', category: 'Queen', title: 'Queen Room View' },
+
+  // 04_Standard
+  { src: '/assets/hotel/standard/IMG_7154.jpg', category: 'Standard', title: 'Standard Room' },
+  { src: '/assets/hotel/standard/IMG_7158.jpg', category: 'Standard', title: 'Standard Room Bed' },
+  { src: '/assets/hotel/standard/IMG_7164.jpg', category: 'Standard', title: 'Standard Room Interior' },
+  { src: '/assets/hotel/standard/IMG_7167.jpg', category: 'Standard', title: 'Standard Room View' },
+  { src: '/assets/hotel/standard/IMG_7177.jpg', category: 'Standard', title: 'Standard Room Amenities' },
+  { src: '/assets/hotel/standard/IMG_7180.jpg', category: 'Standard', title: 'Standard Room Washroom' },
+
+  // Facade & Common Areas
+  { src: '/assets/hotel/facade/IMG_6854.jpg', category: 'Facade & Common Areas', title: 'Hotel Facade on M.G. Marg' },
+  { src: '/assets/hotel/facade/IMG_6873.jpg', category: 'Facade & Common Areas', title: 'Lobby & Reception' },
+  { src: '/assets/hotel/facade/IMG_6809.jpg', category: 'Facade & Common Areas', title: 'Common Area & Corridor' },
+  { src: '/assets/hotel/facade/IMG_6812.jpg', category: 'Facade & Common Areas', title: 'Hotel Entrance' },
+  { src: '/assets/hotel/facade/IMG_6813.jpg', category: 'Facade & Common Areas', title: 'Reception Lounge' },
+  { src: '/assets/hotel/facade/IMG_6858.jpg', category: 'Facade & Common Areas', title: 'Exterior Architecture' },
+  { src: '/assets/hotel/facade/IMG_6862.jpg', category: 'Facade & Common Areas', title: 'M.G. Marg View' },
+  { src: '/assets/hotel/facade/IMG_6863.jpg', category: 'Facade & Common Areas', title: 'Dining & Common Space' },
+  { src: '/assets/hotel/facade/IMG_6866.jpg', category: 'Facade & Common Areas', title: 'Guest Lounge' },
+  { src: '/assets/hotel/facade/IMG_6882.jpg', category: 'Facade & Common Areas', title: 'Staircase & Hallway' },
+  { src: '/assets/hotel/facade/IMG_6885.jpg', category: 'Facade & Common Areas', title: 'Floor Corridor' },
+  { src: '/assets/hotel/facade/IMG_6894.jpg', category: 'Facade & Common Areas', title: 'Common Seating Area' },
+  { src: '/assets/hotel/facade/IMG_6898.jpg', category: 'Facade & Common Areas', title: 'Hotel Exterior' },
 ]
 
 export const TESTIMONIALS = [

@@ -7,7 +7,6 @@ import Hero from '../components/sections/Hero'
 import AboutHighlightsSection from '../components/sections/AboutHighlightsSection'
 import SectionHeading from '../components/ui/SectionHeading'
 import RoomCard from '../components/rooms/RoomCard'
-import LazyImage from '../components/ui/LazyImage'
 import Button from '../components/ui/Button'
 import { ROOMS } from '../data/rooms'
 import { GUEST_REVIEWS, REVIEW_CATEGORIES } from '../data/reviews'
@@ -57,7 +56,7 @@ export default function Home() {
   const [isRecommenderOpen, setIsRecommenderOpen] = useState(false)
   const [selectedWhyFeatureModal, setSelectedWhyFeatureModal] = useState(null)
   const [isBookingModalOpen, setIsBookingModalOpen] = useState(false)
-  const [bookingModalContext, setBookingModalContext] = useState(null)
+  const bookingModalContext = null
 
   const [reviewTab, setReviewTab] = useState('All')
   const [activeFaq, setActiveFaq] = useState(null)
@@ -72,7 +71,7 @@ export default function Home() {
   return (
     <PageTransition>
       <Helmet>
-        <title>{siteConfig.name} — {siteConfig.tagline}</title>
+        <title>{`${siteConfig.name} — ${siteConfig.tagline}`}</title>
         <meta name="description" content={siteConfig.description} />
       </Helmet>
 
@@ -106,7 +105,7 @@ export default function Home() {
             className="flex flex-col gap-6"
           >
             <p className="text-sm leading-relaxed text-ivory/70 sm:text-base">
-              Every suite and villa is crafted from native teak wood, artisanal brass, and floor-to-ceiling panoramic glass. Experience absolute privacy paired with 24/7 dedicated butler service.
+              Thoughtfully appointed rooms in the heart of M.G. Marg, Gangtok — pairing warm Himalayan hospitality with 24/7 room service, all-day dining, and our signature rooftop restaurant &amp; bar.
             </p>
             <div className="flex flex-wrap items-center gap-6">
               <Button to="/about" variant="outline">
@@ -134,13 +133,17 @@ export default function Home() {
         >
           <SectionHeading
             eyebrow="Accommodations"
-            title="Featured Suites & Villas"
+            title="Featured Rooms & Suites"
             subtitle="Discover hand-finished sanctuaries designed for restorative rest."
           />
           <Button to="/rooms" variant="outline" className="shrink-0">
             View All Rooms
           </Button>
         </motion.div>
+
+        <p className="mb-6 text-[11px] uppercase tracking-wider text-champagne/80">
+          Preview Content — Sample room categories &amp; descriptions awaiting final client confirmation
+        </p>
 
         <motion.div
           initial="hidden"
@@ -233,6 +236,9 @@ export default function Home() {
             eyebrow="Guest Testimonials"
             title="Stories From Our Residents"
           />
+          <p className="mt-3 text-[11px] uppercase tracking-wider text-champagne/80">
+            Preview Content — Sample guest testimonials awaiting verified client reviews
+          </p>
 
           <div className="mt-6 inline-flex max-w-full flex-wrap justify-center gap-1.5 rounded-2xl sm:rounded-full border border-ivory/10 bg-charcoal/80 p-2 sm:p-1.5">
             {REVIEW_CATEGORIES.map((cat) => {
@@ -242,16 +248,11 @@ export default function Home() {
                   key={cat}
                   onClick={() => setReviewTab(cat)}
                   className={`relative rounded-full px-3 py-1.5 sm:px-4 text-[11px] sm:text-xs uppercase tracking-wider transition-colors ${
-                    isActive ? 'text-obsidian font-semibold' : 'text-ivory/70 hover:text-ivory'
+                    isActive
+                      ? 'bg-champagne text-obsidian font-semibold'
+                      : 'text-ivory/70 hover:text-ivory'
                   }`}
                 >
-                  {isActive && (
-                    <motion.span
-                      layoutId="reviewFilterPill"
-                      transition={{ type: 'spring', stiffness: 380, damping: 30 }}
-                      className="absolute inset-0 rounded-full bg-champagne"
-                    />
-                  )}
                   <span className="relative z-10">{cat}</span>
                 </button>
               )
@@ -260,7 +261,6 @@ export default function Home() {
         </div>
 
         <motion.div
-          layout
           variants={staggerContainer(0.15)}
           initial="hidden"
           whileInView="show"
@@ -271,7 +271,6 @@ export default function Home() {
             {filteredReviews.map((rev) => (
               <motion.div
                 key={rev.id}
-                layout
                 variants={fadeUp}
                 initial="hidden"
                 animate="show"
@@ -298,8 +297,8 @@ export default function Home() {
                     className="h-10 w-10 rounded-full object-cover border border-champagne/30"
                   />
                   <div>
-                    <h4 className="font-display text-sm text-ivory">{rev.name}</h4>
-                    <p className="text-[10px] text-ivory/50">{rev.origin}</p>
+                    <h3 className="font-display text-sm text-ivory">{rev.name}</h3>
+                    <p className="text-[10px] text-ivory/75">{rev.origin}</p>
                   </div>
                 </div>
               </motion.div>

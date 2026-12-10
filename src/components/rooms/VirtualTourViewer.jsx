@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { Eye, RotateCw, Sparkles, Maximize2 } from 'lucide-react'
+import { Eye, RotateCw } from 'lucide-react'
 
 export default function VirtualTourViewer({ tourImage, roomName }) {
   const [isRotating, setIsRotating] = useState(false)

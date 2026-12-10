@@ -24,10 +24,10 @@ export default function Rooms() {
   return (
     <PageTransition>
       <Helmet>
-        <title>Accommodations & Suites — Hotel Golden Pagoda</title>
+        <title>Rooms &amp; Accommodations — Hotel Golden Pagoda, M.G. Marg, Gangtok</title>
         <meta
           name="description"
-          content="Explore our luxury rooms, ocean view suites, private pool villas, and penthouses."
+          content="Explore our 3 room categories at Hotel Golden Pagoda on M.G. Marg, Gangtok — each with photo carousels, facilities, free Wi-Fi, and direct booking."
         />
       </Helmet>
 
@@ -52,6 +52,9 @@ export default function Rooms() {
         </div>
 
         {/* Showcase of 3 Room Categories */}
+        <p className="mb-6 text-[11px] uppercase tracking-wider text-champagne/80">
+          Preview Content — Sample room categories &amp; descriptions awaiting final client confirmation
+        </p>
         <motion.div
           variants={staggerContainer(0.16)}
           initial="hidden"

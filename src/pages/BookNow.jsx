@@ -1,7 +1,6 @@
 import { useState } from 'react'
 import { Helmet } from 'react-helmet-async'
-import { motion } from 'framer-motion'
-import { Calendar, CheckCircle2, ShieldCheck, CreditCard, Send, Loader2 } from 'lucide-react'
+import { CheckCircle2, ShieldCheck, Send, Loader2 } from 'lucide-react'
 import toast from 'react-hot-toast'
 import PageTransition from '../components/layout/PageTransition'
 import { ROOMS } from '../data/rooms'
