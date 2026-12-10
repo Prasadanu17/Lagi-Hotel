@@ -2,9 +2,11 @@ import { useState } from 'react'
 import { Link } from 'react-router-dom'
 import { Helmet } from 'react-helmet-async'
 import { motion, AnimatePresence } from 'framer-motion'
-import { Compass, Navigation, X, Search } from 'lucide-react'
+import { Compass, Navigation, X, Search, MapPin, Car } from 'lucide-react'
 import PageTransition from '../components/layout/PageTransition'
 import SectionHeading from '../components/ui/SectionHeading'
+import ImmersiveSection from '../components/ui/ImmersiveSection'
+import Button from '../components/ui/Button'
 import LazyImage from '../components/ui/LazyImage'
 import AITravelPlanner from '../components/travel/AITravelPlanner'
 import SikkimGuidelinesSection from '../components/travel/SikkimGuidelinesSection'
@@ -195,9 +197,13 @@ export default function Travel() {
                 <span className="text-[10px] uppercase text-champagne font-medium">{place.category}</span>
                 <h4 className="font-display text-xl text-ivory mt-0.5">{place.name}</h4>
                 <div className="mt-2 flex items-center gap-3 text-xs text-ivory/60">
-                  <span>📍 {place.distance}</span>
+                  <span className="inline-flex items-center gap-1">
+                    <MapPin size={12} className="text-champagne" /> {place.distance}
+                  </span>
                   <span>•</span>
-                  <span>🚗 {place.travelTime}</span>
+                  <span className="inline-flex items-center gap-1">
+                    <Car size={12} className="text-champagne" /> {place.travelTime}
+                  </span>
                 </div>
                 <p className="mt-2 text-xs text-ivory/65 leading-relaxed">{place.description}</p>
               </div>
@@ -216,6 +222,59 @@ export default function Travel() {
           ))}
         </div>
       </section>
+
+      {/* Immersive Sikkim Journey Invitation */}
+      <ImmersiveSection
+        image="/assets/sikkim/north/gurudongmar-lake.jpg"
+        alt="Gurudongmar Lake in North Sikkim"
+        className="py-16 sm:py-20"
+      >
+        <div className="container-lux grid gap-10 lg:grid-cols-12 lg:items-center">
+          <div className="lg:col-span-5 flex flex-col gap-4">
+            <span className="text-xs uppercase tracking-[0.35em] text-[#E5D5C3]">
+              M.G. Marg Basecamp
+            </span>
+            <h2 className="font-display text-3xl sm:text-5xl leading-[1.08] text-[#FAF7F2]">
+              Six Districts of Himalayan Wonder
+            </h2>
+            <p className="text-sm sm:text-base leading-relaxed text-[#FAF7F2]/85">
+              From Gangtok’s monasteries and Tsomgo’s glacial waters to the alpine valleys of North Sikkim and heritage trails of the West — plan every excursion from our concierge desk.
+            </p>
+            <div className="mt-2 flex flex-wrap gap-3">
+              {import.meta.env.VITE_ENABLE_LIVE_CONDITIONS === 'true' && (
+                <Button to="/live-conditions" variant="primary">
+                  Live Travel Updates
+                </Button>
+              )}
+              <Button
+                to="/contact"
+                variant="outline"
+                className="border-[#FAF7F2]/50 text-[#FAF7F2] hover:bg-[#800020] hover:border-[#800020] hover:text-white"
+              >
+                Plan With Concierge
+              </Button>
+            </div>
+          </div>
+
+          <div className="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-4">
+            {[
+              { name: 'Gangtok & Pakyong', sub: 'East Sikkim · Monasteries & Alpine Lakes', to: '/travel/gangtok' },
+              { name: 'Mangan', sub: 'North Sikkim · Gurudongmar & Yumthang', to: '/travel/mnagan' },
+              { name: 'Gyalshing & Soreng', sub: 'West Sikkim · Pemayangtse & Khecheopalri', to: '/travel/geyzng' },
+              { name: 'Namchi', sub: 'South Sikkim · Char Dham & Tea Gardens', to: '/travel/namchi' },
+            ].map((region) => (
+              <Link
+                key={region.name}
+                to={region.to}
+                className="rounded-2xl border border-[#FAF7F2]/20 bg-[#FAF7F2]/10 p-5 backdrop-blur-md hover:border-[#E5D5C3]/55 hover:bg-[#FAF7F2]/15 transition-all"
+              >
+                <p className="font-display text-xl text-[#FAF7F2]">{region.name}</p>
+                <p className="mt-1 text-xs text-[#FAF7F2]/75">{region.sub}</p>
+              </Link>
+            ))}
+          </div>
+        </div>
+      </ImmersiveSection>
 
       {/* Sikkim Guidelines: Festivals, Transport, Documents, Smart Tips & FAQs */}
       <SikkimGuidelinesSection />
