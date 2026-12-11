@@ -83,12 +83,7 @@ export default function Hero() {
       toast.error('Check-out date must be after check-in date.')
       return
     }
-    const target = buildBookingUrl({ checkIn, checkOut, guests })
-    if (target.external) {
-      window.open(target.url, '_blank', 'noopener,noreferrer')
-    } else {
-      navigate(target.url)
-    }
+    navigate(buildBookingUrl({ checkIn, checkOut, guests }))
   }
 
   return (

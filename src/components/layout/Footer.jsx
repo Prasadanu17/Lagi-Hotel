@@ -101,7 +101,7 @@ export default function Footer() {
             </p>
 
             <Link
-              to="/book-now"
+              to="/contact"
               className="mt-3 inline-flex items-center gap-2 rounded-xl bg-[#FAF7F2] px-4 py-2.5 text-xs uppercase tracking-widest font-semibold text-[#800020] self-start shadow-md hover:bg-[#F5EBDD] transition-colors"
             >
               <span>Reserve Suite</span>

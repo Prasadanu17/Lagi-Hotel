@@ -38,7 +38,7 @@ export default function TravelDetail() {
             <h1 className="mt-4 text-5xl sm:text-6xl lg:text-7xl">{destination.name}</h1>
             <p className="mt-6 max-w-3xl text-lg leading-relaxed text-ivory/80">{destination.overview}</p>
             <div className="mt-8 flex flex-wrap gap-4">
-              <Button to="/book-now" className="px-8!">Reserve Your Stay</Button>
+              <Button to="/contact" className="px-8!">Reserve Your Stay</Button>
               <Button to="/travel" variant="outline" className="px-8!">
                 Explore More Destinations
               </Button>

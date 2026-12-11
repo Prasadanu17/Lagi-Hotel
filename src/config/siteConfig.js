@@ -18,7 +18,6 @@ export const siteConfig = {
   checkInTime: '2:00 PM',
   checkOutTime: '11:00 AM',
   web3FormsKey: import.meta.env.VITE_WEB3FORMS_ACCESS_KEY || 'YOUR_WEB3FORMS_ACCESS_KEY',
-  ezeeBookingUrl: import.meta.env.VITE_EZEE_BOOKING_URL || '',
   currency: '₹',
   currencyCode: 'INR',
   social: {

@@ -27,9 +27,10 @@ Copy `.env.example` to `.env` (or configure in your hosting provider) before bui
 
 | Variable | Required | Default | Purpose |
 | --- | --- | --- | --- |
-| `VITE_EZEE_BOOKING_URL` | **Mandatory (for Go-Live)** | `""` | Official eZee PMS booking engine URL for Book Now redirects & date carry-over (`checkIn`, `checkOut`, `guests`). Falls back to `/book-now` when unset. |
 | `VITE_WEB3FORMS_ACCESS_KEY` | **Mandatory (for Go-Live)** | Placeholder | Web3Forms access key for `/contact` inquiry form delivery to the hotel's official email. |
 | `VITE_ENABLE_LIVE_CONDITIONS` | **Optional Add-On** | `"false"` | Enables the optional `/live-conditions` weather & road advisory page in navigation/footer when `"true"`. Keep `"false"` unless approved by the client. |
+
+Book Now links and booking searches open the `/contact` inquiry page.
 
 ---
 

@@ -21,7 +21,7 @@ export default function OfferCard({ offer }) {
         <h3 className="font-display text-xl">{offer.title}</h3>
         <p className="text-sm leading-relaxed text-ivory/60">{offer.description}</p>
         <span className="text-xs uppercase tracking-[0.2em] text-ivory/40">{offer.validity}</span>
-        <Button to="/book-now" variant="outline" className="mt-2 self-start !px-6 !py-2.5 text-xs">
+        <Button to="/contact" variant="outline" className="mt-2 self-start !px-6 !py-2.5 text-xs">
           Reserve Offer
         </Button>
       </div>

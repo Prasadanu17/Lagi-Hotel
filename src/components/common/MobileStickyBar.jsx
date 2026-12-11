@@ -30,7 +30,7 @@ export default function MobileStickyBar() {
 
         {/* Book Now Button */}
         <Link
-          to="/book-now"
+          to="/contact"
           className="flex-1 flex items-center justify-center gap-1.5 rounded-xl bg-champagne py-2.5 text-xs font-medium text-obsidian shadow-md shadow-champagne/20 active:scale-95 transition-transform"
         >
           <Calendar size={16} />

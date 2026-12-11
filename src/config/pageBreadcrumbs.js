@@ -66,20 +66,6 @@ export const STATIC_PAGE_BREADCRUMBS = {
     image: '/assets/hotel/facade/IMG_6873.jpg',
     crumbs: [{ label: 'Home', to: '/' }, { label: 'Contact' }],
   },
-  '/booking': {
-    eyebrow: 'Reservations',
-    title: 'Book Your Stay',
-    subtitle: 'Secure your sanctuary dates with our concierge team.',
-    image: DEFAULT_BREADCRUMB_IMAGE,
-    crumbs: [{ label: 'Home', to: '/' }, { label: 'Booking' }],
-  },
-  '/book-now': {
-    eyebrow: 'Direct Reservation',
-    title: 'Reserve Your Sanctuary',
-    subtitle: 'Instant booking inquiry with zero reservation fees and flexible cancellation.',
-    image: DEFAULT_BREADCRUMB_IMAGE,
-    crumbs: [{ label: 'Home', to: '/' }, { label: 'Book Now' }],
-  },
   '/dining': {
     eyebrow: 'Culinary Heritage',
     title: 'All-Day Dining & Rooftop Bar',

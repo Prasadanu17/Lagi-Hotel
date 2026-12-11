@@ -9,7 +9,7 @@
 - Node.js `18+` and `npm`
 - Production domain & DNS access
 - Hosting provider supporting SPA fallback routing and HTTPS/TLS (e.g., Vercel, Netlify, Cloudflare Pages, or Nginx)
-- Client-supplied environment values (`VITE_EZEE_BOOKING_URL`, `VITE_WEB3FORMS_ACCESS_KEY`)
+- Client-supplied environment values (`VITE_WEB3FORMS_ACCESS_KEY`)
 
 ---
 
@@ -17,9 +17,10 @@
 
 Configure these in your CI/hosting dashboard (never commit `.env` with real keys):
 
-- `VITE_EZEE_BOOKING_URL`: Official eZee PMS property booking URL. When set, all **Book Now** buttons redirect externally with `checkIn`, `checkOut`, and `guests` query parameters.
 - `VITE_WEB3FORMS_ACCESS_KEY`: Live Web3Forms access key linked to the hotel's official inquiry email.
 - `VITE_ENABLE_LIVE_CONDITIONS`: Set to `false` (default) unless the client approves the optional `/live-conditions` add-on.
+
+All **Book Now** actions open the `/contact` inquiry page; booking searches retain their selected dates and guest count in the URL.
 
 ---
 
